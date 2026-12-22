@@ -1,0 +1,14 @@
+PANTALLA 10: 6 am
+
+tamano: 1920 x 1080
+objetos colocados: String#395, exit on esc#1, fade in#4, fade out#7
+
+[0] SI al iniciar la pantalla:
+      sonido: parar todo
+      sonido: reproducir "6am"
+[1] SI el reloj llega a 3s:
+      fade out#7.B = 1
+[2] SI clic izquierdo:
+      fade out#7.B = 1
+[3] SI fade out#7.alfa <= 0 Y fade out#7.B == 1:
+      ir a la pantalla "menu"

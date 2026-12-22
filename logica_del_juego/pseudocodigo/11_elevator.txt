@@ -1,0 +1,180 @@
+PANTALLA 11: elevator
+
+tamano: 1280 x 720
+objetos colocados: Active 4#413, door animation#411 x2, elevator vol#414, Active 3#412, Active#397, camera follow#398, Active 2#401, panel hitbox#405, Layer object#31, elevator sign arrow#409, elevator sign floor#410, projection#143, fade in#400, Active 7#62, frame height#78, frame width#77, panel bg#402, floor button#403 x8, cancel button#404, Mouse object#406, save mouse x#407, save mouse y#408, cursor#396, exitgame?#399, fade out#379, ambience fade out#415
+
+[0] SI al iniciar la pantalla:
+      Active#397: escala = 1.25
+      projection#143: escala = 5.33
+      projection#143.x = 0, 0
+      panel bg#402: escala = 1.33333
+      [grupo_de_objetos_57]: efecto BrightnessContrast.fx
+      [grupo_de_objetos_57]: parametro de efecto "fcontrast", 1
+      elevator sign arrow#409.B = elevator sign arrow#409.y + elevator sign arrow#409.expr41 - 2
+      elevator sign arrow#409.A = elevator sign arrow#409.y + 2
+      Active 3#412: escala = 1.25
+      Active 4#413: escala = 1.25
+      sonido: repetir "elevator loop" (sin fin)
+      elevator sign floor#410.C = elevator sign floor#410.x
+      elevator sign floor#410.D = elevator sign floor#410.y
+      elevator sign arrow#409.C = elevator sign arrow#409.x
+      sonido: parar "walk loop"
+[1] SI siempre:
+      centrar camara en (0, 0) relativo a camera follow#398
+      floor button#403: forzar cuadro floor button#403.expr46 + (floor button#403.expr130) * 8)
+      elevator sign floor#410: forzar cuadro elevator sign floor#410.A
+
+=== GRUPO grupo_99 ===
+[3] SI camera follow#398.y < cursor#396.x - camera follow#398.B Y cursor#396.y < frame width#77 - camera follow#398.C + camera follow#398.B:
+      camera follow#398.x = camera follow#398.x + (camera follow#398.expr32cursor#396.x - camera follow#398.B, camera follow#398.y) * camera follow#398.A * 0.0001)
+[4] SI cursor#396.y >= frame width#77 - camera follow#398.C + camera follow#398.B:
+      camera follow#398.x = camera follow#398.x + (camera follow#398.expr32frame width#77 - camera follow#398.C, camera follow#398.y) * camera follow#398.A * 0.0001)
+[5] SI camera follow#398.y > cursor#396.x + camera follow#398.B Y cursor#396.y > camera follow#398.C - camera follow#398.B:
+      camera follow#398.x = camera follow#398.x - (camera follow#398.expr32cursor#396.x + camera follow#398.B, camera follow#398.y) * camera follow#398.A * 0.0001)
+[6] SI cursor#396.y <= camera follow#398.C - camera follow#398.B:
+      camera follow#398.x = camera follow#398.x - (camera follow#398.expr32camera follow#398.C, camera follow#398.y) * camera follow#398.A * 0.0001)
+[7] SI camera follow#398.x < cursor#396.y - camera follow#398.E Y cursor#396.x < frame height#78 - camera follow#398.D + camera follow#398.E:
+      camera follow#398.y = camera follow#398.y + (camera follow#398.expr32camera follow#398.x, cursor#396.y - camera follow#398.E) * camera follow#398.A * 0.0001)
+[8] SI cursor#396.x >= frame height#78 - camera follow#398.D + camera follow#398.E:
+      camera follow#398.y = camera follow#398.y + (camera follow#398.expr32camera follow#398.x, frame height#78 - camera follow#398.D) * camera follow#398.A * 0.0001)
+[9] SI camera follow#398.x > cursor#396.y + camera follow#398.E Y cursor#396.x > camera follow#398.D - camera follow#398.E:
+      camera follow#398.y = camera follow#398.y - (camera follow#398.expr32camera follow#398.x, cursor#396.y + camera follow#398.E) * camera follow#398.A * 0.0001)
+[10] SI cursor#396.x <= camera follow#398.D - camera follow#398.E:
+      camera follow#398.y = camera follow#398.y - (camera follow#398.expr32camera follow#398.x, camera follow#398.D) * camera follow#398.A * 0.0001)
+=== fin de grupo ===
+
+[12] SI al iniciar la pantalla:
+[13] SI floor button#403 propiedad_no_identificada == 0:
+      floor button#403 flag0 = ON
+[14] SI floor button#403 propiedad_no_identificada == 3:
+      floor button#403 flag0 = ON
+[15] SI floor button#403 propiedad_no_identificada == 4:
+      floor button#403 flag0 = ON
+[16] SI floor button#403 propiedad_no_identificada == 5:
+      floor button#403 flag0 = ON
+[17] SI floor button#403 propiedad_no_identificada == 6:
+      floor button#403 flag0 = ON
+[18] SI floor button#403 propiedad_no_identificada == 7:
+      floor button#403 flag0 = ON
+[20] SI el raton esta sobre [grupo_de_objetos_57]:
+      [grupo_de_objetos_57].H = 3
+[21] SI [grupo_de_objetos_57].I > 0:
+      [grupo_de_objetos_57].I -= 1
+      [grupo_de_objetos_57]: parametro de efecto "fbrightness", 200
+[22] SI [grupo_de_objetos_57]: H > 0 y I == 0:
+      [grupo_de_objetos_57].H -= 1
+      [grupo_de_objetos_57]: parametro de efecto "fbrightness", 50
+[23] SI [grupo_de_objetos_57]: H == 0 y I == 0:
+      [grupo_de_objetos_57]: parametro de efecto "fbrightness", 0
+[24] SI clic izquierdo sobre [grupo_de_objetos_57] Y [grupo_de_objetos_57] es visible:
+      [grupo_de_objetos_57].I = 5
+[25] SI clic izquierdo sobre panel hitbox#405 Y panel bg#402 flag0 OFF Y elevator sign floor#410 flag0 OFF Y panel hitbox#405 flag0 OFF:
+      panel bg#402 flag0 = ON
+[26] SI clic izquierdo sobre cancel button#404:
+      panel bg#402 flag0 = OFF
+      ocultar floor button#403
+      repetir bucle "returnMouse" 1 veces
+[27] SI panel bg#402 flag0 ON Y solo una vez mientras siga siendo cierto:
+      mostrar capa "panel"
+      panel bg#402.A = 7
+      save mouse x#407 = expr[-6,0] - expr[-3,2]
+      save mouse y#408 = expr[-6,1] - expr[-3,4]
+[28] SI panel bg#402 flag0 OFF:
+      ocultar capa "panel"
+[29] SI el raton esta sobre panel hitbox#405 Y panel bg#402 flag0 OFF Y elevator sign floor#410 flag0 OFF:
+      cursor#396.S = 5
+[30] SI el raton esta sobre [grupo_de_objetos_57] Y [grupo_de_objetos_57] es visible:
+      cursor#396.S = 5
+[31] SI panel bg#402.A >= 0 Y floor button#403 propiedad_no_identificada == panel bg#402.A Y cada 0.05s:
+      mostrar floor button#403
+      [grupo_de_objetos_57].I = 5
+      panel bg#402.A -= 1
+      sonido: reproducir "elevator load floors" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 30, 0, 0)
+[32] SI clic izquierdo sobre floor button#403 Y floor button#403 es visible Y floor button#403 flag0 OFF Y floor button#403 propiedad_no_identificada != elevator sign floor#410.A:
+      elevator sign floor#410.B = floor button#403.expr46
+      panel bg#402 flag0 = OFF
+      repetir bucle "returnMouse" 1 veces
+      elevator sign floor#410 flag0 = ON
+      ocultar floor button#403
+      crear door animation#411 en (0, 0)
+      door animation#411: escala = 1.67
+      door animation#411: animacion = animacion_12
+      sonido: reproducir "elevator door"
+      mover door animation#411 a (0, 0) relativo a Active#397
+      panel hitbox#405 flag0 = ON
+[33] SI elevator sign floor#410.B > elevator sign floor#410.A Y cantidad de door animation#411 == 0:
+      elevator sign arrow#409: animacion = animacion_12
+    [34] SI cada 2.5s:
+          elevator sign floor#410.A += 1
+[36] SI elevator sign floor#410.B < elevator sign floor#410.A Y cantidad de door animation#411 == 0:
+      elevator sign arrow#409: animacion = animacion_14
+    [37] SI cada 2.5s:
+          elevator sign floor#410.A -= 1
+[39] SI elevator sign floor#410 flag0 ON Y elevator sign floor#410.B == elevator sign floor#410.A Y elevator sign arrow#409 reproduce la animacion animacion_12:
+      elevator sign arrow#409: animacion = parado
+      Active#397 flag0 = OFF
+      sonido: reproducir "elevator stop"
+      sonido: reproducir "elevatording_near (2)"
+      sonido: parar "elevator music loop fx"
+[40] SI elevator sign floor#410 flag0 ON Y elevator sign floor#410.B == elevator sign floor#410.A Y elevator sign arrow#409 reproduce la animacion animacion_14:
+      elevator sign arrow#409: animacion = animacion_13
+      Active#397 flag0 = OFF
+      sonido: reproducir "elevator stop"
+      sonido: reproducir "elevatording_near (2)"
+      sonido: parar "elevator music loop fx"
+[41] SI elevator sign arrow#409 reproduce la animacion animacion_12:
+      elevator sign arrow#409.y = elevator sign arrow#409.A + Active#397.y
+[42] SI elevator sign arrow#409 reproduce la animacion animacion_14:
+      elevator sign arrow#409.y = elevator sign arrow#409.B + Active#397.y
+[43] SI elevator sign floor#410 flag0 ON Y elevator sign floor#410.B == elevator sign floor#410.A Y cada 2s:
+      elevator sign floor#410 flag0 = OFF
+      ocultar Active 3#412
+      crear door animation#411 en (0, 0)
+      door animation#411: escala = 1.67
+      mover door animation#411 a (0, 0) relativo a Active#397
+[44] SI door animation#411 termino la animacion parado:
+      destruir door animation#411
+[45] SI door animation#411 termino la animacion animacion_12:
+      door animation#411: animacion = animacion_13
+      mostrar Active 3#412
+[46] SI elevator sign floor#410 flag0 ON:
+      ocultar Active 2#401
+[47] SI elevator sign floor#410 flag0 OFF:
+      mostrar Active 2#401
+[48] SI Active#397 flag0 ON:
+      Active#397.x = azar_entre( - 1, 1), azar_entre( - 1, 1)
+      mover Active 3#412 a (0, 0) relativo a Active#397
+      mover Active 4#413 a (0, 0) relativo a Active#397
+      elevator sign arrow#409.x = Active#397.x + elevator sign arrow#409.C
+      elevator sign floor#410.x = Active#397.x + elevator sign floor#410.C, Active#397.y + elevator sign floor#410.D
+[49] SI door animation#411 reproduce la animacion animacion_13 Y cada 1s:
+      destruir door animation#411
+      Active#397 flag0 = ON
+[50] SI elevator vol#414.A > 0:
+      elevator vol#414 += 5
+      elevator vol#414.A -= 1
+[51] SI elevator vol#414.A <= 0:
+      elevator vol#414 -= 5
+[52] SI siempre:
+      sonido: volumen de "elevator loop" = elevator vol#414
+[53] SI cantidad de door animation#411 == 0 Y elevator sign floor#410 flag0 ON Y elevator sign floor#410.B != elevator sign floor#410.A:
+      elevator vol#414.A = 3
+[54] SI elevator sign floor#410 flag0 ON Y abs(elevator sign floor#410.A - elevator sign floor#410.B) > 2 Y solo una vez mientras siga siendo cierto Y cantidad de door animation#411 == 0:
+      sonido: repetir "elevator music loop fx" (sin fin)
+
+=== GRUPO grupo_101 ===
+[56] SI door animation#411 termino la animacion parado:
+      fade out#379.B = 1
+      fade out#379.C = 1
+[57] SI fade out#379.alfa <= 0 Y fade out#379: B == 1 y C == 1:
+      ir a la pantalla "load"
+      ?acc[-1,27]  (param49:000000000000, 1)
+=== fin de grupo ===
+
+
+=== GRUPO grupo_97 ===
+[60] SI cada 0.1s:
+      ambience fade out#415 -= 1
+      sonido: volumen de "stenox silently" = ambience fade out#415
+=== fin de grupo ===
+

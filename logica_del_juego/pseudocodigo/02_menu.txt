@@ -1,0 +1,58 @@
+PANTALLA 2: menu
+
+tamano: 1920 x 1080
+objetos colocados: Active Direct Show#26, Active#16, Active 3#27, selected#28, Easing Object#29, version#36, Get Object#13, version check#14, btn.1#17, btn. 2#18, btn. 3#19, btn. 4#20, btn. 6#30, btn. 7#37, btn. 5#25, Active 2#21, clr.gray#22, clr.yellow#23, Layer object#31, settings header#32, btn. 8#33, setting.fscreen#34, setting.stereo#35, Ini++ v1.5 Object#8, stereotest#9, fade in#24, exit on esc#1, fade out#7
+
+[0] SI al iniciar la pantalla:
+      ?acc[34,82] Active Direct Show#26 ()
+      ?acc[34,91] Active Direct Show#26 ()
+      sonido: parar todo
+      sonido: repetir "menuloop" (sin fin)
+      ?acc[2,34] [grupo_de_objetos_57] (I, 0)
+      version#36: texto = sys.fn50(
+      ?acc[38,80] Get Object#13 ("https://pastebin.com/raw/T0FPN8v2")
+[1] SI global[3] > 0:
+      version#36: texto = sys.fn50( + sys.fn47( + "KEY: " + str(sys.fn24()
+[3] SI el raton esta sobre [grupo_de_objetos_57] Y [grupo_de_objetos_57] es visible:
+      selected#28 = [grupo_de_objetos_57].I
+[4] SI [grupo_de_objetos_57].S > 0:
+      [grupo_de_objetos_57].S -= 1
+      [grupo_de_objetos_57]: color = clr.yellow#23.expr28
+[5] SI [grupo_de_objetos_57].S <= 0:
+      [grupo_de_objetos_57]: color = clr.gray#22.expr28
+[6] SI [grupo_de_objetos_57].I == selected#28:
+      [grupo_de_objetos_57].S = 2
+[7] SI clic izquierdo sobre btn.1#17 Y btn.1#17 es visible:
+      fade out#7.B = 1
+[8] SI clic izquierdo sobre btn. 3#19 Y btn. 3#19 es visible:
+      fade out#7.B = 1
+      fade out#7.C = 1
+[9] SI clic izquierdo sobre btn. 5#25 Y btn. 5#25 es visible:
+      cerrar el juego
+[10] SI clic izquierdo sobre btn. 6#30 Y btn. 6#30 es visible:
+      mostrar capa "settings"
+      ocultar capa "page1"
+[11] SI clic izquierdo sobre btn. 8#33 Y btn. 8#33 es visible:
+      mostrar capa "page1"
+      ocultar capa "settings"
+[12] SI clic izquierdo sobre setting.stereo#35 Y setting.stereo#35 es visible:
+      ?acc[37,94] Ini++ v1.5 Object#8 ("", "stereo", 0, 0)
+      sonido: parar todo
+      ir a la pantalla "stereo test"
+      stereotest#9 = 1
+[13] SI fade out#7.alfa <= 0 Y fade out#7: B == 1 y C == 0:
+      ir a la pantalla "roam 1st floor"
+      sonido: parar todo
+[14] SI fade out#7.alfa <= 0 Y fade out#7: B == 1 y C == 1:
+      ir a la pantalla "custom"
+[15] SI fade in#24.alfa >= 255:
+      sonido: volumen de "menuloop" = fade out#7.alfa * 0.392157
+[16] SI fade in#24.alfa < 255:
+      sonido: volumen de "menuloop" = fade in#24.alfa * 0.392157
+[17] SI ?cond[38,-81] Get Object#13 ():
+      ?acc[37,128] version check#14 (Get Object#13.expr80, 0)
+[18] SI val(sys.fn50() < version check#14.expr88"", "build", 0):
+      version#36: texto = "OUTDATED VERSION! (" + sys.fn50( + ") Please update to ensure no bugs occur on your playthrough."
+      version#36: cambiar color
+[20] SI clic izquierdo sobre btn. 7#37 Y btn. 7#37 es visible:
+      ir a la pantalla "guide"

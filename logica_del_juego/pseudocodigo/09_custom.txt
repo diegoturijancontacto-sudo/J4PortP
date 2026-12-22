@@ -1,0 +1,116 @@
+PANTALLA 9: custom
+
+tamano: 1920 x 1080
+objetos colocados: mugshots#382 x11, Active#381, Active 2#383, Active 3#386 x11, add ai#387, sub ai#388, selected#28, Custom Maxie AI#318, Custom George AI#319, Custom Tweetie AI#320, Custom Tal ai#321, Custom jolly ai#322, mugshot string#389 x2, global.custom night#317, Custom temperature AI#324, Custom Decayed Maxie AI#360, Custom Decayed George AI#359, Custom Decayed Tweetie AI#361, Custom Antonette AI#357, Custom Decayed Jolly AI#358, exit#390, str.debug info#391, all+#392, all-#393, Active 6#394, exitgame?#172, fade out#384, fade in#385
+
+[0] SI al iniciar la pantalla:
+      repetir bucle "makeStrings" Active 3#386.expr15 veces
+[1] SI siempre:
+      mugshots#382: forzar cuadro mugshots#382.expr46
+[2] SI clic izquierdo sobre Active 2#383:
+      fade out#384.B = 1
+      destruir Active 2#383
+      global.custom night#317 = 1
+      destruir all+#392
+      destruir all-#393
+      destruir add ai#387
+      destruir sub ai#388
+[3] SI fade out#384.D == 1 Y solo una vez mientras siga siendo cierto:
+      ir a la pantalla "load"
+      ?acc[-1,27]  (param49:000000000000, 7)
+[4] SI el raton esta sobre mugshots#382:
+      selected#28 = mugshots#382.expr46
+[5] SI mugshots#382 propiedad_no_identificada == selected#28:
+      mover add ai#387 a (10, 214) relativo a mugshots#382
+      mover sub ai#388 a (10, 255) relativo a mugshots#382
+[6] SI mugshots#382 propiedad_no_identificada == 0:
+      Custom Maxie AI#318 = mugshots#382.A
+[7] SI mugshots#382 propiedad_no_identificada == 1:
+      Custom George AI#319 = mugshots#382.A
+[8] SI mugshots#382 propiedad_no_identificada == 2:
+      Custom Tweetie AI#320 = mugshots#382.A
+[9] SI mugshots#382 propiedad_no_identificada == 3:
+      Custom Tal ai#321 = mugshots#382.A
+[10] SI mugshots#382 propiedad_no_identificada == 4:
+      Custom jolly ai#322 = mugshots#382.A
+[11] SI mugshots#382 propiedad_no_identificada == 5:
+      Custom temperature AI#324 = mugshots#382.A
+[12] SI mugshots#382 propiedad_no_identificada == 6:
+      Custom Decayed Maxie AI#360 = mugshots#382.A
+[13] SI mugshots#382 propiedad_no_identificada == 7:
+      Custom Decayed George AI#359 = mugshots#382.A
+[14] SI mugshots#382 propiedad_no_identificada == 8:
+      Custom Decayed Tweetie AI#361 = mugshots#382.A
+[15] SI mugshots#382 propiedad_no_identificada == 9:
+      Custom Antonette AI#357 = mugshots#382.A
+[16] SI mugshots#382 propiedad_no_identificada == 10:
+      Custom Decayed Jolly AI#358 = mugshots#382.A
+[17] SI Active 3#386 propiedad_no_identificada == selected#28:
+      Active 3#386: forzar cuadro 1
+[18] SI Active 3#386 propiedad_no_identificada != selected#28:
+      Active 3#386: forzar cuadro 0
+[19] SI en cada vuelta del bucle "makeStrings" Y Active 3#386 propiedad_no_identificada == sys.fn46("makeStrings"):
+      crear mugshot string#389 en (7, 6) relativo a Active 3#386
+      mugshot string#389: mostrar parrafo sys.fn46("makestrings") + 1
+[20] SI el raton esta sobre add ai#387 Y boton del raton mantenido Y cada 0.05s Y mugshots#382 propiedad_no_identificada == selected#28 Y mugshots#382.A < 20 Y add ai#387.A <= 0:
+      mugshots#382.A += 1
+[21] SI el raton esta sobre sub ai#388 Y boton del raton mantenido Y cada 0.05s Y mugshots#382 propiedad_no_identificada == selected#28 Y mugshots#382.A > 0 Y sub ai#388.A <= 0:
+      mugshots#382.A -= 1
+[22] SI el raton esta sobre add ai#387 Y boton del raton mantenido Y mugshots#382 propiedad_no_identificada == selected#28 Y mugshots#382.A < 20 Y solo una vez mientras siga siendo cierto:
+      mugshots#382.A += 1
+      add ai#387.A = 20
+[23] SI el raton esta sobre sub ai#388 Y mugshots#382 propiedad_no_identificada == selected#28 Y mugshots#382.A > 0 Y boton del raton mantenido Y solo una vez mientras siga siendo cierto:
+      mugshots#382.A -= 1
+      sub ai#388.A = 20
+[24] SI add ai#387.A > 0:
+      add ai#387.A -= 1
+[25] SI sub ai#388.A > 0:
+      sub ai#388.A -= 1
+[26] SI mugshots#382.A <= 0:
+      mugshots#382: transparencia = azar_entre(170, 200)
+[27] SI mugshots#382.A > 0:
+      mugshots#382: transparencia = azar_entre(0, 20)
+[28] SI clic izquierdo sobre exit#390:
+      ir a la pantalla "menu"
+[29] SI global[1] == 0 Y solo una vez mientras siga siendo cierto:
+      str.debug info#391: texto = "See Debug Info: No"
+[30] SI global[1] == 1 Y solo una vez mientras siga siendo cierto:
+      str.debug info#391: texto = "See Debug Info: Yes"
+[31] SI clic izquierdo sobre str.debug info#391:
+      global[1] = 1 - sys.fn24(
+
+=== GRUPO grupo_98 ===
+[33] SI el raton esta sobre [grupo_de_objetos_57]:
+      [grupo_de_objetos_57].S = 2
+[34] SI [grupo_de_objetos_57].S > 0:
+      [grupo_de_objetos_57].S -= 1
+      [grupo_de_objetos_57]: parametro de efecto "fCoeff", 0.3
+[35] SI [grupo_de_objetos_57].S == 0:
+      [grupo_de_objetos_57]: parametro de efecto "fCoeff", 0
+[36] SI clic izquierdo sobre [grupo_de_objetos_57]:
+      [grupo_de_objetos_57].T = 5
+[37] SI [grupo_de_objetos_57].T > 0:
+      [grupo_de_objetos_57].T -= 1
+      [grupo_de_objetos_57]: parametro de efecto "fCoeff", 1
+[38] SI al iniciar la pantalla:
+      [grupo_de_objetos_57]: efecto CS_Brightness.fx
+=== fin de grupo ===
+
+[40] SI el raton esta sobre all+#392 Y boton del raton mantenido Y cada 0.05s Y all+#392.A <= 0:
+      mugshots#382.A += 1
+[41] SI el raton esta sobre all-#393 Y boton del raton mantenido Y cada 0.05s Y all-#393.A <= 0:
+      mugshots#382.A -= 1
+[42] SI mugshots#382.A > 20:
+      mugshots#382.A = 20
+[43] SI mugshots#382.A < 0:
+      mugshots#382.A = 0
+[44] SI clic izquierdo sobre all+#392:
+      mugshots#382.A += 1
+      all+#392.A = 20
+[45] SI clic izquierdo sobre all-#393:
+      mugshots#382.A -= 1
+      all+#392.A = 20
+[46] SI all+#392.A > 0:
+      all+#392.A -= 1
+[47] SI all-#393.A > 0:
+      all-#393.A -= 1

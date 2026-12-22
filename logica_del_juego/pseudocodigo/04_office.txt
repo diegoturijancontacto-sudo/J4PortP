@@ -1,0 +1,3213 @@
+PANTALLA 4: office
+
+tamano: 3000 x 1080
+objetos colocados: fl overlay 2#106 x2, flashlight#107, flashlight hallway#112, blip#127 x2, chair lit right#164, chair lit left#165, left door eyes#213, right door eyes#214, tal shatter#227 x2, tal reach#228 x2, tweetie eyes#267 x2, vent scan#314 x2, antonette attack#333 x2, old tweet left door#340, old tweet right door#339, right door#99, left door#98, left door 2#209, right door 2#210, front flat#80, blinkers#81, tv light#82, front ceiling#83, front lamp#84, current direction#86, goto direction#87, shutting what door#100, shutting door timer#101, door shutting duration#102, fl overlay#104 x2, left door area 2#207, right door area 2#208, left button screen#96, right button screen#97, right door button#93, left door button#92, left door proxy#211, right door proxy#212, left shatter#221, right shatter#222, tal lever#242, clock long hand#246, clock short hand#247, hour#248, minute#249, george hide#292, play vent sounds#293, old jolly clog left#349, old jolly clog right#350, right#88, right hallway#108, right corridor lit#113, east door eyes#265, back#89, camera#91, elevator eyes#252, elevator button area bg#250, elevator button#251, elevator button hitbox#253, elevator sign floor1#256, left#90, left corridor#114, left corridor lit#115, west door eyes#264, hid bg#158, scroll#159, chair shadow#162, Active 17#161, hid#163, chair center#168, tal breath pan#244, tal breath vol#245, force unhide#268, flashlight under#271, flashlight under 2#276, walk vol#64, twt smoke#326, Active#103, Active 16#274, Active 2#273, Active 20#275, projection 2#160, transition#85, Layer object#31, Active 7#142, table cooldown#167, attacc#215, undertable flash#272, move animations#263, twt cam proxy#262, cam#122, static#126, Perspective#123, cam black bg#116 x2, cam black bg 2#289, 2nd floor#117, 1st floor#118, vent button#119, temp button#120, tab#124, camera room flicker#132, scan2#138, scan3#139, scan1#140, projection#143, str.Room#157, no signal#218, glitch 2#219, tal cameras#226, hotkey cooldown#241, Active 21#290, camera time#291, antonette cameras#334, cam error cover#335, cam error#336, Active 3#121, cam button#125 x25, camhitbox#129, viewing 2nd floor#130, viewing 1st f#134, viewing vents#136, button flash#131, vent frame#137, 2nd floor start point#201, decayed starting point#341, left door area#203, west door area#237, east door area#238, gotcha#217, right door area#204, elevator#230, under table area#231, jolly#200, old tweetie#344, tal#216, twt#257, george#281, old george#354, old maxie#356, Maxie#286, jolly path 1#205, decayed path 1#342, jolly path 2#206, decayed path 2#343, tal path 5#254, twt path 5#260, twt path 6#261, tal path 6#255, danger zone#266, server room#297, closet room#298, suffocate rate#299, 2nd floor north west wing#345, 2nd floor north east wing#346, old jolly#347, block door left#351, block door right#352, Custom Antonette AI#357, animo limbo#366, jolly path (path, room)#202, Active 4#133, tal floor 1 proxy#233, george floor 1 prox#283, maxie floor1 prox#287, twt floor 1 proxy#258, camhitbox 1st#239, Active 5#135, flashlight use#155, vent shutting timer#156, left vent start point#234, right vent start point#235, tal vents proxy#236, george vent proxy#284, maxie vent proxy#288, move vent animo#301, downward vent shaft#302 x3, override window#303, override button#304, vent area 1#305, camhitbox vnt#240, vent area 2#306, vent area 3#307, vent area 4#308, vent area 5#309, vent area 6#310, Active 15#311 x3, override error#312, vent shaft cooldown#313 x3, temp attic#174, temperature block#178 x15, temp upper#175, temp 2nd#176, temp 1st#177, break what block#180, break what block floor#181, floor temperature#182, floor temperature 2#187, floor temp 1#183, floor temp 2#184, floor temp 3#185, floor temp 4#186, floor temp display 1#194, floor temp display 2#195, floor temp display 3#196, floor temp display 4#197, temperature divisor#188, temperature breaking point#193, warn floor 1#189, warn floor 2#190, warn floor 3#191, warn floor 4#192, Active 18#198 x4, Active 19#199, temperature blocks array#179, glitch#128, Active 6#141, hiding#166, last moved bot#337, tweetie blur#331 x3, glass effect#280, left door click#94, right door click#95, fl glow#105, goto what door#109, walk fade#110, office flicker#243, breath fade#300, in door#111, Active 8#144, Active 9#145, Active 10#146, ui margin pixels#147, Active 11#148, Active 12#149, flashlight bar#150, Active 13#151, Active 14#152, str.night#153, str.clock#154, ui.drag chair#169, sfx.amb_humm pan#170, sfx.vent_shutting#171, sfx.chair#173, exitgame?#172, JollyG AI#220, Tal AI#232, Tweetie AI#259, George AI#282, Maxie AI#285, Temperature AI#323, antonette AI#325, old tweetie AI#338, old jolly AI#348, old george AI#353, old maxie AI#355, left door pie#223, right door pie#224, door shut duration#225, shake rot#229, Easing Object#29, shake y#43, play walk#270, twt bar#277, twt bar line#278, play malfunction#279, Active 22#294, Active 24#295, suffocate bar#296, Active 23#315, global.custom night#317, Custom Maxie AI#318, Custom George AI#319, Custom Tweetie AI#320, Custom Tal ai#321, Custom jolly ai#322, Custom temperature AI#324, holdbreath bar frame#327, holdbreath label#328, holdbreath shift#329, hold breath counter#330, gas effect#316, tweetie blur value#332, Custom Decayed Jolly AI#358, Custom Decayed George AI#359, Custom Decayed Maxie AI#360, Custom Decayed Tweetie AI#361, STR.AIWHATFLOOR#362, Active 25#363, compass arrow#364, turn cooldown#365, fade in#269
+
+[0] SI al iniciar la pantalla:
+      sonido: parar todo
+      left button screen#96 al frente
+      right button screen#97 al frente
+      left door button#92 al frente
+      right door button#93 al frente
+      blinkers#81: escala = 2
+      left door proxy#211: escala = 2
+      right door proxy#212: escala = 2
+      left door proxy#211: pasar a la capa Layer object#31.expr94"fx")
+      right door proxy#212: pasar a la capa Layer object#31.expr94"fx")
+      Active 7#142 al frente
+      tal lever#242 al frente
+      office flicker#243: escala = 4
+      office flicker#243: transparencia = 255
+      mover office flicker#243 a (0, 0)
+      mover walk fade#110 a (0, 0)
+      tv light#82: escala = 2
+[1] SI cada 0.5s:
+      front ceiling#83.A = azar_entre( - 50, 50)
+      front lamp#84.A = azar_entre( - 50, 100)
+      left door area 2#207.A = azar_entre( - 50, 100) + (tal lever#242.expr14 * 300)
+      right door area 2#208.A = azar_entre( - 50, 100) + (tal lever#242.expr14 * 300)
+[2] SI siempre:
+      front ceiling#83: transparencia = azar_entre( - 150, 20) + front ceiling#83.A
+      front lamp#84: transparencia = azar_entre( - 150, 20) + front lamp#84.A
+      left door area 2#207.B = azar_entre(235, 405) + left door area 2#207.A
+      right door area 2#208.B = azar_entre(235, 405) + right door area 2#208.A
+      left door area 2#207.C = rgb(min(255, left door area 2#207.B), min(255, left door area 2#207.B), min(255, left door area 2#207.B))
+      right door area 2#208.C = rgb(min(255, right door area 2#208.B), min(255, right door area 2#208.B), min(255, right door area 2#208.B))
+      left door area 2#207: color = left door area 2#207.C
+      right door area 2#208: color = right door area 2#208.C
+      left button screen#96: color = left door area 2#207.C
+      right button screen#97: color = right door area 2#208.C
+[3] SI transition#85 reproduce la animacion parado:
+      ocultar transition#85
+[4] SI NO (transition#85 reproduce la animacion parado) Y hid#163 == 0:
+      mostrar transition#85
+[5] SI hid#163 != 0:
+      ocultar transition#85
+[6] SI current direction#86 == 1 Y transition#85 reproduce la animacion parado:
+      ocultar capa "right"
+      ocultar capa "back"
+      ocultar capa "left"
+      mostrar capa "front"
+[7] SI current direction#86 == 2 Y transition#85 reproduce la animacion parado:
+      ocultar capa "front"
+      ocultar capa "back"
+      ocultar capa "left"
+      mostrar capa "right"
+[8] SI current direction#86 == 3 Y transition#85 reproduce la animacion parado:
+      ocultar capa "front"
+      ocultar capa "right"
+      ocultar capa "left"
+      mostrar capa "back"
+[9] SI current direction#86 == 4 Y transition#85 reproduce la animacion parado:
+      ocultar capa "front"
+      ocultar capa "right"
+      ocultar capa "back"
+      mostrar capa "left"
+[10] SI se mantiene la tecla D Y transition#85 es invisible Y camera#91 == 0 Y hid#163 == 0 Y shutting door timer#101 == 0 Y goto what door#109 == 0 Y attacc#215 es invisible Y in door#111 == 0 Y turn cooldown#365 == 0:
+      turn cooldown#365 = 20
+[11] SI current direction#86 < 4:
+      goto direction#87 = current direction#86 + 1
+[12] SI current direction#86 >= 4:
+      goto direction#87 = 1
+[14] SI se mantiene la tecla A Y transition#85 es invisible Y camera#91 == 0 Y shutting door timer#101 == 0 Y in door#111 == 0 Y hid#163 == 0 Y attacc#215 es invisible Y goto what door#109 == 0 Y turn cooldown#365 == 0:
+      turn cooldown#365 = 20
+[15] SI current direction#86 > 1:
+      goto direction#87 = current direction#86 - 1
+[16] SI current direction#86 <= 1:
+      goto direction#87 = 4
+[18] SI current direction#86 == 1 Y goto direction#87 == 2 Y solo una vez mientras siga siendo cierto:
+      transition#85: animacion = animacion_15
+      transition#85: direccion = mascara_dir=1
+      left door proxy#211: animacion = animacion_16
+      right door proxy#212: animacion = animacion_16
+[19] SI current direction#86 == 2 Y goto direction#87 == 3 Y solo una vez mientras siga siendo cierto:
+      transition#85: animacion = animacion_14
+      transition#85: direccion = mascara_dir=1
+[20] SI current direction#86 == 3 Y goto direction#87 == 4 Y solo una vez mientras siga siendo cierto:
+      transition#85: animacion = animacion_13
+      transition#85: direccion = mascara_dir=1
+[21] SI current direction#86 == 4 Y goto direction#87 == 1 Y solo una vez mientras siga siendo cierto:
+      transition#85: animacion = animacion_12
+      transition#85: direccion = mascara_dir=1
+      left door proxy#211: animacion = animacion_15
+      right door proxy#212: animacion = animacion_15
+[22] SI current direction#86 == 1 Y goto direction#87 == 4 Y solo una vez mientras siga siendo cierto:
+      transition#85: animacion = animacion_12
+      transition#85: direccion = mascara_dir=65536
+      left door proxy#211: animacion = animacion_14
+      right door proxy#212: animacion = animacion_14
+[23] SI current direction#86 == 4 Y goto direction#87 == 3 Y solo una vez mientras siga siendo cierto:
+      transition#85: animacion = animacion_13
+      transition#85: direccion = mascara_dir=65536
+[24] SI current direction#86 == 3 Y goto direction#87 == 2 Y solo una vez mientras siga siendo cierto:
+      transition#85: animacion = animacion_14
+      transition#85: direccion = mascara_dir=65536
+[25] SI current direction#86 == 2 Y goto direction#87 == 1 Y solo una vez mientras siga siendo cierto:
+      transition#85: animacion = animacion_15
+      transition#85: direccion = mascara_dir=65536
+      left door proxy#211: animacion = animacion_17
+      right door proxy#212: animacion = animacion_17
+[26] SI transition#85 termino la animacion animacion_15 Y goto direction#87 == 2:
+      current direction#86 = goto direction#87
+      goto direction#87 = 0
+[27] SI transition#85 termino la animacion animacion_15 Y goto direction#87 == 1:
+      current direction#86 = goto direction#87
+      goto direction#87 = 0
+[28] SI transition#85 termino la animacion animacion_14 Y goto direction#87 == 3:
+      current direction#86 = goto direction#87
+      goto direction#87 = 0
+[29] SI transition#85 termino la animacion animacion_14 Y goto direction#87 == 2:
+      current direction#86 = goto direction#87
+      goto direction#87 = 0
+[30] SI transition#85 termino la animacion animacion_13 Y goto direction#87 == 4:
+      current direction#86 = goto direction#87
+      goto direction#87 = 0
+[31] SI transition#85 termino la animacion animacion_13 Y goto direction#87 == 3:
+      current direction#86 = goto direction#87
+      goto direction#87 = 0
+[32] SI transition#85 termino la animacion animacion_12 Y goto direction#87 == 4:
+      current direction#86 = goto direction#87
+      goto direction#87 = 0
+[33] SI transition#85 termino la animacion animacion_12 Y goto direction#87 == 1:
+      current direction#86 = goto direction#87
+      goto direction#87 = 0
+[34] SI turn cooldown#365 > 0:
+      turn cooldown#365 -= 1
+
+=== GRUPO grupo_99 ===
+[36] SI al iniciar la pantalla:
+      cam#122: escala = 2
+      ?acc[2,34] cam button#125 (A, 0)
+      cam button#125.A = abs(cam button#125.A - cam button#125.expr15)
+      cam#122 al fondo
+      [grupo_de_objetos_57]: efecto BrightnessContrast.fx
+      [grupo_de_objetos_57]: parametro de efecto "fcontrast", 1
+      static#126: escala = 1.5
+      glitch#128: escala = 2
+      scan2#138: escala = 1.5
+      scan2#138 delante de cam black bg#116
+      scan3#139: escala = 1.5
+      scan3#139 delante de cam black bg#116
+      scan1#140: escala = 1.5
+      scan1#140 delante de cam black bg#116
+      projection#143: escala = 8
+      projection#143.x = 0, 0
+      projection#143 delante de static#126
+      glitch#128: pasar a la capa Layer object#31.expr94"cam")
+      glitch#128 delante de cam black bg#116
+      tal cameras#226 al fondo
+      tal cameras#226 detras de move animations#263
+      tal cameras#226: escala = 2
+[37] SI se mantiene la tecla W Y current direction#86 == 1 Y shutting door timer#101 == 0 Y camera#91 == 0 Y hid#163 == 0 Y hiding#166 == 0 Y table cooldown#167 == 0 Y cantidad de tal shatter#227 == 0 Y transition#85 es invisible Y attacc#215 es invisible:
+      transition#85: animacion = animacion_16
+      transition#85: direccion = mascara_dir=1
+      sonido: reproducir "tv on_mixdown"
+      left door proxy#211: animacion = animacion_12
+      right door proxy#212: animacion = animacion_12
+      mostrar transition#85
+[38] SI se mantiene la tecla S Y current direction#86 == 1 Y camera#91 == 1 Y transition#85 es invisible:
+      transition#85: animacion = animacion_16
+      transition#85: direccion = mascara_dir=65536
+      camera#91 = 0
+      table cooldown#167 = 5
+      sonido: reproducir "tv off"
+      left door proxy#211: animacion = animacion_13
+      right door proxy#212: animacion = animacion_13
+      override window#303.A = 0
+[39] SI transition#85 termino la animacion animacion_16 Y transition#85 mira en mascara_dir=1:
+      camera#91 = 1
+[40] SI camera#91 == 1:
+      mostrar capa "cam"
+      mostrar capa "camoverlays"
+      efecto de pantalla ChannelOffset.fx
+      parametro de efecto "rx", -2
+[41] SI tab#124 == 0:
+      ocultar capa "vents"
+      ocultar capa "1stf"
+      ocultar capa "temp"
+      mostrar capa "2ndf"
+      2nd floor#117: animacion = animacion_12
+      1st floor#118: animacion = parado
+      vent button#119: animacion = parado
+      2nd floor#117 al frente
+      mostrar str.Room#157
+[42] SI tab#124 == 1:
+      ocultar capa "vents"
+      ocultar capa "2ndf"
+      ocultar capa "temp"
+      mostrar capa "1stf"
+      2nd floor#117: animacion = parado
+      vent button#119: animacion = parado
+      1st floor#118: animacion = animacion_12
+      1st floor#118 al frente
+      mostrar str.Room#157
+[43] SI tab#124 == 2:
+      ocultar capa "1stf"
+      ocultar capa "2ndf"
+      ocultar capa "temp"
+      mostrar capa "vents"
+      1st floor#118: animacion = parado
+      2nd floor#117: animacion = parado
+      vent button#119: animacion = animacion_12
+      vent button#119 al frente
+      mostrar str.Room#157
+[44] SI tab#124 == 3:
+      ocultar capa "1stf"
+      ocultar capa "2ndf"
+      ocultar capa "vents"
+      mostrar capa "temp"
+      1st floor#118: animacion = parado
+      2nd floor#117: animacion = parado
+      vent button#119: animacion = parado
+      temp button#120: animacion = animacion_12
+      temp button#120 al frente
+      ocultar str.Room#157
+[46] SI camera#91 == 0:
+      ocultar capa "cam"
+      ocultar capa "2ndf"
+      ocultar capa "vents"
+      ocultar capa "1stf"
+      ocultar capa "camoverlays"
+      ocultar capa "temp"
+      efecto de pantalla CS_Rotate.fx
+      parametro de efecto "fX", 0.5
+      parametro de efecto "fY", 0.5
+[47] SI cam#122: M == 0 y N == 0 Y tab#124 < 2:
+      mover cam#122 a (-1, 0) relativo a cam#122
+      mover tal cameras#226 a (0, 0) relativo a cam#122
+      mover antonette cameras#334 a (0, 0) relativo a cam#122
+[48] SI cam#122: M == 1 y N == 0 Y tab#124 < 2:
+      mover cam#122 a (1, 0) relativo a cam#122
+      mover tal cameras#226 a (0, 0) relativo a cam#122
+      mover antonette cameras#334 a (0, 0) relativo a cam#122
+[49] SI tab#124 >= 2 Y solo una vez mientras siga siendo cierto:
+      mover antonette cameras#334 a (0, 0)
+[50] SI tab#124 >= 2:
+      mover cam#122 a (0, 0)
+[51] SI tab#124 < 2 Y solo una vez mientras siga siendo cierto:
+      cam#122.M = 0
+      cam#122.N = 0
+[52] SI cam#122.M == 0 Y cam#122.y <= -480 Y solo una vez mientras siga siendo cierto:
+      cam#122.N = 100
+      cam#122.M = 1
+[53] SI cam#122.M == 1 Y cam#122.y >= 0 Y solo una vez mientras siga siendo cierto:
+      cam#122.N = 100
+      cam#122.M = 0
+[54] SI cam#122.N > 0:
+      cam#122.N -= 1
+[55] SI siempre:
+      cam button#125: forzar cuadro cam button#125.A - 1
+[56] SI clic izquierdo sobre cam button#125 Y override window#303.A == 0 Y camera#91 == 1 Y cam button#125 es visible:
+      button flash#131 = button flash#131.expr82
+      crear blip#127 en (0, 0)
+      blip#127 delante de cam black bg#116
+      blip#127: escala = 1.5
+      sonido: reproducir "tv change2"
+      glitch#128.A = 30
+      move animations#263.D = 5
+      antonette cameras#334.F = 5
+    [57] SI tab#124 == 0:
+          mover camhitbox#129 a (0, 0) relativo a cam button#125
+          viewing 2nd floor#130 = cam button#125.A
+    [58] SI tab#124 == 1:
+          viewing 1st f#134 = cam button#125.A
+          mover camhitbox 1st#239 a (0, 0) relativo a cam button#125
+    [59] SI tab#124 == 2:
+          viewing vents#136 = cam button#125.A
+          mover camhitbox vnt#240 a (0, 0) relativo a cam button#125
+[61] SI el raton esta sobre [grupo_de_objetos_57]:
+      [grupo_de_objetos_57].H = 3
+[62] SI [grupo_de_objetos_57].I > 0:
+      [grupo_de_objetos_57].I -= 1
+      [grupo_de_objetos_57]: parametro de efecto "fbrightness", 200
+[63] SI [grupo_de_objetos_57]: H > 0 y I == 0:
+      [grupo_de_objetos_57].H -= 1
+      [grupo_de_objetos_57]: parametro de efecto "fbrightness", 50
+[64] SI [grupo_de_objetos_57]: H == 0 y I == 0:
+      [grupo_de_objetos_57]: parametro de efecto "fbrightness", 0
+[65] SI clic izquierdo sobre [grupo_de_objetos_57]:
+      [grupo_de_objetos_57].I = 5
+[66] SI glitch#128.A == 0:
+      ocultar glitch#128
+[67] SI glitch#128.A > 0:
+      mostrar glitch#128
+      glitch#128.A -= 1
+[68] SI siempre:
+      glitch#128: parametro de efecto "width", glitch#128.A
+[69] SI camera#91 == 1 Y solo una vez mientras siga siendo cierto:
+      glitch#128.A = 30
+      crear blip#127 en (0, 0)
+      blip#127: escala = 1.5
+[70] SI blip#127 termino la animacion parado:
+      destruir blip#127
+[71] SI cam button#125.A == viewing 2nd floor#130 Y tab#124 == 0:
+    [72] SI button flash#131 >= button flash#131.expr82 / 2:
+          cam button#125: animacion = animacion_12
+    [73] SI button flash#131 < button flash#131.expr82 / 2:
+          cam button#125: animacion = parado
+[75] SI cam button#125.A != viewing 2nd floor#130 Y tab#124 == 0:
+      cam button#125: animacion = parado
+[76] SI cam button#125.A == viewing 1st f#134 Y tab#124 == 1:
+    [77] SI button flash#131 >= button flash#131.expr82 / 2:
+          cam button#125: animacion = animacion_12
+    [78] SI button flash#131 < button flash#131.expr82 / 2:
+          cam button#125: animacion = parado
+[80] SI cam button#125.A != viewing 1st f#134 Y tab#124 == 1:
+      cam button#125: animacion = parado
+[81] SI cam button#125.A == viewing vents#136 Y tab#124 == 2:
+    [82] SI button flash#131 >= button flash#131.expr82 / 2:
+          cam button#125: animacion = animacion_12
+    [83] SI button flash#131 < button flash#131.expr82 / 2:
+          cam button#125: animacion = parado
+[85] SI cam button#125.A != viewing vents#136 Y tab#124 == 2:
+      cam button#125: animacion = parado
+[86] SI button flash#131 > 0:
+      button flash#131 -= 1
+[87] SI button flash#131 <= 0:
+      button flash#131 = button flash#131.expr82
+[88] SI tab#124 == 0:
+      cam#122: animacion = 10 + viewing 2nd floor#130
+      str.Room#157: mostrar parrafo viewing 2nd floor#130
+[89] SI tab#124 == 1:
+      cam#122: animacion = 10 + viewing 1st f#134
+      str.Room#157: mostrar parrafo viewing 1st f#134
+[90] SI tab#124 == 2:
+      cam#122: animacion = animacion_30
+      cam#122: forzar cuadro ((viewing vents#136 - 20) * 3 + vent frame#137)
+      str.Room#157: mostrar parrafo viewing vents#136
+[91] SI siempre:
+      camera room flicker#132 = azar_entre(0, 500)
+[92] SI viewing 2nd floor#130 < 7 Y tab#124 == 0:
+[93] SI camera room flicker#132 < 480:
+      cam#122: forzar cuadro 0
+[94] SI camera room flicker#132 >= 480:
+      cam#122: forzar cuadro 1
+[96] SI tab#124 == 0 Y viewing 2nd floor#130 >= 7 Y solo una vez mientras siga siendo cierto:
+      cam#122: liberar cuadro
+[97] SI clic izquierdo sobre 2nd floor#117 Y override window#303.A != 2 Y camera#91 == 1:
+      tab#124 = 0
+[98] SI clic izquierdo sobre 1st floor#118 Y override window#303.A != 2 Y camera#91 == 1:
+      tab#124 = 1
+[99] SI clic izquierdo sobre vent button#119 Y camera#91 == 1:
+      tab#124 = 2
+[100] SI tab#124 == 0 Y camera#91 == 1 Y solo una vez mientras siga siendo cierto:
+      crear blip#127 en (0, 0)
+      blip#127 delante de cam black bg#116
+      blip#127: escala = 1.5
+      sonido: reproducir "tv change"
+      glitch#128.A = 30
+      move animations#263.D = 5
+      override window#303.A = 0
+      antonette cameras#334.F = 5
+[101] SI tab#124 == 1 Y camera#91 == 1 Y solo una vez mientras siga siendo cierto:
+      crear blip#127 en (0, 0)
+      blip#127 delante de cam black bg#116
+      blip#127: escala = 1.5
+      sonido: reproducir "tv change"
+      glitch#128.A = 30
+      move animations#263.D = 5
+      override window#303.A = 0
+      antonette cameras#334.F = 5
+[102] SI tab#124 == 2 Y camera#91 == 1 Y solo una vez mientras siga siendo cierto:
+      crear blip#127 en (0, 0)
+      blip#127 delante de cam black bg#116
+      blip#127: escala = 1.5
+      sonido: reproducir "tv change"
+      glitch#128.A = 30
+      move animations#263.D = 5
+      antonette cameras#334.F = 5
+[103] SI tab#124 == 3 Y camera#91 == 1 Y solo una vez mientras siga siendo cierto:
+      sonido: reproducir "tv change"
+      move animations#263.D = 5
+      no signal#218.B = 5
+      override window#303.A = 0
+[104] SI tab#124 >= 2:
+      ocultar projection#143
+[105] SI tab#124 < 2:
+      mostrar projection#143
+[106] SI cada 0.2s:
+      vent frame#137 += 1
+[107] SI vent frame#137 > 2:
+      vent frame#137 = 0
+[108] SI se pulsa la tecla A Y camera#91 == 1:
+[109] SI tab#124 == 0 Y hotkey cooldown#241 == 0:
+      tab#124 = 2
+      hotkey cooldown#241 = 5
+[110] SI tab#124 == 2 Y hotkey cooldown#241 == 0:
+      tab#124 = 1
+      hotkey cooldown#241 = 5
+[111] SI tab#124 == 3 Y hotkey cooldown#241 == 0:
+      tab#124 = 0
+      hotkey cooldown#241 = 5
+[113] SI se pulsa la tecla D Y camera#91 == 1:
+[114] SI tab#124 == 0 Y hotkey cooldown#241 == 0:
+      tab#124 = 3
+      hotkey cooldown#241 = 5
+[115] SI tab#124 == 1 Y hotkey cooldown#241 == 0:
+      tab#124 = 2
+      hotkey cooldown#241 = 5
+[116] SI tab#124 == 2 Y hotkey cooldown#241 == 0:
+      tab#124 = 0
+      hotkey cooldown#241 = 5
+[118] SI hotkey cooldown#241 > 0:
+      hotkey cooldown#241 -= 1
+=== fin de grupo ===
+
+
+=== GRUPO grupo_100 ===
+[121] SI shutting door timer#101 > 0:
+      shutting door timer#101 += 1
+[122] SI shutting what door#100 == 1 Y solo una vez mientras siga siendo cierto:
+      left button screen#96: animacion = 12 + (left door#98.A * 2)
+      ocultar right button screen#97
+[123] SI shutting what door#100 == 2 Y solo una vez mientras siga siendo cierto:
+      right button screen#97: animacion = 12 + (right door#99.A * 2)
+      ocultar left button screen#96
+[125] SI shutting door timer#101 > door shutting duration#102:
+      shutting door timer#101 = 0
+[126] SI shutting what door#100 == 1:
+      left door#98.A += 1
+[127] SI shutting what door#100 == 2:
+      right door#99.A += 1
+[129] SI left door#98.A > 1:
+      left door#98.A = 0
+[130] SI right door#99.A > 1:
+      right door#99.A = 0
+[131] SI clic izquierdo sobre left door click#94 Y current direction#86 == 1 Y camera#91 == 0 Y hid#163 == 0 Y transition#85 es invisible Y left door#98: A == 0 y C == 0 Y old jolly#347.H != 1:
+      left door#98.A = 1
+[132] SI clic izquierdo sobre right door click#95 Y current direction#86 == 1 Y camera#91 == 0 Y hid#163 == 0 Y transition#85 es invisible Y right door#99: A == 0 y C == 0 Y old jolly#347.H != 2:
+      right door#99.A = 1
+[133] SI clic izquierdo sobre left door click#94 Y current direction#86 == 1 Y camera#91 == 0 Y hid#163 == 0 Y transition#85 es invisible Y old jolly#347.H == 1:
+      sonido: reproducir "188013__isaac200000__error"
+[134] SI clic izquierdo sobre right door click#95 Y current direction#86 == 1 Y camera#91 == 0 Y hid#163 == 0 Y transition#85 es invisible Y old jolly#347.H == 2:
+      sonido: reproducir "188013__isaac200000__error"
+[135] SI left door#98.A == 0 Y left door 2#209.A < 11 Y cada 0.03s:
+      left door 2#209.A += 1
+[136] SI left door#98.A == 1 Y left door 2#209.A > 0 Y cada 0.03s:
+      left door 2#209.A -= 1
+[137] SI right door#99.A == 0 Y right door 2#210.A < 11 Y cada 0.03s:
+      right door 2#210.A += 1
+[138] SI right door#99.A == 1 Y right door 2#210.A > 0 Y cada 0.03s:
+      right door 2#210.A -= 1
+[139] SI siempre:
+      left door 2#209: forzar cuadro left door 2#209.A
+      right door 2#210: forzar cuadro right door 2#210.A
+      left door pie#223 = 1000 - left door#98.B
+      right door pie#224 = 1000 - right door#99.B
+[140] SI left door#98: A == 0 y C == 0 Y left button screen#96.A == 0:
+      left button screen#96: animacion = animacion_14
+      ocultar left door proxy#211
+      ocultar left door#98
+      left door#98.B = 0
+[141] SI right door#99: A == 0 y C == 0 Y right button screen#97.A == 0:
+      right button screen#97: animacion = animacion_14
+      ocultar right door proxy#212
+      ocultar right door#99
+      right door#99.B = 0
+[142] SI left door#98.A == 1:
+      left button screen#96: animacion = animacion_12
+      mostrar left door proxy#211
+      mostrar left door#98
+[143] SI solo una vez mientras siga siendo cierto:
+      sonido: reproducir "office door close"
+    [144] SI left door#98.B < door shut duration#225:
+          left door#98.B += 1
+[146] SI right door#99.A == 1:
+      right button screen#97: animacion = animacion_12
+      mostrar right door proxy#212
+      mostrar right door#99
+    [147] SI right door#99.B < door shut duration#225:
+          right door#99.B += 1
+[148] SI solo una vez mientras siga siendo cierto:
+      sonido: reproducir "office door close"
+[150] SI left door#98.B >= door shut duration#225 Y cantidad de tal shatter#227 == 0:
+      left door#98.A = 0
+[151] SI solo una vez mientras siga siendo cierto:
+      sonido: reproducir "office door open"
+[153] SI right door#99.B >= door shut duration#225 Y cantidad de tal shatter#227 == 0:
+      right door#99.A = 0
+[154] SI solo una vez mientras siga siendo cierto:
+      sonido: reproducir "office door open"
+[156] SI transition#85 es visible:
+      ocultar left door pie#223
+      ocultar right door pie#224
+[157] SI current direction#86 != 1:
+      ocultar left door pie#223
+      ocultar right door pie#224
+[158] SI current direction#86 == 1 Y left door#98.A == 0:
+      ocultar left door pie#223
+[159] SI current direction#86 == 1 Y right door#99.A == 0:
+      ocultar right door pie#224
+[160] SI al iniciar la pantalla:
+      left door pie#223 maximo = door shut duration#225
+      right door pie#224 maximo = door shut duration#225
+[161] SI hid#163 == 1:
+      ocultar left door pie#223
+      ocultar right door pie#224
+[162] SI hiding#166 == 1:
+      ocultar right door pie#224
+      ocultar left door pie#223
+[163] SI camera#91 == 1:
+      ocultar right door pie#224
+      ocultar left door pie#223
+[164] SI left door#98.A == 1 Y hiding#166 == 0 Y hid#163 == 0 Y transition#85 es invisible Y current direction#86 == 1 Y camera#91 == 0:
+      mostrar left door pie#223
+[165] SI right door#99.A == 1 Y hiding#166 == 0 Y hid#163 == 0 Y transition#85 es invisible Y current direction#86 == 1 Y camera#91 == 0:
+      mostrar right door pie#224
+[166] SI left button screen#96.A == 1:
+      left button screen#96: animacion = animacion_15
+[167] SI right button screen#97.A == 1:
+      right button screen#97: animacion = animacion_15
+[168] SI in door#111 == 2 Y solo una vez mientras siga siendo cierto:
+      undertable flash#272: forzar direccion mascara_dir=65536
+[169] SI in door#111 == 4 Y solo una vez mientras siga siendo cierto:
+      undertable flash#272: forzar direccion mascara_dir=1
+[170] SI hid#163 == 1 Y solo una vez mientras siga siendo cierto:
+      undertable flash#272: forzar direccion mascara_dir=1
+=== fin de grupo ===
+
+
+=== GRUPO grupo_102 ===
+[173] SI al iniciar la pantalla:
+      fl glow#105: escala = 2
+      crear fl overlay#104 en (594, 442)
+      left door#98: pasar a la capa 1
+      right door#99: pasar a la capa 1
+      crear fl overlay 2#106 en (1417, -44)
+      left door eyes#213 detras de left door#98
+      right door eyes#214 detras de right door#99
+      fl overlay#104: escala = 3
+      fl overlay 2#106: escala = 3
+[174] SI expr[-6,0] < fl overlay#104.x Y expr[-6,0] > expr[-3,2]:
+      fl overlay#104.x = fl overlay#104.x - (fl overlay#104.expr32expr[-6,0], fl overlay#104.y) * val(fl overlay#104.expr19))
+[175] SI expr[-6,0] > fl overlay#104.x Y expr[-6,0] < expr[-3,3]:
+      fl overlay#104.x = fl overlay#104.x + (fl overlay#104.expr32expr[-6,0], fl overlay#104.y) * val(fl overlay#104.expr19))
+[176] SI expr[-6,1] < fl overlay#104.y Y expr[-6,1] > expr[-3,4]:
+      fl overlay#104.y = fl overlay#104.y - (fl overlay#104.expr32fl overlay#104.x, expr[-6,1]) * val(fl overlay#104.expr19))
+[177] SI expr[-6,1] > fl overlay#104.y Y expr[-6,1] < expr[-3,5]:
+      fl overlay#104.y = fl overlay#104.y + (fl overlay#104.expr32fl overlay#104.x, expr[-6,1]) * val(fl overlay#104.expr19))
+[178] SI siempre:
+      mover fl glow#105 a (0, 0) relativo a fl overlay#104
+      mover fl overlay 2#106 a (0, 0) relativo a fl overlay#104
+      fl glow#105: transparencia = Layer object#31.expr104"lit") + 200
+      ?acc[35,130] Layer object#31 ("doors lit", Layer object#31.expr104"lit"))
+[179] SI flashlight#107 > 0:
+      ?acc[35,130] Layer object#31 ("lit", 0)
+      flashlight#107 -= 1
+      west door eyes#264: transparencia = west door eyes#264.expr32fl overlay#104.x, fl overlay#104.y)
+      east door eyes#265: transparencia = east door eyes#265.expr32fl overlay#104.x, fl overlay#104.y)
+[180] SI left door 2#209.A <= 0 Y solo una vez mientras siga siendo cierto:
+      left door#98: transparencia = 0
+[181] SI left door 2#209.A > 0 Y solo una vez mientras siga siendo cierto:
+      left door#98: transparencia = 255
+[182] SI right door 2#210.A <= 0 Y solo una vez mientras siga siendo cierto:
+      right door#99: transparencia = 0
+[183] SI right door 2#210.A > 0 Y solo una vez mientras siga siendo cierto:
+      right door#99: transparencia = 255
+[185] SI flashlight#107 <= 0:
+      west door eyes#264: transparencia = 255
+      east door eyes#265: transparencia = 255
+[186] SI se mantiene la tecla CTRL Y transition#85 es invisible Y attacc#215 es invisible Y shutting door timer#101 == 0 Y camera#91 == 0 Y in door#111 == 0 Y hid#163 == 0 Y cantidad de tal shatter#227 == 0 Y NO (tal lever#242 reproduce la animacion animacion_12) Y NO (tal lever#242 reproduce la animacion animacion_13):
+      flashlight#107 = 2
+      flashlight use#155 = 2
+[187] SI se mantiene la tecla CTRL Y attacc#215 es invisible Y transition#85 es invisible Y in door#111 > 0 Y in door#111 != 3:
+      flashlight use#155 = 2
+      flashlight hallway#112 = 2
+      undertable flash#272.A = 2
+[188] SI se mantiene la tecla CTRL Y hid#163 == 1:
+      flashlight use#155 = 2
+      flashlight under#271 = 2
+[189] SI current direction#86 == 1:
+      Active#103: animacion = parado
+[190] SI current direction#86 == 2:
+      Active#103: animacion = animacion_12
+[191] SI current direction#86 == 3:
+      Active#103: animacion = animacion_13
+[192] SI current direction#86 == 4:
+      Active#103: animacion = animacion_14
+[193] SI flashlight use#155 > 0:
+      flashlight use#155 -= 1
+      flashlight bar#150 -= 4
+[194] SI flashlight use#155 > 0 Y solo una vez mientras siga siendo cierto:
+      sonido: parar "flashlight off"
+      sonido: reproducir "flashlight on"
+[195] SI flashlight use#155 == 0 Y solo una vez mientras siga siendo cierto:
+      sonido: parar "flashlight on"
+      sonido: reproducir "flashlight off"
+[196] SI left door 2#209.A <= 0:
+      left door eyes#213: transparencia = 0
+      old tweet left door#340.A = 0
+[197] SI left door 2#209.A > 10:
+      left door eyes#213: transparencia = 0
+      old tweet left door#340.A = 0
+[198] SI left door 2#209: A > 0 y A < 10:
+      left door eyes#213: transparencia = 255
+      old tweet left door#340.A = 255
+[199] SI right door 2#210.A <= 0:
+      right door eyes#214: transparencia = 0
+      old tweet right door#339.A = 0
+[200] SI right door 2#210.A > 10:
+      right door eyes#214: transparencia = 0
+      old tweet right door#339.A = 0
+[201] SI right door 2#210: A > 0 y A < 10:
+      right door eyes#214: transparencia = 255
+      old tweet right door#339.A = 255
+[202] SI flashlight#107 <= 0 Y flashlight under#271 <= 0:
+      ?acc[35,130] Layer object#31 ("lit", 255)
+[203] SI flashlight under#271 > 0:
+      ?acc[35,130] Layer object#31 ("lit", 0)
+[204] SI undertable flash#272.A > 0:
+      undertable flash#272.A -= 1
+      mostrar undertable flash#272
+[205] SI undertable flash#272.A <= 0:
+      ocultar undertable flash#272
+=== fin de grupo ===
+
+
+=== GRUPO grupo_119 ===
+[208] SI al iniciar la pantalla:
+      walk fade#110: escala = 4
+      walk fade#110: transparencia = 255
+      mover right hallway#108 a (0, 0)
+      mover right corridor lit#113 a (0, 0)
+      mover left corridor#114 a (0, 0)
+      mover left corridor lit#115 a (0, 0)
+[209] SI walk fade#110.A == 0:
+      walk fade#110: transparencia = walk fade#110.alfa + walk fade#110.B
+[210] SI walk fade#110.A == 1:
+      walk fade#110: transparencia = walk fade#110.alfa - walk fade#110.B
+[211] SI se mantiene la tecla W Y table cooldown#167 == 0 Y hid#163 == 0 Y current direction#86 != 1 Y transition#85 es invisible Y goto what door#109 == 0 Y walk fade#110.A == 0 Y in door#111 == 0:
+      goto what door#109 = current direction#86
+      walk fade#110.A = 1
+      walk fade#110.B = 20
+[212] SI se mantiene la tecla S Y transition#85 es invisible Y solo una vez mientras siga siendo cierto Y in door#111 > 0:
+      walk fade#110.B = 10
+      table cooldown#167 = 5
+      [213] SI in door#111 == 2:
+            transition#85: animacion = animacion_17
+            transition#85: direccion = mascara_dir=65536
+            in door#111 = 0
+            mostrar transition#85
+      [214] SI in door#111 == 3:
+            transition#85: animacion = animacion_19
+            transition#85: direccion = mascara_dir=65536
+            in door#111 = 0
+            mostrar transition#85
+      [215] SI in door#111 == 4:
+            transition#85: animacion = animacion_18
+            transition#85: direccion = mascara_dir=65536
+            in door#111 = 0
+            mostrar transition#85
+[217] SI transition#85 termino la animacion animacion_20 Y goto what door#109 > 0:
+      in door#111 = goto what door#109
+      goto what door#109 = 0
+      walk fade#110.A = 0
+      walk fade#110: transparencia = 255
+    [218] SI current direction#86 == 2:
+          transition#85: animacion = animacion_17
+          transition#85: direccion = mascara_dir=1
+          mostrar transition#85
+    [219] SI current direction#86 == 3:
+          transition#85: animacion = animacion_19
+          transition#85: direccion = mascara_dir=1
+          mostrar transition#85
+    [220] SI current direction#86 == 4:
+          transition#85: animacion = animacion_18
+          transition#85: direccion = mascara_dir=1
+          mostrar transition#85
+[222] SI walk fade#110.A == 1 Y walk fade#110.alfa <= 0 Y goto what door#109 > 0 Y solo una vez mientras siga siendo cierto:
+      transition#85: animacion = animacion_20
+      mostrar transition#85
+[223] SI in door#111 != 2:
+      ocultar right hallway#108
+[224] SI in door#111 == 2:
+      mostrar right hallway#108
+[225] SI in door#111 != 3:
+      ocultar elevator button area bg#250
+      ocultar elevator button#251
+[226] SI in door#111 == 3:
+      mostrar elevator button area bg#250
+      mostrar elevator button#251
+[227] SI in door#111 != 4:
+      ocultar left corridor#114
+[228] SI in door#111 == 4:
+      mostrar left corridor#114
+[229] SI transition#85 termino la animacion animacion_20 Y goto what door#109 == 0:
+      walk fade#110: transparencia = 0
+[230] SI transition#85 termino la animacion animacion_17 Y transition#85 mira en mascara_dir=65536:
+      transition#85: animacion = animacion_20
+[231] SI transition#85 termino la animacion animacion_18 Y transition#85 mira en mascara_dir=65536:
+      transition#85: animacion = animacion_20
+[232] SI transition#85 termino la animacion animacion_19 Y transition#85 mira en mascara_dir=65536:
+      transition#85: animacion = animacion_20
+[233] SI flashlight hallway#112 > 0:
+      flashlight hallway#112 -= 1
+      mostrar right corridor lit#113
+      mostrar left corridor lit#115
+[234] SI flashlight hallway#112 == 0:
+      ocultar right corridor lit#113
+      ocultar left corridor lit#115
+[235] SI [grupo_de_objetos_4].F == 2 Y [grupo_de_objetos_4] toca west door area#237:
+      mostrar west door eyes#264
+      west door eyes#264.A = 2
+[236] SI [grupo_de_objetos_4].F == 2 Y [grupo_de_objetos_4] toca east door area#238:
+      mostrar east door eyes#265
+      east door eyes#265.A = 2
+[237] SI west door eyes#264.A > 0:
+      west door eyes#264.A -= 1
+[238] SI east door eyes#265.A > 0:
+      east door eyes#265.A -= 1
+[239] SI west door eyes#264.A <= 0:
+      ocultar west door eyes#264
+[240] SI east door eyes#265.A <= 0:
+      ocultar east door eyes#265
+[241] SI NO (transition#85 reproduce la animacion animacion_20) Y solo una vez mientras siga siendo cierto:
+      transition#85: escala = 2
+      mostrar walk fade#110
+[242] SI transition#85 reproduce la animacion animacion_20 Y solo una vez mientras siga siendo cierto:
+      transition#85: escala = 4
+      ocultar walk fade#110
+      walk vol#64 = 200
+=== fin de grupo ===
+
+
+=== GRUPO grupo_117 ===
+[245] SI transition#85 es visible:
+      ocultar Active 8#144
+      ocultar Active 9#145
+      ocultar Active 10#146
+      ocultar Active 11#148
+      ocultar Active 12#149
+      ocultar flashlight bar#150
+[246] SI transition#85 es invisible Y hid#163 == 0:
+      mostrar Active 10#146
+      Active 12#149: animacion = parado
+      ocultar ui.drag chair#169
+[247] SI camera#91 == 0:
+      Active 8#144.y = 540
+      Active 9#145.y = 540, expr[-3,3] - ui margin pixels#147
+      Active 8#144.x = expr[-3,2] + ui margin pixels#147
+      ui margin pixels#147 = 40
+[248] SI camera#91 == 1:
+      Active 9#145.x = temp button#120.x + temp button#120.expr40 + Active 9#145.expr40 + ui margin pixels#147, 2nd floor#117.y - (2nd floor#117.expr41 / 2)
+      Active 8#144.x = 1st floor#118.x - Active 9#145.expr40 - ui margin pixels#147, 2nd floor#117.y - (2nd floor#117.expr41 / 2)
+      ui margin pixels#147 = 10
+      Active 10#146: animacion = animacion_12
+      ocultar Active 11#148
+      ocultar Active 12#149
+      ocultar flashlight bar#150
+[249] SI siempre:
+      flashlight bar#150 += 2
+      ui.drag chair#169.x = chair center#168.x
+[250] SI camera#91 == 0 Y in door#111 == 0:
+      Active 10#146: animacion = parado
+[251] SI camera#91 == 0 Y in door#111 > 0:
+      Active 10#146: animacion = animacion_12
+      ocultar Active 12#149
+[252] SI in door#111 > 0:
+      ocultar Active 8#144
+      ocultar Active 9#145
+[253] SI transition#85 es invisible Y in door#111 == 0 Y hid#163 == 0:
+      mostrar Active 8#144
+      mostrar Active 9#145
+[254] SI transition#85 es invisible Y camera#91 == 0 Y in door#111 != 3:
+      mostrar Active 11#148
+      mostrar flashlight bar#150
+[255] SI transition#85 es invisible Y camera#91 == 0 Y in door#111 == 0:
+      mostrar Active 12#149
+[256] SI hid#163 == 1:
+      ocultar Active 8#144
+      ocultar Active 9#145
+      ocultar Active 10#146
+      Active 12#149: animacion = animacion_12
+      mostrar ui.drag chair#169
+[257] SI in door#111 == 3:
+      ocultar Active 11#148
+      ocultar flashlight bar#150
+[258] SI global[1] == 0 Y solo una vez mientras siga siendo cierto:
+      ocultar [grupo_de_objetos_4]
+      ocultar twt floor 1 proxy#258
+      ocultar george floor 1 prox#283
+      ocultar george vent proxy#284
+      ocultar maxie floor1 prox#287
+      ocultar maxie vent proxy#288
+      ocultar tal vents proxy#236
+      ocultar tal floor 1 proxy#233
+      destruir STR.AIWHATFLOOR#362
+[259] SI STR.AIWHATFLOOR#362 flag0 ON:
+      STR.AIWHATFLOOR#362: texto = "This string shows which floor the animos are. 0=1st floor, 1=vents, 2=2nd floor." + sys.fn47( + "Decayed animos and G. Jolly are always at 2nd floor." + sys.fn47( + "-----------------" + sys.fn47( + "MAXIE: LEVEL " + str(Maxie#286.F) + sys.fn47( + "GEORGE: LEVEL " + str(george#281.F) + sys.fn47( + "TWEETIE: LEVEL " + str(twt#257.F) + sys.fn47( + "TAL: LEVEL " + str(tal#216.F) + sys.fn47( + sys.fn47( + "CLICK to hide"
+[260] SI STR.AIWHATFLOOR#362 flag0 OFF:
+      STR.AIWHATFLOOR#362: texto = "CLICK to show debug info"
+[261] SI clic izquierdo sobre STR.AIWHATFLOOR#362:
+      STR.AIWHATFLOOR#362 invertir flag0
+=== fin de grupo ===
+
+
+=== GRUPO grupo_116 ===
+[264] SI clic izquierdo sobre temp button#120 Y override window#303.A != 2 Y camera#91 == 1:
+      tab#124 = 3
+[265] SI tab#124 == 3:
+      cam#122: animacion = animacion_31
+[266] SI al iniciar la pantalla:
+      ?acc[2,34] temperature block#178 (A, 0)
+      temperature block#178.A = abs(temperature block#178.A - temperature block#178.expr15)
+      break what block floor#181 = azar_entre(1, 4)
+[267] SI temp button#120.A == 0:
+      temp attic#174: animacion = animacion_12
+      temp upper#175: animacion = parado
+      temp 2nd#176: animacion = parado
+      temp 1st#177: animacion = parado
+      temperature block#178: animacion = animacion_12
+[268] SI temp button#120.A == 1:
+      temp upper#175: animacion = animacion_12
+      temp 2nd#176: animacion = parado
+      temp 1st#177: animacion = parado
+      temp attic#174: animacion = parado
+      temperature block#178: animacion = animacion_13
+[269] SI temp button#120.A == 2:
+      temp 2nd#176: animacion = animacion_12
+      temp attic#174: animacion = parado
+      temp upper#175: animacion = parado
+      temp 1st#177: animacion = parado
+      temperature block#178: animacion = animacion_12
+[270] SI temp button#120.A == 3:
+      temp 1st#177: animacion = animacion_12
+      temp 2nd#176: animacion = parado
+      temp upper#175: animacion = parado
+      temp attic#174: animacion = parado
+      temperature block#178: animacion = animacion_13
+[271] SI clic izquierdo sobre temp attic#174 Y camera#91 == 1 Y tab#124 == 3:
+      floor temp 1#183 = 0
+      floor temp 2#184 = 0
+      floor temp 3#185 = 0
+      floor temp 4#186 = 0
+      temp button#120.A = 0
+      repetir bucle "gettemp" 15 veces
+[272] SI clic izquierdo sobre temp upper#175 Y camera#91 == 1 Y tab#124 == 3:
+      floor temp 1#183 = 0
+      floor temp 2#184 = 0
+      floor temp 3#185 = 0
+      floor temp 4#186 = 0
+      temp button#120.A = 1
+      repetir bucle "gettemp" 15 veces
+[273] SI clic izquierdo sobre temp 2nd#176 Y tab#124 == 3 Y camera#91 == 1:
+      floor temp 1#183 = 0
+      floor temp 2#184 = 0
+      floor temp 3#185 = 0
+      floor temp 4#186 = 0
+      temp button#120.A = 2
+      repetir bucle "gettemp" 15 veces
+[274] SI clic izquierdo sobre temp 1st#177 Y tab#124 == 3 Y camera#91 == 1:
+      floor temp 4#186 = 0
+      floor temp 3#185 = 0
+      floor temp 2#184 = 0
+      floor temp 1#183 = 0
+      temp button#120.A = 3
+      repetir bucle "gettemp" 15 veces
+[275] SI cada 6.5s Y random(3) == 0:
+      break what block floor#181 = azar_entre(1, 4)
+[276] SI cada 0.8s Y azar_entre(0, 20) < Temperature AI#323:
+      break what block#180 = azar_entre(1, 15)
+      temperature blocks array#179[break what block#180, break what block floor#181] = temperature blocks array#179.expr86break what block#180, break what block floor#181) + 1
+      repetir bucle "checktemp" 1 veces
+[277] SI en cada vuelta del bucle "comaBreakTemps":
+      break what block#180 = azar_entre(1, 15)
+      temperature blocks array#179[break what block#180, break what block floor#181] = temperature blocks array#179.expr86break what block#180, break what block floor#181) + 1
+      repetir bucle "checktemp" 1 veces
+[278] SI cada 0.5s:
+      floor temp 1#183 = 0
+      floor temp 2#184 = 0
+      floor temp 3#185 = 0
+      floor temp 4#186 = 0
+      repetir bucle "gettemp" 15 veces
+[279] SI en cada vuelta del bucle "gettemp":
+      floor temp 1#183 += temperature blocks array#179.expr86sys.fn46("gettemp"), 1)
+      floor temp 2#184 += temperature blocks array#179.expr86sys.fn46("gettemp"), 2)
+      floor temp 3#185 += temperature blocks array#179.expr86sys.fn46("gettemp"), 3)
+      floor temp 4#186 += temperature blocks array#179.expr86sys.fn46("gettemp"), 4)
+[280] SI siempre:
+      floor temp display 1#194 = 65 - (floor temp 1#183 / temperature divisor#188)
+      floor temp display 2#195 = 65 + (floor temp 2#184 / temperature divisor#188)
+      floor temp display 3#196 = 65 - (floor temp 3#185 / temperature divisor#188)
+      floor temp display 4#197 = 65 + (floor temp 4#186 / temperature divisor#188)
+      temperature block#178: forzar cuadro temperature blocks array#179.expr86temperature block#178.A, temp button#120.A + 1)
+[281] SI el raton esta sobre temperature block#178 Y temperature block#178 es visible Y temperature block#178 cuadro_de_animacion > 0 Y boton del raton mantenido Y solo una vez mientras siga siendo cierto:
+      temperature blocks array#179[temperature block#178.A, temp button#120.A + 1] = temperature blocks array#179.expr86temperature block#178.A, temp button#120.A + 1) - 1
+      [grupo_de_objetos_57].I = 5
+[282] SI en cada vuelta del bucle "checktemp" Y temperature blocks array#179.expr86break what block#180, break what block floor#181) > 5:
+      temperature blocks array#179[break what block#180, break what block floor#181] = 5
+[283] SI floor temp 1#183 < temperature breaking point#193:
+      ocultar warn floor 1#189
+      warn floor 1#189.A = 0
+[284] SI floor temp 1#183 >= temperature breaking point#193:
+      mostrar warn floor 1#189
+      warn floor 1#189.A = 1
+[285] SI floor temp 2#184 < temperature breaking point#193:
+      ocultar warn floor 2#190
+      warn floor 2#190.A = 0
+[286] SI floor temp 2#184 >= temperature breaking point#193:
+      mostrar warn floor 2#190
+      warn floor 2#190.A = 1
+[287] SI floor temp 3#185 < temperature breaking point#193:
+      ocultar warn floor 3#191
+      warn floor 3#191.A = 0
+[288] SI floor temp 3#185 >= temperature breaking point#193:
+      mostrar warn floor 3#191
+      warn floor 3#191.A = 1
+[289] SI floor temp 4#186 < temperature breaking point#193:
+      ocultar warn floor 4#192
+      warn floor 4#192.A = 0
+[290] SI floor temp 4#186 >= temperature breaking point#193:
+      mostrar warn floor 4#192
+      warn floor 4#192.A = 1
+[291] SI tab#124 != 3 Y warn floor 1#189.A + warn floor 2#190.A + warn floor 3#191.A + warn floor 4#192.A <= 0 Y solo una vez mientras siga siendo cierto:
+      temp button#120: animacion = parado
+[292] SI tab#124 != 3 Y warn floor 1#189.A + warn floor 2#190.A + warn floor 3#191.A + warn floor 4#192.A > 0 Y solo una vez mientras siga siendo cierto:
+      temp button#120: animacion = animacion_13
+[293] SI warn floor 1#189.A + warn floor 2#190.A + warn floor 3#191.A + warn floor 4#192.A > 0 Y attacc#215 es invisible Y cada 0.7s:
+      sonido: reproducir "warn vents"
+[294] SI warn floor 1#189.A + warn floor 2#190.A + warn floor 3#191.A + warn floor 4#192.A > 0 Y camera#91 == 0:
+      mostrar Active 23#315
+[295] SI warn floor 1#189.A + warn floor 2#190.A + warn floor 3#191.A + warn floor 4#192.A <= 0 Y solo una vez mientras siga siendo cierto:
+      ocultar Active 23#315
+[296] SI camera#91 == 1 Y solo una vez mientras siga siendo cierto:
+      ocultar Active 23#315
+=== fin de grupo ===
+
+
+=== GRUPO grupo_116 ===
+[299] SI expr[-6,0] < scroll#159.x - 300 Y scroll#159.y > 960 Y hid#163 == 1:
+      scroll#159.x = scroll#159.x - (scroll#159.expr32expr[-6,0] + 300, scroll#159.y) * val(scroll#159.expr19))
+[300] SI expr[-6,0] > scroll#159.x + 300 Y scroll#159.y < expr[-3,6] - 960 Y hid#163 == 1:
+      scroll#159.x = scroll#159.x + (scroll#159.expr32expr[-6,0] - 300, scroll#159.y) * val(scroll#159.expr19))
+[301] SI hid#163 == 1:
+      camara X = scroll#159.x
+      chair lit right#164: transparencia = chair lit right#164.expr32expr[-3,6], chair lit right#164.y) * 0.2 - 100
+      chair lit left#165: transparencia = chair lit left#165.expr320, chair lit left#165.y) * 0.2 - 100
+[302] SI al iniciar la pantalla:
+      projection 2#160: escala = 8
+      projection 2#160.x = 0, 0
+      projection 2#160 al fondo
+      crear chair lit right#164 en (0, 0) relativo a chair shadow#162
+      crear chair lit left#165 en (0, 0) relativo a chair shadow#162
+      Active 17#161 al frente
+      sonido: repetir "chair noises_mixdown" (sin fin)
+      Active 17#161: escala = 4
+      undertable flash#272: escala = 4
+      Active 2#273: escala = 2
+      Active 16#274: escala = 4
+      Active 20#275: escala = 4
+      hid bg#158: escala = 2
+[303] SI chair center#168.x < chair shadow#162.x:
+      chair shadow#162.x = chair shadow#162.x - (chair shadow#162.expr32chair center#168.x, chair shadow#162.y) * 0.1)
+      mover chair lit right#164 a (0, 0) relativo a chair shadow#162
+      mover chair lit left#165 a (0, 0) relativo a chair shadow#162
+      mover Active 2#273 a (0, 0) relativo a chair shadow#162
+[304] SI chair center#168.x > chair shadow#162.x:
+      chair shadow#162.x = chair shadow#162.x + (chair shadow#162.expr32chair center#168.x, chair shadow#162.y) * 0.1)
+      mover chair lit right#164 a (0, 0) relativo a chair shadow#162
+      mover chair lit left#165 a (0, 0) relativo a chair shadow#162
+      mover Active 2#273 a (0, 0) relativo a chair shadow#162
+[305] SI hid#163 == 0:
+      ocultar capa "table"
+      ocultar projection 2#160
+      camara X = 960
+      ocultar Active 2#273
+      ocultar Active 16#274
+      ocultar Active 20#275
+[306] SI hid#163 == 1:
+      mostrar capa "table"
+      mostrar projection 2#160
+      mostrar Active 2#273
+      mostrar Active 16#274
+      mostrar Active 20#275
+[307] SI solo una vez mientras siga siendo cierto:
+      current direction#86 = 3
+[309] SI se pulsa la tecla S Y hid#163 == 0 Y camera#91 == 0 Y in door#111 == 0 Y shutting door timer#101 == 0 Y table cooldown#167 == 0 Y attacc#215 es invisible Y transition#85 es invisible:
+      walk fade#110.A = 1
+      walk fade#110.B = 10
+      hiding#166 = 1
+      sonido: reproducir "hide"
+      hid#163.A = current direction#86
+[310] SI se pulsa la tecla W Y gas effect#316.A == 0 Y hid#163 == 1:
+      walk fade#110.A = 1
+      walk fade#110.B = 10
+      hiding#166 = 1
+      table cooldown#167 = 5
+      sonido: reproducir "unhide"
+      current direction#86 = hid#163.A
+[311] SI hid#163 == 1 Y force unhide#268 == 1 Y solo una vez mientras siga siendo cierto:
+      walk fade#110.A = 1
+      walk fade#110.B = 10
+      hiding#166 = 1
+      table cooldown#167 = 5
+      sonido: reproducir "unhide"
+[312] SI walk fade#110.alfa <= 0 Y walk fade#110.A == 1 Y hiding#166 == 1 Y cada 0.4s:
+      walk fade#110.A = 0
+      hiding#166 = 0
+      hid#163 += 1
+[313] SI hid#163 > 1:
+      hid#163 = 0
+[314] SI table cooldown#167 > 0:
+      table cooldown#167 -= 1
+[315] SI siempre:
+      sonido: volumen de "chair noises_mixdown" = sfx.chair#173
+      sfx.chair#173 -= 3
+[316] SI chair center#168.x > chair shadow#162.x + 100:
+      sfx.chair#173 = 120
+[317] SI chair center#168.x < chair shadow#162.x - 100:
+      sfx.chair#173 = 120
+[318] SI flashlight under#271 > 0:
+      flashlight under#271 -= 1
+      undertable flash#272.A = 2
+=== fin de grupo ===
+
+
+=== GRUPO grupo_97 ===
+[321] SI shutting door timer#101 == 0 Y solo una vez mientras siga siendo cierto:
+      sonido: repetir "ambience_mixdown" (sin fin)
+      sonido: repetir "amb_humm" (sin fin)
+[322] SI siempre:
+      sonido: paneo de "amb_humm" = sfx.amb_humm pan#170
+      sonido: volumen de "amb_danger" = danger zone#266.A
+      sonido: volumen de "danger2" = danger zone#266.B
+[323] SI goto direction#87 == 1 Y sfx.amb_humm pan#170 > 0:
+      sfx.amb_humm pan#170 -= 5
+[324] SI current direction#86 == 1 Y goto direction#87 == 0 Y sfx.amb_humm pan#170 > 0:
+      sfx.amb_humm pan#170 -= 5
+[325] SI goto direction#87 == 3 Y sfx.amb_humm pan#170 > 0:
+      sfx.amb_humm pan#170 -= 5
+[326] SI current direction#86 == 3 Y goto direction#87 == 0 Y sfx.amb_humm pan#170 > 0:
+      sfx.amb_humm pan#170 -= 5
+[327] SI goto direction#87 == 1 Y sfx.amb_humm pan#170 < 0:
+      sfx.amb_humm pan#170 += 5
+[328] SI current direction#86 == 1 Y goto direction#87 == 0 Y sfx.amb_humm pan#170 < 0:
+      sfx.amb_humm pan#170 += 5
+[329] SI goto direction#87 == 3 Y sfx.amb_humm pan#170 < 0:
+      sfx.amb_humm pan#170 += 5
+[330] SI current direction#86 == 3 Y goto direction#87 == 0 Y sfx.amb_humm pan#170 < 0:
+      sfx.amb_humm pan#170 += 5
+[331] SI goto direction#87 == 2 Y sfx.amb_humm pan#170 > -100:
+      sfx.amb_humm pan#170 -= 5
+[332] SI current direction#86 == 2 Y goto direction#87 == 0 Y sfx.amb_humm pan#170 > -100:
+      sfx.amb_humm pan#170 -= 5
+[333] SI goto direction#87 == 4 Y sfx.amb_humm pan#170 < 100:
+      sfx.amb_humm pan#170 += 5
+[334] SI current direction#86 == 4 Y goto direction#87 == 0 Y sfx.amb_humm pan#170 < 100:
+      sfx.amb_humm pan#170 += 5
+[335] SI cada 2s Y azar_entre(0, 30) == 0 Y el sonido "amb_ghost" NO esta sonando:
+      sonido: reproducir "amb_ghost"
+[336] SI cada 2s Y azar_entre(0, 30) == 0 Y el sonido "amb_lost" NO esta sonando:
+      sonido: reproducir "amb_lost"
+[337] SI cada 2s Y azar_entre(0, 30) == 0 Y el sonido "amb_passby" NO esta sonando:
+      sonido: reproducir "amb_passby"
+[338] SI cada 2s Y azar_entre(0, 10) == 0 Y el sonido "amb_sirens" NO esta sonando:
+      sonido: reproducir "amb_sirens"
+[339] SI cada 2s Y azar_entre(0, 50) == 0 Y el sonido "amb_cough1" NO esta sonando:
+      sonido: reproducir "amb_cough1"
+[340] SI cada 2s Y azar_entre(0, 50) == 0 Y el sonido "amb_cough2" NO esta sonando:
+      sonido: reproducir "amb_cough2"
+[341] SI cada 2s Y azar_entre(0, 50) == 0 Y el sonido "amb_freak" NO esta sonando:
+      sonido: reproducir "amb_freak"
+[342] SI al iniciar la pantalla:
+      sonido: repetir "amb_danger" (sin fin)
+      sonido: repetir "danger2" (sin fin)
+      sonido: repetir "walk loop" (sin fin)
+[343] SI danger zone#266.A > 0:
+      danger zone#266.A -= 1
+[344] SI danger zone#266.B > 0:
+      danger zone#266.B -= 0.3
+[345] SI [grupo_de_objetos_4].F == 2 Y danger zone#266.A < 200 Y [grupo_de_objetos_4] toca danger zone#266:
+      danger zone#266.A += 4
+[346] SI danger zone#266: B < 200 y C > 0:
+      danger zone#266.B += 10
+[347] SI danger zone#266.C > 0:
+      danger zone#266.C -= 1
+[348] SI el reloj supera 1s Y elevator eyes#252.alfa <= 100 Y elevator eyes#252 es visible:
+      danger zone#266.C = 1000
+[349] SI el reloj supera 1s Y west door eyes#264.alfa <= 100 Y west door eyes#264 es visible:
+      danger zone#266.C = 1000
+[350] SI el reloj supera 1s Y east door eyes#265.alfa <= 100 Y east door eyes#265 es visible:
+      danger zone#266.C = 1000
+[351] SI el reloj supera 1s Y left door eyes#213.expr32expr[-6,0], expr[-6,1]) < 100 Y left door eyes#213 es visible:
+      danger zone#266.C = 1000
+[352] SI el reloj supera 1s Y right door eyes#214.expr32expr[-6,0], expr[-6,1]) < 100 Y right door eyes#214 es visible:
+      danger zone#266.C = 1000
+[353] SI play vent sounds#293.A > 0:
+      play vent sounds#293.A -= 1
+    [354] SI solo una vez mientras siga siendo cierto:
+          play vent sounds#293.B = play vent sounds#293
+    [355] SI solo una vez mientras siga siendo cierto Y play vent sounds#293 == 1:
+          sonido: reproducir "ventwalk1"
+    [356] SI solo una vez mientras siga siendo cierto Y play vent sounds#293 == 2:
+          sonido: reproducir "ventwalk2"
+    [357] SI solo una vez mientras siga siendo cierto Y play vent sounds#293 == 3:
+          sonido: reproducir "ventwalk3"
+    [358] SI solo una vez mientras siga siendo cierto Y play vent sounds#293 == 4:
+          sonido: reproducir "ventwalk4"
+[360] SI play vent sounds#293 == play vent sounds#293.B Y play vent sounds#293.A == 0:
+      play vent sounds#293 = azar_entre(1, 4)
+[361] SI walk vol#64 > 0:
+      walk vol#64 -= 1.5
+[362] SI siempre:
+      sonido: volumen de "walk loop" = min(walk vol#64, 100) * 0.3
+=== fin de grupo ===
+
+
+=== GRUPO grupo_98 ===
+[365] SI no signal#218.A > 0 Y solo una vez mientras siga siendo cierto:
+      repetir bucle "blip" 1 veces
+[366] SI no signal#218.A <= 0 Y solo una vez mientras siga siendo cierto:
+      repetir bucle "blip" 1 veces
+      ocultar no signal#218
+      ocultar glitch 2#219
+[367] SI no signal#218.A > 0:
+      no signal#218.A -= 1
+      mostrar glitch 2#219
+[368] SI al iniciar la pantalla:
+      glitch 2#219: escala = 4
+      glitch 2#219 delante de cam black bg#116
+      mover glitch 2#219 a (0, 0)
+      sonido: repetir "no signal loop" (sin fin)
+[369] SI en cada vuelta del bucle "blip":
+      crear blip#127 en (0, 0)
+      blip#127 delante de cam black bg#116
+      blip#127: escala = 1.5
+      glitch#128.A = 30
+[370] SI siempre:
+      sonido: volumen de "no signal loop" = min((no signal#218.A * 10), 100) * camera#91
+[371] SI no signal#218.B > 0:
+      no signal#218.B -= 1
+      no signal#218.A = 0
+[372] SI no signal#218.A > 0 Y cam error#336.A <= 0:
+      mostrar no signal#218
+[373] SI no signal#218.A > 0 Y cam error#336.A > 0:
+      ocultar no signal#218
+=== fin de grupo ===
+
+
+=== GRUPO grupo_106 ===
+[376] SI cada 5.27s Y NO (jolly#200 toca left door area#203) Y NO (jolly#200 toca right door area#204) Y NO (jolly#200 toca gotcha#217) Y azar_entre(0, 20) < JollyG AI#220:
+      jolly#200.E = 70
+[377] SI jolly#200.B == 1 Y [grupo_de_objetos_29].A == jolly path 1#205.expr30jolly#200.A + 1):
+      mover jolly#200 a (0, 0) relativo a [grupo_de_objetos_29]
+[378] SI jolly#200.B == 2 Y [grupo_de_objetos_29].A == jolly path 2#206.expr30jolly#200.A + 1):
+      mover jolly#200 a (0, 0) relativo a [grupo_de_objetos_29]
+[379] SI camhitbox#129 toca jolly#200 Y tab#124 == 0:
+      cam#122: forzar direccion mascara_dir=268435456
+    [380] SI jolly#200.E > 0:
+    [381] SI jolly#200.E < 10:
+          no signal#218.A = 200
+        [382] SI camhitbox#129 toca jolly#200 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+              move animations#263.A = 1
+              move animations#263.C = viewing 2nd floor#130
+[385] SI NO (camhitbox#129 toca jolly#200) Y tab#124 == 0:
+      cam#122: forzar direccion mascara_dir=1
+[386] SI al iniciar la pantalla:
+      attacc#215: escala = 2
+[387] SI NO (attacc#215 reproduce la animacion parado):
+      mostrar attacc#215
+      destruir left door proxy#211
+      destruir right door proxy#212
+[388] SI [grupo_de_objetos_4].F == 2 Y [grupo_de_objetos_4] toca left door area#203 Y NO (old tweetie#344 toca left door area#203):
+      mostrar left door eyes#213
+[389] SI NO ([grupo_de_objetos_4] toca left door area#203):
+      ocultar left door eyes#213
+[390] SI [grupo_de_objetos_4].F == 2 Y [grupo_de_objetos_4] toca right door area#204 Y NO (old tweetie#344 toca right door area#204):
+      mostrar right door eyes#214
+[391] SI NO ([grupo_de_objetos_4] toca right door area#204):
+      ocultar right door eyes#214
+[392] SI tal#216.H == 0 Y twt#257.H == 0 Y jolly#200.D == 0 Y jolly#200 toca left door area#203:
+      jolly#200.C += 1
+[393] SI tal#216.H == 0 Y twt#257.H == 0 Y jolly#200.D == 0 Y jolly#200 toca right door area#204:
+      jolly#200.C += 1
+[394] SI jolly#200 toca left door area#203:
+    [395] SI left door#98.A == 1:
+          jolly#200.D += 1
+[397] SI jolly#200 toca right door area#204:
+    [398] SI right door#99.A == 1:
+          jolly#200.D += 1
+[400] SI jolly#200.C > 700 - (sys.fn24( * 50):
+      mover jolly#200 a (0, 0) relativo a gotcha#217
+[401] SI jolly#200 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y current direction#86 == 1 Y camera#91 == 0 Y hid#163 == 0 Y in door#111 == 0 Y attacc#215 es invisible:
+      attacc#215: animacion = animacion_12
+[402] SI jolly#200 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y camera#91 == 1 Y hid#163 == 0 Y attacc#215 es invisible Y in door#111 == 0:
+      attacc#215: animacion = animacion_13
+      camera#91 = 0
+[403] SI [grupo_de_objetos_4].F == 2 Y [grupo_de_objetos_4] toca gotcha#217 Y current direction#86 == 2 Y in door#111 == 0:
+      goto direction#87 = 1
+[404] SI [grupo_de_objetos_4].F == 2 Y [grupo_de_objetos_4] toca gotcha#217 Y current direction#86 == 3 Y in door#111 == 0:
+      goto direction#87 = 2
+[405] SI [grupo_de_objetos_4].F == 2 Y [grupo_de_objetos_4] toca gotcha#217 Y current direction#86 == 4 Y in door#111 == 0:
+      goto direction#87 = 1
+[406] SI [grupo_de_objetos_4].F == 2 Y [grupo_de_objetos_4] toca gotcha#217 Y solo una vez mientras siga siendo cierto Y attacc#215 es invisible Y in door#111 == 0:
+      sonido: reproducir "youredead"
+[407] SI attacc#215 es visible Y attacc#215 cuadro_de_animacion > 5 Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_12:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[408] SI attacc#215 es visible Y attacc#215 cuadro_de_animacion > 5 Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_13:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[409] SI attacc#215 es visible Y attacc#215 cuadro_de_animacion > 5 Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_19:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[410] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_20:
+      sonido: parar todo
+      sonido: reproducir "tal attack table_mixdown2"
+[411] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_21:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[412] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_22:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[413] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_23:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[414] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_24:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[415] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_25:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[416] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_26:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[417] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_27:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[418] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_28:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[419] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_31:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[420] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_32:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[421] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_29:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[422] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_30:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[423] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_34:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[424] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto Y attacc#215 reproduce la animacion animacion_35:
+      sonido: parar todo
+      sonido: reproducir "jumpscare 2"
+[425] SI attacc#215 termino la animacion animacion_12:
+      ir a la pantalla "game over"
+[426] SI attacc#215 termino la animacion animacion_13:
+      ir a la pantalla "game over"
+[427] SI attacc#215 termino la animacion animacion_19:
+      ir a la pantalla "game over"
+[428] SI attacc#215 termino la animacion animacion_20:
+      ir a la pantalla "game over"
+[429] SI attacc#215 termino la animacion animacion_21:
+      ir a la pantalla "game over"
+[430] SI attacc#215 termino la animacion animacion_22:
+      ir a la pantalla "game over"
+[431] SI attacc#215 termino la animacion animacion_23:
+      ir a la pantalla "game over"
+[432] SI jolly#200.D > 200:
+      jolly#200.A = 0
+      jolly#200.B = azar_entre(1, 2)
+      jolly#200.D = 0
+      jolly#200.C = 0
+[433] SI jolly#200.E > 0:
+      jolly#200.E -= 1
+    [434] SI jolly#200: E < 5 y G <= 0 Y solo una vez mientras siga siendo cierto:
+          jolly#200.A += 1
+          ?acc[-4,1]  (0.1s, "log.jolly")
+[436] SI al iniciar la pantalla:
+      jolly#200.B = azar_entre(1, 2)
+      tal#216.B = azar_entre(1, 6)
+[437] SI attacc#215 termino la animacion animacion_24:
+      ir a la pantalla "game over"
+[438] SI attacc#215 termino la animacion animacion_25:
+      ir a la pantalla "game over"
+[439] SI attacc#215 termino la animacion animacion_26:
+      ir a la pantalla "game over"
+[440] SI attacc#215 termino la animacion animacion_27:
+      ir a la pantalla "game over"
+[441] SI attacc#215 termino la animacion animacion_28:
+      ir a la pantalla "game over"
+[442] SI attacc#215 termino la animacion animacion_29:
+      ir a la pantalla "game over"
+[443] SI attacc#215 termino la animacion animacion_30:
+      ir a la pantalla "game over"
+[444] SI jolly#200: A == 4 y B == 1 Y tal#216 toca left door area#203:
+      jolly#200.G = 3
+[445] SI jolly#200: A == 4 y B == 2 Y tal#216 toca right door area#204:
+      jolly#200.G = 3
+[446] SI jolly#200.G > 0:
+      jolly#200.G -= 1
+[447] SI al iniciar la pantalla:
+      ?acc[2,62] jolly#200 ()
+[448] SI old tweetie#344 toca 2nd floor north west wing#345 Y jolly#200.B == 1:
+      jolly#200.G = 3
+[449] SI old tweetie#344 toca 2nd floor north east wing#346 Y jolly#200.B == 2:
+      jolly#200.G = 3
+[450] SI old jolly#347 toca 2nd floor north west wing#345 Y jolly#200.B == 1:
+      jolly#200.G = 3
+[451] SI old jolly#347 toca 2nd floor north east wing#346 Y jolly#200.B == 2:
+      jolly#200.G = 3
+=== fin de grupo ===
+
+
+=== GRUPO grupo_116 ===
+[454] SI tab#124 == 0:
+      tal cameras#226: forzar cuadro viewing 2nd floor#130 - 1
+[455] SI tab#124 == 1:
+      tal cameras#226: forzar cuadro viewing 1st f#134 - 1
+[456] SI tal#216.F == 2 Y camhitbox#129 toca tal#216 Y tab#124 == 0:
+      mostrar tal cameras#226
+    [457] SI tal#216.E > 0:
+          move animations#263.A = 2
+          move animations#263.C = viewing 2nd floor#130
+    [458] SI tal#216: E > 0 y E < 5:
+          no signal#218.A = 200
+[460] SI NO (camhitbox#129 toca tal#216) Y tab#124 == 0:
+      ocultar tal cameras#226
+[461] SI camhitbox 1st#239 toca tal floor 1 proxy#233 Y tab#124 == 1 Y tal#216.F == 0:
+      mostrar tal cameras#226
+    [462] SI tal#216.E > 0:
+          move animations#263.A = 2
+          move animations#263.C = viewing 1st f#134
+    [463] SI tal#216: E > 0 y E < 5:
+          no signal#218.A = 200
+[465] SI NO (camhitbox 1st#239 toca tal floor 1 proxy#233) Y tab#124 == 1:
+      ocultar tal cameras#226
+[466] SI camhitbox 1st#239 toca tal floor 1 proxy#233 Y tab#124 == 1 Y tal#216.F != 0:
+      ocultar tal cameras#226
+[467] SI camhitbox vnt#240 toca tal vents proxy#236 Y tab#124 == 2 Y tal#216.F == 1:
+      cam#122: forzar direccion mascara_dir=4096
+    [468] SI tal#216: E > 0 y E < 5:
+          no signal#218.A = 200
+    [469] SI tal#216.E > 0:
+          move animations#263.A = 2
+          move animations#263.C = viewing vents#136
+[471] SI NO (camhitbox vnt#240 toca tal vents proxy#236) Y NO (camhitbox vnt#240 toca george vent proxy#284) Y tab#124 == 2:
+      cam#122: forzar direccion mascara_dir=1
+[472] SI tab#124 >= 2:
+      ocultar tal cameras#226
+[473] SI siempre:
+      tal reach#228.A += 1
+      parametro de efecto "fAngle", (shake rot#229.y - 250) * 0.005 * (shake rot#229.B * 0.01)
+      ?acc[35,129] Layer object#31 ("table", "fY", (shake y#43.y - 750) * 0.0001 * (shake rot#229.B * 0.01))
+      mover tal floor 1 proxy#233 a (0, 0) relativo a tal#216
+      mover tal vents proxy#236 a (0, 0) relativo a tal#216
+      tal vents proxy#236.B = tal#216.B
+      tal vents proxy#236.D = tal#216.G
+      tal vents proxy#236.E = tal#216.F
+[474] SI tal reach#228.A > 100:
+      tal reach#228: animacion = animacion_12
+[475] SI solo una vez mientras siga siendo cierto:
+      sonido: reproducir "tal scratch"
+[477] SI tal reach#228 termino la animacion animacion_12:
+      destruir tal reach#228
+[478] SI cada 0.4s:
+      ?acc[33,80] Easing Object#29 (shake rot#229, 0, shake rot#229.A * 500, 400)
+      shake rot#229.A += 1
+[479] SI shake rot#229.A > 1:
+      shake rot#229.A = 0
+[480] SI cada 0.5s:
+      shake y#43.A += 1
+      ?acc[33,80] Easing Object#29 (shake y#43, 0, shake y#43.A * 500, 500)
+[481] SI shake y#43.A > 1:
+      shake y#43.A = 0
+[482] SI shake rot#229.B > 0:
+      shake rot#229.B -= 1
+[483] SI tal reach#228 cuadro_de_animacion == 12 Y attacc#215 es invisible Y tal reach#228 reproduce la animacion parado Y solo una vez mientras siga siendo cierto:
+      shake rot#229.B = 100
+      sonido: reproducir "tal reach"
+[484] SI cada 4.63s Y tal#216.F == 2 Y NO (tal#216 toca left door area#203) Y NO (tal#216 toca right door area#204) Y NO (tal#216 toca gotcha#217) Y azar_entre(0, 20) < Tal AI#232:
+      tal#216.E = 70
+[485] SI cada 4.63s Y azar_entre(0, 20) < Tal AI#232 Y tal#216.F < 2:
+      tal#216.E = 70
+[486] SI tal#216.E > 0:
+      tal#216.E -= 1
+    [487] SI tal#216: E < 3 y J <= 0 y B != 3 y B != 4 Y solo una vez mientras siga siendo cierto:
+          tal#216.A += 1
+          ?acc[-4,1]  (0.1s, "log.tal")
+    [488] SI tal#216: E < 3 y J <= 0 y B == 3 Y solo una vez mientras siga siendo cierto:
+          ?acc[-4,1]  (0.1s, "log.tal")
+          tal#216.A = 5
+    [489] SI tal#216.F == 1:
+          tal vents proxy#236.C = 3
+    [491] SI tal#216: E < 3 y J <= 0 y B == 4 Y solo una vez mientras siga siendo cierto:
+          ?acc[-4,1]  (0.1s, "log.tal")
+          tal#216.A = 5
+    [492] SI tal#216.F == 1:
+          tal vents proxy#236.C = 3
+[495] SI tal#216.J > 0:
+      tal#216.J -= 1
+[496] SI tal#216.B == 1 Y old tweetie#344 toca 2nd floor north west wing#345:
+      tal#216.J = 3
+[497] SI tal#216.B == 2 Y old tweetie#344 toca 2nd floor north east wing#346:
+      tal#216.J = 3
+[498] SI tal#216.B == 1 Y old jolly#347 toca 2nd floor north west wing#345:
+      tal#216.J = 3
+[499] SI tal#216.B == 2 Y old jolly#347 toca 2nd floor north east wing#346:
+      tal#216.J = 3
+[500] SI tal#216: B == 1 y A == 4 Y jolly#200 toca left door area#203:
+      jolly#200.G = 3
+      tal#216.J = 3
+[501] SI tal#216: A == 4 y B == 2 Y jolly#200 toca right door area#204:
+      jolly#200.G = 3
+      tal#216.J = 3
+[502] SI tal#216: B == 1 y F == 2 Y [grupo_de_objetos_29].A == jolly path 1#205.expr30tal#216.A + 1):
+      mover tal#216 a (0, 0) relativo a [grupo_de_objetos_29]
+[503] SI tal#216: B == 2 y F == 2 Y [grupo_de_objetos_29].A == jolly path 2#206.expr30tal#216.A + 1):
+      mover tal#216 a (0, 0) relativo a [grupo_de_objetos_29]
+[504] SI tal#216.B == 5 Y [grupo_de_objetos_29].A == tal path 5#254.expr30tal#216.A + 1):
+      mover tal#216 a (0, 0) relativo a [grupo_de_objetos_29]
+[505] SI tal#216.B == 6 Y [grupo_de_objetos_29].A == tal path 6#255.expr30tal#216.A + 1):
+      mover tal#216 a (0, 0) relativo a [grupo_de_objetos_29]
+[506] SI tal#216: B == 3 y A > 0 y F == 2 Y tal#216 toca 2nd floor start point#201 Y solo una vez mientras siga siendo cierto:
+      tal#216.A = 0
+      mover tal#216 a (1479, 799)
+      tal#216.F = 0
+[507] SI tal#216: B == 3 y A > 0 y F == 0 Y cam button#125.A == 15 Y tal floor 1 proxy#233 toca cam button#125 Y solo una vez mientras siga siendo cierto:
+      tal#216.A = 0
+      mover tal#216 a (1476, 692)
+[508] SI tal#216: B == 3 y A > 0 y F == 0 Y cam button#125.A == 11 Y tal floor 1 proxy#233 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 1#305):
+      tal#216.A = 0
+      mover tal#216 a (1515, 672)
+      tal#216.F = 1
+      play vent sounds#293.A = 5
+[509] SI tal#216: A > 0 y F == 2 Y cam button#125.A == 9 Y tal#216 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca west door area#237):
+      tal#216.A = 0
+      mover tal#216 a (0, 0) relativo a west door area#237
+[510] SI tal#216: B == 4 y A > 0 y F == 2 Y tal#216 toca 2nd floor start point#201 Y solo una vez mientras siga siendo cierto:
+      tal#216.A = 0
+      mover tal#216 a (1801, 803)
+      tal#216.F = 0
+[511] SI tal#216: B == 4 y A > 0 y F == 0 Y cam button#125.A == 18 Y tal floor 1 proxy#233 toca cam button#125 Y solo una vez mientras siga siendo cierto:
+      tal#216.A = 0
+      mover tal#216 a (1802, 685)
+[512] SI tal#216: B == 4 y A > 0 y F == 0 Y cam button#125.A == 14 Y tal floor 1 proxy#233 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 4#308):
+      tal#216.A = 0
+      mover tal#216 a (1753, 668)
+      tal#216.F = 1
+      play vent sounds#293.A = 5
+[513] SI tal#216: A > 0 y F == 2 Y cam button#125.A == 10 Y tal#216 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca east door area#238):
+      tal#216.A = 0
+      mover tal#216 a (0, 0) relativo a east door area#238
+[514] SI tal#216 toca left door area#203 Y left door#98.A == 1 Y solo una vez mientras siga siendo cierto Y left door 2#209.A <= 0:
+      crear tal shatter#227 en (0, 0)
+      tal shatter#227: forzar direccion mascara_dir=65536
+      tal shatter#227.A = 0
+      danger zone#266.E = 500
+[515] SI tal#216 toca right door area#204 Y right door#99.A == 1 Y solo una vez mientras siga siendo cierto Y right door 2#210.A <= 0:
+      crear tal shatter#227 en (0, 0)
+      tal shatter#227.A = 1
+      danger zone#266.E = 500
+[516] SI tal shatter#227 termino la animacion parado:
+    [517] SI tal shatter#227.A == 0 Y solo una vez mientras siga siendo cierto:
+          left door#98.A = 0
+          destruir tal shatter#227
+          left door#98.C = 1
+          tal lever#242.A = 0
+          tal lever#242.B = 1
+          sonido: reproducir "office door open"
+    [518] SI tal shatter#227.A == 1 Y solo una vez mientras siga siendo cierto:
+          right door#99.A = 0
+          destruir tal shatter#227
+          right door#99.C = 1
+          tal lever#242.A = 1
+          tal lever#242.B = 1
+          sonido: reproducir "office door open"
+[520] SI tal shatter#227 cuadro_de_animacion == 3 Y solo una vez mientras siga siendo cierto:
+      sonido: reproducir "tal slam"
+    [521] SI tal shatter#227.A == 1:
+          mostrar right shatter#222
+          right shatter#222.A += 1
+[522] SI right shatter#222.A > 5 Y solo una vez mientras siga siendo cierto:
+      destruir right shatter#222
+      sonido: reproducir "tal shatter"
+      office flicker#243.B = 300
+    [524] SI tal shatter#227.A == 0:
+          mostrar left shatter#221
+          left shatter#221.A += 1
+[525] SI left shatter#221.A > 5 Y solo una vez mientras siga siendo cierto:
+      destruir left shatter#221
+      sonido: reproducir "tal shatter"
+      office flicker#243.B = 300
+[528] SI siempre:
+      left shatter#221: forzar cuadro left shatter#221.A
+      right shatter#222: forzar cuadro right shatter#222.A
+[529] SI tal lever#242: A == 0 y B == 1 Y left door 2#209.A >= 11 Y solo una vez mientras siga siendo cierto:
+      tal lever#242.B = 0
+      tal lever#242: animacion = animacion_13
+      left button screen#96.A = 1
+      sonido: reproducir "takelever"
+[530] SI tal lever#242: A == 1 y B == 1 Y right door 2#210.A >= 11 Y solo una vez mientras siga siendo cierto:
+      tal lever#242.B = 0
+      tal lever#242: animacion = animacion_12
+      right button screen#97.A = 1
+      sonido: reproducir "takelever"
+[531] SI left door#98.C == 1:
+      left door proxy#211: forzar direccion mascara_dir=16777216
+[532] SI right door#99.C == 1:
+      right door proxy#212: forzar direccion mascara_dir=16777216
+[533] SI tal#216.F == 2 Y tal#216 toca east door area#238:
+      tal#216.C += 1
+[534] SI tal#216.F == 2 Y tal#216 toca west door area#237:
+      tal#216.C += 1
+[535] SI tal#216.F == 2 Y tal#216 toca left door area#203:
+      tal#216.C += 1
+[536] SI tal#216.F == 2 Y tal#216 toca right door area#204:
+      tal#216.C += 1
+[537] SI tal#216.C > 400 Y tal#216 toca left door area#203 Y left door#98.A == 0 Y NO (twt#257 toca under table area#231):
+      tal#216.C = 0
+      mover tal#216 a (0, 0) relativo a under table area#231
+[538] SI tal#216.C > 400 Y tal#216 toca right door area#204 Y right door#99.A == 0 Y NO (twt#257 toca under table area#231):
+      tal#216.C = 0
+      mover tal#216 a (0, 0) relativo a under table area#231
+[539] SI tal#216.C > 400 Y tal#216 toca elevator#230 Y NO (twt#257 toca under table area#231):
+      tal#216.C = 0
+      mover tal#216 a (0, 0) relativo a under table area#231
+[540] SI tal#216.C > 400 Y tal#216 toca west door area#237 Y NO (twt#257 toca under table area#231):
+      tal#216.C = 0
+      mover tal#216 a (0, 0) relativo a under table area#231
+[541] SI tal#216.C > 400 Y tal#216 toca east door area#238 Y NO (twt#257 toca under table area#231):
+      tal#216.C = 0
+      mover tal#216 a (0, 0) relativo a under table area#231
+[542] SI tal#216 toca under table area#231 Y hid#163 == 0:
+      tal#216.C += 1
+[543] SI attacc#215 reproduce la animacion animacion_14 Y solo una vez mientras siga siendo cierto:
+      sonido: parar todo
+      sonido: reproducir "tal attack table_mixdown2"
+[544] SI attacc#215 reproduce la animacion animacion_15 Y solo una vez mientras siga siendo cierto:
+      sonido: parar todo
+      sonido: reproducir "tal attack sittingogg"
+[545] SI attacc#215 reproduce la animacion animacion_16 Y solo una vez mientras siga siendo cierto:
+      sonido: parar todo
+      sonido: reproducir "tal attack sittingogg"
+[546] SI attacc#215 reproduce la animacion animacion_17 Y solo una vez mientras siga siendo cierto:
+      sonido: parar todo
+      sonido: reproducir "tal attack sittingogg"
+[547] SI attacc#215 reproduce la animacion animacion_18 Y solo una vez mientras siga siendo cierto:
+      sonido: parar todo
+      sonido: reproducir "tal attack sittingogg"
+[548] SI attacc#215 termino la animacion animacion_14:
+      ir a la pantalla "game over"
+[549] SI attacc#215 termino la animacion animacion_15:
+      ir a la pantalla "game over"
+[550] SI attacc#215 termino la animacion animacion_16:
+      ir a la pantalla "game over"
+[551] SI attacc#215 termino la animacion animacion_17:
+      ir a la pantalla "game over"
+[552] SI attacc#215 termino la animacion animacion_18:
+      ir a la pantalla "game over"
+[553] SI hid#163 == 1 Y tal#216 toca under table area#231:
+      tal#216.H += 1
+    [554] SI cada 2.7s:
+          crear tal reach#228 en (0, 0)
+          tal reach#228.x = (tal#216.I * 1300) + 100
+          tal reach#228.B = tal#216.I
+          tal#216.I = azar_entre(0, 1)
+          sonido: reproducir "tal grab layer"
+          tal reach#228: escala = 2
+[556] SI tal#216.H > 700:
+      tal#216.H = 0
+      tal#216.C = 0
+      tal#216.A = 0
+      tal#216.B = azar_entre(1, 6)
+      tal#216.F = 2
+      mover tal#216 a (0, 0) relativo a 2nd floor start point#201
+[557] SI tal#216.H > 0:
+      tal breath vol#245 += 2
+[558] SI al iniciar la pantalla:
+      sonido: repetir "talbreath2" (sin fin)
+      mover tal cameras#226 a (0, 0)
+      ?acc[2,62] tal#216 ()
+[559] SI tal#216.H <= 0:
+      tal breath vol#245 -= 1
+[560] SI tal#216.I == 0:
+      tal breath pan#244 -= 3
+[561] SI tal#216.I == 1:
+      tal breath pan#244 += 3
+[562] SI siempre:
+      sonido: volumen de "talbreath2" = tal breath vol#245
+      sonido: paneo de "talbreath2" = tal breath pan#244
+[563] SI tal reach#228 cuadro_de_animacion == 10 Y scroll#159.y < 1500 Y tal reach#228: B == 0 y A < 100 Y attacc#215 es invisible:
+      attacc#215: animacion = animacion_14
+[564] SI tal reach#228 cuadro_de_animacion == 10 Y scroll#159.y > 1500 Y tal reach#228: B == 1 y A < 100 Y attacc#215 es invisible:
+      attacc#215: animacion = animacion_14
+[565] SI tal#216.F == 2 Y tal#216 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y current direction#86 == 1 Y camera#91 == 0 Y in door#111 == 0 Y attacc#215 es invisible:
+      attacc#215: animacion = animacion_15
+[566] SI tal#216.F == 2 Y tal#216 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y camera#91 == 1 Y in door#111 == 0 Y attacc#215 es invisible:
+      attacc#215: animacion = animacion_15
+      camera#91 = 0
+[567] SI tal#216.C > 700 - (sys.fn24( * 50) Y tal#216 toca under table area#231:
+      mover tal#216 a (0, 0) relativo a gotcha#217
+[568] SI tal#216.B == 5 Y solo una vez mientras siga siendo cierto:
+      tal#216.F = 0
+[569] SI tal#216.B == 6 Y solo una vez mientras siga siendo cierto:
+      tal#216.F = 0
+[570] SI cam button#125.A == 19 Y tal floor 1 proxy#233 toca cam button#125 Y tal#216.A > 2 Y solo una vez mientras siga siendo cierto Y elevator#230.B == 0 Y twt#257.F != 2:
+      mover tal#216 a (0, 0) relativo a elevator#230
+[571] SI cam button#125.A == 19 Y tal floor 1 proxy#233 toca cam button#125 Y solo una vez mientras siga siendo cierto Y elevator#230.B == 1 Y twt#257.F != 2:
+      elevator#230.D = 1
+[572] SI elevator#230.B == 0 Y tal#216.F == 0 Y tal#216 toca elevator#230 Y solo una vez mientras siga siendo cierto:
+      elevator#230.E = 1
+[573] SI elevator#230.B == 1 Y tal#216 toca elevator#230:
+      tal#216.C += 1
+[574] SI tal#216 toca under table area#231 Y solo una vez mientras siga siendo cierto:
+      tal#216.B = 0
+[575] SI tal#216.H > 0 Y tal#216 toca under table area#231 Y hid#163 == 0:
+      mover tal#216 a (0, 0) relativo a gotcha#217
+[576] SI elevator#230.F > 0 Y tal#216 toca elevator#230 Y solo una vez mientras siga siendo cierto:
+      attacc#215: animacion = animacion_16
+[577] SI tal#216.F == 2 Y tal#216 toca east door area#238 Y solo una vez mientras siga siendo cierto Y in door#111 == 2 Y flashlight hallway#112 > 0:
+      attacc#215: animacion = animacion_17
+[578] SI tal#216.F == 2 Y tal#216 toca west door area#237 Y solo una vez mientras siga siendo cierto Y in door#111 == 4 Y flashlight hallway#112 > 0:
+      attacc#215: animacion = animacion_18
+[579] SI tal#216: A > 0 y F == 1 Y cam button#125.A == 20 Y tal vents proxy#236 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 2#306):
+      tal#216.A = 0
+      mover tal#216 a (1522, 760)
+      play vent sounds#293.A = 5
+[580] SI tal#216: A > 0 y F == 1 Y cam button#125.A == 21 Y tal vents proxy#236 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 3#307):
+      tal#216.A = 0
+      mover tal#216 a (1528, 858)
+      play vent sounds#293.A = 5
+[581] SI tal#216: A > 0 y F == 1 Y cam button#125.A == 22 Y tal vents proxy#236 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca closet room#298):
+      tal#216.A = 0
+      mover tal#216 a (1559, 944)
+      tal#216.F = 2
+      play vent sounds#293.A = 5
+      suffocate rate#299.A = suffocate rate#299.C
+[582] SI tal#216: A > 0 y F == 1 Y cam button#125.A == 23 Y tal vents proxy#236 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 5#309):
+      tal#216.A = 0
+      mover tal#216 a (1748, 736)
+      play vent sounds#293.A = 5
+[583] SI tal#216: A > 0 y F == 1 Y cam button#125.A == 24 Y tal vents proxy#236 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 6#310):
+      tal#216.A = 0
+      mover tal#216 a (1753, 858)
+      play vent sounds#293.A = 5
+[584] SI tal#216: A > 0 y F == 1 Y cam button#125.A == 25 Y tal vents proxy#236 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca server room#297):
+      tal#216.A = 0
+      mover tal#216 a (1705, 953)
+      tal#216.F = 2
+      play vent sounds#293.A = 5
+      suffocate rate#299.B = suffocate rate#299.C
+[585] SI tal#216: A > 0 y B == 3:
+      tal#216.A -= 1
+[586] SI tal#216: A > 0 y B == 4:
+      tal#216.A -= 1
+=== fin de grupo ===
+
+
+=== GRUPO grupo_102 ===
+[589] SI siempre:
+      office flicker#243: transparencia = 255 + azar_entre(office flicker#243.A, office flicker#243.A + 255)
+      office flicker#243.A = 0 - office flicker#243.B
+      hid bg#158.C = sys.fn41(min(255 + azar_entre(hid bg#158.B, hid bg#158.B + 255), 255), 0)
+      hid bg#158.B = 0 - hid bg#158.A
+      hid bg#158: color = rgb(hid bg#158.C, hid bg#158.C, hid bg#158.C)
+[590] SI office flicker#243.B > 0:
+      office flicker#243.B -= 5
+[591] SI hid bg#158.A > 0 Y twt#257.H == 0 Y cantidad de tweetie eyes#267 == 0:
+      hid bg#158.A -= 5
+[592] SI hid bg#158: A > 0 y A < 300 Y solo una vez mientras siga siendo cierto:
+      sonido: reproducir "shortspark"
+=== fin de grupo ===
+
+
+=== GRUPO grupo_116 ===
+[595] SI attacc#215 es invisible Y cada 1s:
+      minute#249 += 1
+[596] SI minute#249 > 59:
+      hour#248 += 1
+      minute#249 = 0
+[597] SI hour#248 <= 0:
+      str.clock#154: texto = "12am"
+[598] SI hour#248 > 0:
+      str.clock#154: texto = str(hour#248) + "am"
+[600] SI siempre:
+      clock long hand#246: angulo = 0 - (minute#249 * 6)
+      clock short hand#247: angulo = 0 - (hour#248 * 30)
+[601] SI al iniciar la pantalla:
+      clock long hand#246: pasar a la capa Layer object#31.expr94"fx")
+      clock long hand#246 al fondo
+      clock long hand#246 detras de transition#85
+      clock short hand#247: pasar a la capa Layer object#31.expr94"fx")
+      clock short hand#247 al fondo
+      clock short hand#247 detras de transition#85
+[602] SI NO (transition#85 reproduce la animacion animacion_16) Y NO (transition#85 reproduce la animacion parado) Y hid#163 == 0:
+      ocultar clock long hand#246
+      ocultar clock short hand#247
+[603] SI transition#85 reproduce la animacion parado Y current direction#86 == 1:
+      mostrar clock long hand#246
+      mostrar clock short hand#247
+[604] SI current direction#86 != 1:
+      ocultar clock long hand#246
+      ocultar clock short hand#247
+[605] SI transition#85 reproduce la animacion animacion_16:
+      ocultar clock long hand#246
+      ocultar clock short hand#247
+[606] SI hid#163 == 1:
+      ocultar clock long hand#246
+      ocultar clock short hand#247
+[607] SI minute#249 < 10:
+      camera time#291: texto = "0" + str(hour#248) + ":0" + str(minute#249) + ":00"
+[608] SI minute#249 >= 10:
+      camera time#291: texto = "0" + str(hour#248) + ":" + str(minute#249) + ":00"
+[609] SI tab#124 >= 3 Y solo una vez mientras siga siendo cierto:
+      ocultar camera time#291
+      ocultar Active 21#290
+[610] SI tab#124 < 3 Y solo una vez mientras siga siendo cierto:
+      mostrar Active 21#290
+      mostrar camera time#291
+[611] SI hour#248 >= 6:
+      ir a la pantalla "6 am"
+[612] SI global[1] == 1 Y se mantiene la tecla C Y se mantiene la tecla D Y se mantiene la tecla tecla_97:
+      hour#248 = 6
+[613] SI al iniciar la pantalla:
+      str.night#153: texto = str(sys.fn24()
+=== fin de grupo ===
+
+
+=== GRUPO grupo_101 ===
+[616] SI al iniciar la pantalla:
+      mover elevator button area bg#250 a (0, 0)
+      mover elevator button#251 a (0, 0)
+      mover elevator button hitbox#253 a (0, 0)
+      elevator sign floor1#256 al fondo
+      elevator sign floor1#256 detras de back#89
+[617] SI flashlight#107 > 0:
+      elevator eyes#252: transparencia = elevator eyes#252.expr32fl overlay#104.x, fl overlay#104.y)
+[618] SI flashlight#107 <= 0 Y solo una vez mientras siga siendo cierto:
+      elevator eyes#252: transparencia = 255
+[619] SI elevator#230: B == 1 y C == 0 Y [grupo_de_objetos_4].F == 2 Y [grupo_de_objetos_4] toca elevator#230:
+      mostrar elevator eyes#252
+[620] SI NO ([grupo_de_objetos_4] toca elevator#230):
+      ocultar elevator eyes#252
+[621] SI elevator#230.C == 1:
+      ocultar elevator eyes#252
+[622] SI elevator#230.B == 0:
+      ocultar elevator eyes#252
+      mostrar elevator sign floor1#256
+[623] SI current direction#86 == 3:
+      Active#103: forzar direccion mascara_dir=1
+[625] SI elevator#230.B == 1:
+      ocultar elevator sign floor1#256
+    [626] SI current direction#86 == 3 Y elevator#230.C == 0:
+          Active#103: forzar direccion mascara_dir=16777216
+[628] SI tab#124 == 1 Y viewing 1st f#134 == 19:
+      cam#122: forzar cuadro elevator#230.B + elevator#230.C
+[629] SI elevator#230.D > 0 Y NO ([grupo_de_objetos_4] toca elevator#230):
+      elevator#230.D += 1
+      elevator#230.C = 1
+[630] SI solo una vez mientras siga siendo cierto:
+      sonido: reproducir "elevator someone else"
+[632] SI elevator#230.D > 100:
+      elevator#230.D = 0
+      elevator#230.C = 0
+      elevator#230.B = 0
+[633] SI current direction#86 == 3 Y elevator#230.C == 1:
+      Active#103: forzar direccion mascara_dir=1
+[634] SI elevator#230.E > 0:
+      elevator#230.E += 1
+      elevator#230.C = 1
+[635] SI solo una vez mientras siga siendo cierto:
+      sonido: reproducir "elevatording_near (2)"
+[637] SI elevator#230.E > 100:
+      elevator#230.E = 0
+      elevator#230.C = 0
+      elevator#230.B = 1
+    [638] SI tal#216 toca elevator#230:
+          tal#216.F = 2
+    [639] SI twt#257 toca elevator#230:
+          twt#257.F = 2
+[641] SI current direction#86 == 3 Y in door#111 == 0 Y elevator#230: D < 5 y D > 0 Y solo una vez mientras siga siendo cierto:
+      office flicker#243.B = 255
+[642] SI current direction#86 == 3 Y in door#111 == 0 Y elevator#230.E > 95 Y solo una vez mientras siga siendo cierto:
+      office flicker#243.B = 255
+[643] SI clic izquierdo sobre elevator button hitbox#253 Y in door#111 == 3 Y elevator#230: F == 0 y C == 0 y D == 0 y E == 0 Y elevator#230.B == 1:
+      elevator#230.F = 1
+[644] SI elevator#230.F > 0:
+      elevator#230.F += 1
+      elevator#230.C = 1
+[645] SI solo una vez mientras siga siendo cierto:
+      sonido: reproducir "elevator someone else"
+      sonido: reproducir "elevatorbutton"
+      elevator button#251: animacion = animacion_12
+[647] SI elevator#230.F > 100:
+      elevator#230.F = 0
+      elevator#230.C = 0
+      elevator#230.B = 0
+    [648] SI twt#257 toca elevator#230:
+          twt#257.F = 0
+          mover twt#257 a (0, 0) relativo a 2nd floor start point#201
+          twt#257.A = 0
+          twt#257.C = 0
+[650] SI clic izquierdo sobre elevator button hitbox#253 Y in door#111 == 3 Y elevator#230.B == 0:
+      sonido: reproducir "188013__isaac200000__error"
+=== fin de grupo ===
+
+
+=== GRUPO grupo_116 ===
+[653] SI siempre:
+      mover twt floor 1 proxy#258 a (0, 0) relativo a twt#257
+[654] SI cada 5.04s Y azar_entre(0, 20) < Tweetie AI#259 Y twt#257.K == 0:
+      twt#257.E = 70
+[655] SI twt#257.E > 0:
+      twt#257.E -= 1
+    [656] SI twt#257.E < 5 Y solo una vez mientras siga siendo cierto:
+          twt#257.A += 1
+          ?acc[-4,1]  (0.1s, "log.tweetie")
+[657] SI camhitbox 1st#239 toca twt floor 1 proxy#258 Y solo una vez mientras siga siendo cierto Y tab#124 == 1:
+      move animations#263.A = 3
+      move animations#263.C = viewing 1st f#134
+[658] SI twt cam proxy#262.A > 0 Y solo una vez mientras siga siendo cierto:
+      move animations#263.A = 3
+      move animations#263.C = viewing 1st f#134
+[659] SI twt cam proxy#262.B > 0 Y solo una vez mientras siga siendo cierto:
+      move animations#263.A = 3
+      move animations#263.C = viewing 1st f#134
+[661] SI twt#257: B == 5 y K <= 0 Y [grupo_de_objetos_29].A == twt path 5#260.expr30twt#257.A + 1):
+      mover twt#257 a (0, 0) relativo a [grupo_de_objetos_29]
+[662] SI twt#257: B == 6 y K <= 0 Y [grupo_de_objetos_29].A == twt path 6#261.expr30twt#257.A + 1):
+      mover twt#257 a (0, 0) relativo a [grupo_de_objetos_29]
+[663] SI twt#257 toca 2nd floor start point#201 Y tab#124 == 1 Y viewing 1st f#134 == 12:
+      cam#122: forzar direccion mascara_dir=16777216
+[664] SI twt#257 toca 2nd floor start point#201 Y tab#124 == 1 Y viewing 1st f#134 == 13:
+      cam#122: forzar direccion mascara_dir=16777216
+[665] SI camhitbox 1st#239 toca twt floor 1 proxy#258 Y tab#124 == 1:
+      cam#122: forzar direccion mascara_dir=16777216
+[666] SI NO (camhitbox 1st#239 toca twt floor 1 proxy#258) Y NO (camhitbox 1st#239 toca maxie floor1 prox#287) Y NO (camhitbox 1st#239 toca george floor 1 prox#283) Y tab#124 == 1 Y viewing 1st f#134 != 12 Y viewing 1st f#134 != 13:
+      cam#122: forzar direccion mascara_dir=1
+[667] SI NO (twt#257 toca 2nd floor start point#201) Y tab#124 == 1 Y viewing 1st f#134 == 12:
+      cam#122: forzar direccion mascara_dir=1
+[668] SI NO (twt#257 toca 2nd floor start point#201) Y tab#124 == 1 Y viewing 1st f#134 == 13:
+      cam#122: forzar direccion mascara_dir=1
+[669] SI cam button#125.A == 12 Y twt floor 1 proxy#258 toca cam button#125 Y viewing 1st f#134 == 12 Y tab#124 == 1:
+      twt cam proxy#262.A = 3
+[670] SI cam button#125.A == 12 Y twt floor 1 proxy#258 toca cam button#125 Y viewing 1st f#134 == 13 Y tab#124 == 1:
+      twt cam proxy#262.A = 3
+[671] SI cam button#125.A == 13 Y twt floor 1 proxy#258 toca cam button#125 Y viewing 1st f#134 == 12 Y tab#124 == 1:
+      twt cam proxy#262.A = 3
+[672] SI cam button#125.A == 13 Y twt floor 1 proxy#258 toca cam button#125 Y viewing 1st f#134 == 13 Y tab#124 == 1:
+      twt cam proxy#262.A = 3
+[673] SI twt#257 toca 2nd floor start point#201 Y viewing 1st f#134 == 12 Y tab#124 == 1:
+      twt cam proxy#262.B = 3
+[674] SI twt#257 toca 2nd floor start point#201 Y viewing 1st f#134 == 13 Y tab#124 == 1:
+      twt cam proxy#262.B = 3
+[675] SI siempre:
+      twt cam proxy#262: animacion = 7 + twt#257.B
+      twt cam proxy#262: forzar cuadro viewing 1st f#134 - 12
+      mover twt cam proxy#262 a (0, 0) relativo a cam#122
+      mover move animations#263 a (0, 0) relativo a cam#122
+[676] SI al iniciar la pantalla:
+      mover twt cam proxy#262 a (0, 0)
+      twt cam proxy#262: escala = 2
+      twt cam proxy#262 detras de cam#122
+      move animations#263 detras de cam#122
+      move animations#263: escala = 2
+      move animations#263 detras de twt cam proxy#262
+      tal cameras#226 detras de move animations#263
+[677] SI twt cam proxy#262.A > 0:
+      twt cam proxy#262.A -= 1
+      mostrar twt cam proxy#262
+[678] SI twt cam proxy#262.B > 0:
+      twt cam proxy#262.B -= 1
+[679] SI twt cam proxy#262.A <= 0:
+      ocultar twt cam proxy#262
+[680] SI move animations#263: A == 3 y D == 0:
+      move animations#263.B = twt#257.E * 0.0571429
+      move animations#263: animacion = animacion_12
+      move animations#263: forzar cuadro ((move animations#263.C - 12) * 4) + (4 - move animations#263.B) + (32 * min(twt cam proxy#262.A, 1)) + (((twt#257.B - 5) * 8) * min(twt cam proxy#262.A, 1))
+[681] SI solo una vez mientras siga siendo cierto:
+      play walk#270 = azar_entre(1, 5) * camera#91
+[683] SI move animations#263: A == 1 y D == 0:
+      move animations#263.B = jolly#200.E * 0.0571429
+      move animations#263: animacion = animacion_13
+      move animations#263: forzar cuadro ((move animations#263.C - 1) * 4) + (4 - move animations#263.B)
+[684] SI solo una vez mientras siga siendo cierto:
+      play walk#270 = azar_entre(1, 5) * camera#91
+[686] SI move animations#263: A == 2 y D == 0:
+      move animations#263.B = tal#216.E * 0.0571429
+      tal cameras#226: animacion = animacion_12
+      tal cameras#226: forzar cuadro ((move animations#263.C - 1) * 4) + (4 - move animations#263.B)
+      move animations#263: animacion = animacion_14
+      move animations#263: forzar cuadro ((move animations#263.C - 20) * 4) + (4 - move animations#263.B) + 1
+[687] SI solo una vez mientras siga siendo cierto:
+      play walk#270 = azar_entre(1, 5) * camera#91
+[689] SI move animations#263: A == 4 y D == 0:
+      move animations#263.B = george#281.E * 0.0571429
+      move animations#263: animacion = animacion_15
+      move animations#263: forzar cuadro ((move animations#263.C - 9) * 4) + (4 - move animations#263.B)
+[690] SI solo una vez mientras siga siendo cierto:
+      play walk#270 = azar_entre(1, 5) * camera#91
+[692] SI move animations#263: A == 5 y D == 0:
+      move animations#263.B = Maxie#286.E * 0.0571429
+      move animations#263: animacion = animacion_16
+      move animations#263: forzar cuadro ((move animations#263.C - 9) * 4) + (4 - move animations#263.B)
+[693] SI solo una vez mientras siga siendo cierto:
+      play walk#270 = azar_entre(1, 5) * camera#91
+[695] SI move animations#263: A == 6 y D == 0:
+      move animations#263.B = old tweetie#344.E * 0.0571429
+      move animations#263: animacion = animacion_17
+      move animations#263: forzar cuadro ((move animations#263.C - 1) * 4) + (4 - move animations#263.B)
+[696] SI solo una vez mientras siga siendo cierto:
+      play walk#270 = azar_entre(1, 5) * camera#91
+[698] SI move animations#263: A == 7 y D == 0:
+      move animations#263.B = old george#354.E * 0.0571429
+      move animations#263: animacion = animacion_18
+      move animations#263: forzar cuadro ((move animations#263.C - 9) * 4) + (4 - move animations#263.B)
+[699] SI solo una vez mientras siga siendo cierto:
+      play walk#270 = azar_entre(1, 5) * camera#91
+[701] SI move animations#263: A == 8 y D == 0:
+      move animations#263.B = old maxie#356.E * 0.0571429
+      move animations#263: animacion = animacion_19
+      move animations#263: forzar cuadro ((move animations#263.C - 9) * 4) + (4 - move animations#263.B)
+[702] SI solo una vez mientras siga siendo cierto:
+      play walk#270 = azar_entre(1, 5) * camera#91
+[704] SI move animations#263: A > 0 y B <= 0:
+      move animations#263.A = 0
+      ocultar move animations#263
+[705] SI move animations#263: D == 0 y A > 0:
+      mostrar move animations#263
+[706] SI move animations#263.D > 0:
+      ocultar move animations#263
+      move animations#263.A = 0
+      move animations#263.B = 0
+      move animations#263.D -= 1
+[707] SI camhitbox 1st#239 toca twt floor 1 proxy#258 Y solo una vez mientras siga siendo cierto Y tab#124 == 1 Y twt#257: E < 10 y E > 0:
+      no signal#218.A = 200
+[708] SI twt cam proxy#262.A > 0 Y solo una vez mientras siga siendo cierto Y twt#257: E < 10 y E > 0:
+      no signal#218.A = 200
+[709] SI twt cam proxy#262.B > 0 Y solo una vez mientras siga siendo cierto Y twt#257: E < 10 y E > 0:
+      no signal#218.A = 200
+[710] SI cam button#125.A == 19 Y twt floor 1 proxy#258 toca cam button#125 Y twt#257.A > 3 Y solo una vez mientras siga siendo cierto Y elevator#230.B == 0:
+      mover twt#257 a (0, 0) relativo a elevator#230
+[711] SI cam button#125.A == 19 Y twt floor 1 proxy#258 toca cam button#125 Y twt#257.A > 2 Y solo una vez mientras siga siendo cierto Y NO (tal#216 toca under table area#231) Y elevator#230.B == 1:
+      elevator#230.D = 1
+[712] SI elevator#230.B == 0 Y twt#257.F == 0 Y twt#257 toca elevator#230 Y solo una vez mientras siga siendo cierto:
+      elevator#230.E = 1
+[713] SI twt#257 toca 2nd floor start point#201 Y solo una vez mientras siga siendo cierto:
+      twt#257.B = azar_entre(5, 6)
+[714] SI elevator#230.B == 1 Y twt#257 toca elevator#230:
+      twt#257.C += 1
+[715] SI twt#257.F == 2 Y twt#257 toca under table area#231 Y hid#163 == 0:
+      twt#257.C += 1
+[716] SI twt#257.C > 700 - (sys.fn24( * 50) Y NO (tal#216 toca under table area#231) Y twt#257.J == 0:
+      twt#257.J = 1
+      twt#257.C = 0
+      mover twt#257 a (0, 0) relativo a under table area#231
+[717] SI twt#257.C > 700 - (sys.fn24( * 50) Y twt#257.J == 1:
+      twt#257.C = 0
+      mover twt#257 a (0, 0) relativo a gotcha#217
+[718] SI twt#257.F == 2 Y twt#257 toca under table area#231 Y hid#163 == 1:
+      twt#257.H += 1
+[719] SI twt#257.F == 2 Y twt#257 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y attacc#215 es invisible Y current direction#86 == 1 Y hid#163 == 0 Y in door#111 == 0:
+      attacc#215: animacion = animacion_19
+      camera#91 = 0
+[720] SI [grupo_de_objetos_4].F == 2 Y [grupo_de_objetos_4] toca gotcha#217:
+      force unhide#268 = 1
+[721] SI attacc#215 es visible:
+      camera#91 = 0
+[722] SI play walk#270 == 1 Y solo una vez mientras siga siendo cierto:
+      play walk#270 = 0
+      sonido: reproducir "camerawalk1"
+[723] SI play walk#270 == 2 Y solo una vez mientras siga siendo cierto:
+      play walk#270 = 0
+      sonido: reproducir "camerawalk2"
+[724] SI play walk#270 == 3 Y solo una vez mientras siga siendo cierto:
+      play walk#270 = 0
+      sonido: reproducir "camerawalk3"
+[725] SI play walk#270 == 4 Y solo una vez mientras siga siendo cierto:
+      play walk#270 = 0
+      sonido: reproducir "camerawalk4"
+[726] SI play walk#270 == 5 Y solo una vez mientras siga siendo cierto:
+      play walk#270 = 0
+      sonido: reproducir "camerawalk5"
+[727] SI twt#257.H > 0 Y hid#163 == 0 Y solo una vez mientras siga siendo cierto:
+      mover twt#257 a (0, 0) relativo a gotcha#217
+      twt#257.H = 0
+      twt#257.I = 0
+[728] SI al iniciar la pantalla:
+      ?acc[2,62] twt#257 ()
+
+=== GRUPO grupo_117 ===
+=== fin de grupo ===
+
+[731] SI twt#257.H > 0 Y cantidad de tweetie eyes#267 == 0 Y hid bg#158.A >= 500 Y solo una vez mientras siga siendo cierto:
+      crear tweetie eyes#267 en (0, 0)
+      tweetie eyes#267.x = chair center#168.x
+      tweetie eyes#267: animacion = animacion_12
+      tweetie eyes#267 al fondo
+      tweetie eyes#267 detras de hid bg#158
+      tweetie eyes#267.y = 540
+      tweetie eyes#267: escala = 2.25
+      danger zone#266.C = 1000
+      tweetie eyes#267.D = random(2)
+      sonido: reproducir "twt kneel"
+[732] SI chair center#168.y < 1200:
+      chair center#168.A = chair center#168.x + 900
+[733] SI chair center#168.y > expr[-3,6] - 900:
+      chair center#168.A = chair center#168.x - 900
+[734] SI chair center#168.y >= 1200 Y chair center#168.y <= expr[-3,6] - 900:
+      chair center#168.A = chair center#168.x + 700 + (azar_entre( - 1, 0) * 1400)
+[736] SI twt#257.H > 0 Y hid bg#158.A < 1000:
+      hid bg#158.A += 10
+[737] SI chair center#168.y < chair center#168.A:
+      mover chair center#168 a (30, 0) relativo a chair center#168
+[738] SI chair center#168.y > chair center#168.A:
+      mover chair center#168 a (-30, 0) relativo a chair center#168
+[739] SI tweetie eyes#267 termino la animacion animacion_12:
+      tweetie eyes#267: animacion = animacion_15
+[740] SI chair center#168.A < 800:
+      chair center#168.A = 800
+[741] SI chair center#168.A > expr[-3,6] - 500:
+      chair center#168.A = expr[-3,6] - 500
+[742] SI tweetie eyes#267 reproduce la animacion animacion_12 Y tweetie eyes#267 cuadro_de_animacion >= 45:
+      tweetie eyes#267.E = 1
+[743] SI tweetie eyes#267 reproduce la animacion animacion_15:
+      tweetie eyes#267.E = 1
+[744] SI tweetie eyes#267.E == 1 Y flashlight under#271 > 0:
+      tweetie eyes#267.G = 1
+[745] SI flashlight under 2#276 == 0 Y tweetie eyes#267.H == 0:
+      tweetie eyes#267.F = 53 - tweetie eyes#267.expr2
+[746] SI flashlight under 2#276 == 0 Y tweetie eyes#267.H > 0:
+      tweetie eyes#267.F = 28 - tweetie eyes#267.expr2
+[747] SI tweetie eyes#267: E == 1 y H == 0 Y solo una vez mientras siga siendo cierto Y flashlight under 2#276 > 0:
+      tweetie eyes#267: animacion = animacion_13
+      tweetie eyes#267.H = 1
+      flashlight under 2#276 = 0
+      play malfunction#279 = azar_entre(1, 4)
+    [748] SI tweetie eyes#267: F > -7 y F < 7:
+          tweetie eyes#267.I += 1
+[750] SI tweetie eyes#267: E == 1 y H == 1 Y solo una vez mientras siga siendo cierto Y flashlight under 2#276 > 0:
+      tweetie eyes#267: animacion = animacion_16
+      tweetie eyes#267.H = 2
+      flashlight under 2#276 = 0
+      play malfunction#279 = azar_entre(1, 4)
+    [751] SI tweetie eyes#267: F > -7 y F < 7:
+          tweetie eyes#267.I += 1
+[753] SI tweetie eyes#267: E == 1 y H == 2 Y solo una vez mientras siga siendo cierto Y flashlight under 2#276 > 0:
+      tweetie eyes#267: animacion = animacion_17
+      tweetie eyes#267.H = 3
+      flashlight under 2#276 = 0
+      play malfunction#279 = azar_entre(1, 4)
+    [754] SI tweetie eyes#267: F > -7 y F < 7:
+          tweetie eyes#267.I += 1
+[756] SI tweetie eyes#267 termino la animacion animacion_17 Y tweetie eyes#267.I > 2:
+      tweetie eyes#267: animacion = animacion_14
+      sonido: reproducir "twt leave"
+      twt smoke#326.x = tweetie eyes#267.x
+      twt smoke#326.A = 1
+[757] SI tweetie eyes#267 termino la animacion animacion_17 Y tweetie eyes#267.I <= 2:
+      attacc#215: animacion = animacion_20
+[758] SI tweetie eyes#267 termino la animacion animacion_14:
+      destruir tweetie eyes#267
+      twt#257.H = 0
+      twt#257.A = 0
+      twt#257.C = 0
+      twt#257.F = 0
+      twt#257.J = 0
+      mover twt#257 a (0, 0) relativo a animo limbo#366
+      twt#257.K = 2000
+[759] SI flashlight under#271 > 0 Y tweetie eyes#267.expr32expr[-6,0] - 150, expr[-6,1]) < 300 Y solo una vez mientras siga siendo cierto:
+      flashlight under 2#276 = 3
+[760] SI flashlight under 2#276 > 0:
+      flashlight under 2#276 -= 1
+[761] SI tweetie eyes#267 termino la animacion animacion_13:
+      tweetie eyes#267: animacion = animacion_18
+[762] SI tweetie eyes#267 termino la animacion animacion_16:
+      tweetie eyes#267: animacion = animacion_19
+[763] SI siempre:
+      twt bar line#278.x = twt bar#277.x - (10 * tweetie eyes#267.F)
+[764] SI twt bar line#278 toca twt bar#277 Y twt bar#277 es visible:
+      mostrar twt bar line#278
+[765] SI NO (twt bar line#278 toca twt bar#277):
+      ocultar twt bar line#278
+[766] SI cantidad de tweetie eyes#267 == 0:
+      ocultar twt bar#277
+      ocultar twt bar line#278
+[767] SI tweetie eyes#267 reproduce la animacion animacion_14:
+      ocultar twt bar#277
+      ocultar twt bar line#278
+[768] SI tweetie eyes#267 reproduce la animacion animacion_17:
+      ocultar twt bar#277
+      ocultar twt bar line#278
+[769] SI cantidad de tweetie eyes#267 > 0 Y NO (tweetie eyes#267 reproduce la animacion animacion_14) Y NO (tweetie eyes#267 reproduce la animacion animacion_17):
+      mostrar twt bar#277
+[770] SI play malfunction#279 == 1 Y solo una vez mientras siga siendo cierto:
+      play malfunction#279 = 0
+      sonido: reproducir "malfunction1"
+[771] SI play malfunction#279 == 2 Y solo una vez mientras siga siendo cierto:
+      play malfunction#279 = 0
+      sonido: reproducir "malfunction2"
+[772] SI play malfunction#279 == 3 Y solo una vez mientras siga siendo cierto:
+      play malfunction#279 = 0
+      sonido: reproducir "malfunction3"
+[773] SI play malfunction#279 == 4 Y solo una vez mientras siga siendo cierto:
+      play malfunction#279 = 0
+      sonido: reproducir "malfunction4"
+[774] SI move animations#263.A != 2:
+      tal cameras#226: animacion = parado
+[775] SI twt#257.H > 900 Y attacc#215 es invisible:
+      attacc#215: animacion = animacion_20
+      hid#163 = 0
+[776] SI al iniciar la pantalla:
+      mover gas effect#316 a (0, 0)
+      gas effect#316: escala = 4
+      gas effect#316: transparencia = 255
+      twt smoke#326: escala = 4
+      twt smoke#326: transparencia = 255
+      twt smoke#326.y = 0
+      twt smoke#326 al fondo
+      twt smoke#326 detras de hid bg#158
+      mover tweetie blur#331 a (0, 0)
+      tweetie blur#331: escala = 8
+      tweetie blur#331: efecto BgBlur.fx
+[777] SI gas effect#316.A == 0:
+      gas effect#316: animacion = parado
+[778] SI gas effect#316.A == 0 Y gas effect#316.alfa < 255:
+      gas effect#316: transparencia = gas effect#316.alfa + 1
+[779] SI gas effect#316.A == 1 Y gas effect#316.alfa > 0:
+      gas effect#316: transparencia = gas effect#316.alfa - 2
+[780] SI gas effect#316.A == 1 Y solo una vez mientras siga siendo cierto:
+      sonido: reproducir "tweetie gas leak"
+      sonido: reproducir "suspense riseup2"
+      danger zone#266.E = 300
+[781] SI gas effect#316.A == 1 Y gas effect#316.alfa <= 0:
+      gas effect#316: animacion = animacion_12
+      gas effect#316.B += 1
+[782] SI solo una vez mientras siga siendo cierto:
+      sonido: parar "tweetie gas leak"
+      ?acc[-2,20]  (0)
+      twt smoke#326.A = 0
+[784] SI gas effect#316.A == 0 Y solo una vez mientras siga siendo cierto:
+      ?acc[-2,20]  (100)
+[785] SI gas effect#316: A == 1 y B > 300 Y solo una vez mientras siga siendo cierto:
+      gas effect#316.A = 0
+      gas effect#316.B = 0
+      sonido: reproducir "gasp for air"
+      sonido: reproducir "wakeup"
+      hour#248 += 1
+      repetir bucle "comaBreakTemps" 40 veces
+      left door#98.A = 0
+      right door#99.A = 0
+      str.clock#154: texto = str(hour#248) + "am"
+[786] SI azar_entre(0, 1) == 0:
+[787] SI last moved bot#337 == 1:
+      attacc#215: animacion = animacion_12
+[788] SI last moved bot#337 == 2:
+      attacc#215: animacion = animacion_15
+[789] SI last moved bot#337 == 3:
+      attacc#215: animacion = animacion_23
+[790] SI last moved bot#337 == 4:
+      attacc#215: animacion = animacion_26
+[793] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto:
+      ?acc[-2,20]  (100)
+      destruir gas effect#316
+      destruir twt bar#277
+      destruir twt bar line#278
+      destruir left door pie#223
+      destruir right door pie#224
+[794] SI se pulsa la tecla X:
+      mover twt#257 a (0, 0) relativo a gotcha#217
+      twt#257.F = 2
+[795] SI twt smoke#326.A > 0:
+      twt smoke#326: transparencia = twt smoke#326.alfa - twt smoke#326.B
+[796] SI twt smoke#326.A <= 0:
+      twt smoke#326: transparencia = twt smoke#326.alfa + 5
+    [797] SI solo una vez mientras siga siendo cierto:
+          twt smoke#326.C = 0
+[799] SI twt smoke#326.A == 1:
+      twt smoke#326.C += 1
+[800] SI twt smoke#326: A == 1 y C > 300:
+      twt smoke#326.A = 0
+      twt smoke#326.C = 0
+[801] SI twt smoke#326.C > 80 Y hold breath counter#330 <= 10 Y solo una vez mientras siga siendo cierto:
+      gas effect#316.A = 1
+[802] SI siempre:
+      tweetie blur#331: parametro de efecto "fx", tweetie blur value#332 * 0.1
+      tweetie blur#331: parametro de efecto "fy", tweetie blur value#332 * 0.1
+[803] SI twt smoke#326: C > 50 y C < 200:
+      tweetie blur value#332.A = 5
+[804] SI tweetie blur value#332.A > 0:
+      tweetie blur value#332 += 0.4
+      tweetie blur value#332.A -= 1
+[805] SI tweetie blur value#332.A <= 0:
+      tweetie blur value#332 -= 0.3
+[806] SI jolly#200.E > 0 Y solo una vez mientras siga siendo cierto:
+      last moved bot#337 = 1
+[807] SI tal#216.E > 0 Y solo una vez mientras siga siendo cierto:
+      last moved bot#337 = 2
+[808] SI george#281.E > 0 Y solo una vez mientras siga siendo cierto:
+      last moved bot#337 = 3
+[809] SI Maxie#286.E > 0 Y solo una vez mientras siga siendo cierto:
+      last moved bot#337 = 4
+[810] SI twt#257.K > 0:
+      twt#257.K -= 1
+[811] SI twt#257: K <= 10 y K > 0 Y solo una vez mientras siga siendo cierto:
+[812] SI camera#91 == 1 Y tab#124 == 1 Y viewing 1st f#134 == 12:
+      no signal#218.A = 200
+[813] SI camera#91 == 1 Y tab#124 == 1 Y viewing 1st f#134 == 13:
+      no signal#218.A = 200
+=== fin de grupo ===
+
+
+=== GRUPO grupo_72 ===
+[817] SI se mantiene la tecla SHIFT Y hid#163 == 1:
+      hold breath counter#330.A = 2
+[818] SI hold breath counter#330.A > 0:
+      hold breath counter#330 += 10
+      hold breath counter#330.A -= 1
+      ocultar holdbreath shift#329
+[819] SI solo una vez mientras siga siendo cierto:
+      sonido: parar "gasp for air"
+      sonido: reproducir "gasp for air"
+[821] SI hold breath counter#330.A <= 0:
+      hold breath counter#330 -= 3
+[822] SI hid#163 == 1:
+      mostrar holdbreath bar frame#327
+      mostrar holdbreath label#328
+[823] SI hid#163 != 1:
+      ocultar holdbreath bar frame#327
+      ocultar holdbreath label#328
+      ocultar holdbreath shift#329
+[824] SI hid#163 == 1 Y hold breath counter#330.A <= 0 Y hold breath counter#330 == 0:
+      mostrar holdbreath shift#329
+[825] SI hold breath counter#330 >= hold breath counter#330.expr82:
+      hold breath counter#330.B += 1
+[826] SI hold breath counter#330 < hold breath counter#330.expr82 Y solo una vez mientras siga siendo cierto:
+      hold breath counter#330.B = 0
+[827] SI hold breath counter#330.A <= 0 Y hold breath counter#330 > 0 Y solo una vez mientras siga siendo cierto:
+      danger zone#266.E = 50
+=== fin de grupo ===
+
+
+=== GRUPO grupo_71 ===
+[830] SI siempre:
+      mover george floor 1 prox#283 a (0, 0) relativo a george#281
+      mover george vent proxy#284 a (0, 0) relativo a george#281
+      george vent proxy#284.B = george#281.B
+      george vent proxy#284.D = george#281.G
+      george vent proxy#284.E = george#281.F
+[831] SI cada 5s Y azar_entre(0, 20) < George AI#282:
+      george#281.E = 70
+[832] SI george#281.E > 0:
+      george#281.E -= 1
+    [833] SI camhitbox 1st#239 toca george floor 1 prox#283 Y solo una vez mientras siga siendo cierto Y tab#124 == 1 Y george#281.F == 0:
+          move animations#263.A = 4
+          move animations#263.C = viewing 1st f#134
+    [834] SI camhitbox vnt#240 toca george vent proxy#284 Y solo una vez mientras siga siendo cierto Y tab#124 == 2 Y george#281.F == 1:
+          move animations#263.A = 4
+          move animations#263.C = viewing vents#136
+    [835] SI george#281.F == 2 Y camhitbox#129 toca george#281 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+          move animations#263.A = 4
+          move animations#263.C = viewing 2nd floor#130
+    [836] SI george#281.E < 5 Y solo una vez mientras siga siendo cierto:
+          ?acc[-4,1]  (0.1s, "log.george")
+          george#281.A = 5
+    [837] SI george#281.F == 1:
+          george vent proxy#284.C = 3
+[840] SI george#281: A > 0 y B == 3 Y george#281 toca 2nd floor start point#201 Y solo una vez mientras siga siendo cierto:
+      george#281.A = 0
+      mover george#281 a (1479, 799)
+      george#281.F = 0
+[841] SI george#281: A > 0 y B == 4 Y george#281 toca 2nd floor start point#201 Y solo una vez mientras siga siendo cierto:
+      george#281.A = 0
+      mover george#281 a (1796, 793)
+      george#281.F = 0
+[842] SI george#281: A > 0 y F == 2 Y cam button#125.A == 9 Y george#281 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca west door area#237):
+      george#281.A = 0
+      mover george#281 a (0, 0) relativo a west door area#237
+[843] SI george#281: A > 0 y F == 2 Y cam button#125.A == 10 Y george#281 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca east door area#238):
+      george#281.A = 0
+      mover george#281 a (0, 0) relativo a east door area#238
+[844] SI george#281: A > 0 y F == 0 Y cam button#125.A == 15 Y george floor 1 prox#283 toca cam button#125 Y solo una vez mientras siga siendo cierto:
+      george#281.A = 0
+      mover george#281 a (1476, 692)
+[845] SI george#281: A > 0 y F == 0 Y cam button#125.A == 18 Y george floor 1 prox#283 toca cam button#125 Y solo una vez mientras siga siendo cierto:
+      george#281.A = 0
+      mover george#281 a (1798, 682)
+[846] SI george#281: A > 0 y F == 0 Y cam button#125.A == 14 Y george floor 1 prox#283 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 4#308):
+      george#281.A = 0
+      mover george#281 a (1751, 675)
+      george#281.F = 1
+      play vent sounds#293.A = 5
+      mover george vent proxy#284 a (0, 0) relativo a george#281
+[847] SI george#281: A > 0 y F == 0 Y cam button#125.A == 11 Y george floor 1 prox#283 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 1#305):
+      george#281.A = 0
+      mover george#281 a (1514, 667)
+      george#281.F = 1
+      play vent sounds#293.A = 5
+      mover george vent proxy#284 a (0, 0) relativo a george#281
+[848] SI george#281: A > 0 y F == 1 Y cam button#125.A == 20 Y george vent proxy#284 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 2#306):
+      george#281.A = 0
+      mover george#281 a (1512, 753)
+      play vent sounds#293.A = 5
+[849] SI george#281: A > 0 y F == 1 Y cam button#125.A == 21 Y george vent proxy#284 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 3#307):
+      george#281.A = 0
+      mover george#281 a (1515, 845)
+      play vent sounds#293.A = 5
+[850] SI george#281: A > 0 y F == 1 Y cam button#125.A == 22 Y george vent proxy#284 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca closet room#298):
+      george#281.A = 0
+      mover george#281 a (1569, 958)
+      george#281.F = 2
+      play vent sounds#293.A = 5
+      suffocate rate#299.A = suffocate rate#299.C
+[851] SI george#281: A > 0 y F == 1 Y cam button#125.A == 23 Y george vent proxy#284 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 5#309):
+      george#281.A = 0
+      mover george#281 a (1749, 755)
+      play vent sounds#293.A = 5
+[852] SI george#281: A > 0 y F == 1 Y cam button#125.A == 24 Y george vent proxy#284 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 6#310):
+      george#281.A = 0
+      mover george#281 a (1757, 856)
+      play vent sounds#293.A = 5
+[853] SI george#281: A > 0 y F == 1 Y cam button#125.A == 25 Y george vent proxy#284 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca server room#297):
+      george#281.A = 0
+      mover george#281 a (1706, 955)
+      george#281.F = 2
+      play vent sounds#293.A = 5
+      suffocate rate#299.B = suffocate rate#299.C
+[854] SI camhitbox 1st#239 toca george floor 1 prox#283 Y tab#124 == 1 Y george#281.F != 0:
+      cam#122: forzar direccion mascara_dir=1
+[855] SI camhitbox 1st#239 toca george floor 1 prox#283 Y tab#124 == 1 Y george#281.F == 0:
+      cam#122: forzar direccion mascara_dir=1048576
+[856] SI camhitbox vnt#240 toca george vent proxy#284 Y tab#124 == 2 Y george#281.F == 1:
+      cam#122: forzar direccion mascara_dir=1048576
+[857] SI george#281.F == 2 Y camhitbox#129 toca george#281 Y tab#124 == 0:
+      cam#122: forzar direccion mascara_dir=1048576
+[858] SI george#281: E > 0 y E < 5 Y camhitbox 1st#239 toca george floor 1 prox#283 Y solo una vez mientras siga siendo cierto Y tab#124 == 1:
+      no signal#218.A = 200
+[859] SI george#281: E > 0 y E < 5 Y camhitbox vnt#240 toca george vent proxy#284 Y solo una vez mientras siga siendo cierto Y tab#124 == 2:
+      no signal#218.A = 200
+[860] SI george#281: E > 0 y E < 5 y F == 2 Y camhitbox#129 toca george#281 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+      no signal#218.A = 200
+[861] SI george#281.F == 2 Y george#281 toca west door area#237:
+      left corridor lit#115: animacion = animacion_12
+[862] SI Maxie#286.F == 2 Y Maxie#286 toca west door area#237:
+      left corridor lit#115: animacion = animacion_12
+[863] SI NO (Maxie#286 toca west door area#237) Y NO (george#281 toca west door area#237):
+      left corridor lit#115: animacion = parado
+[864] SI george#281.F == 2 Y george#281 toca east door area#238:
+      right corridor lit#113: animacion = animacion_12
+[865] SI Maxie#286.F == 2 Y Maxie#286 toca east door area#238:
+      right corridor lit#113: animacion = animacion_12
+[866] SI NO (Maxie#286 toca east door area#238) Y NO (george#281 toca east door area#238):
+      right corridor lit#113: animacion = parado
+[867] SI george#281.F == 2 Y george#281 toca west door area#237 Y in door#111 == 4 Y flashlight hallway#112 > 0:
+      george#281.D += 3
+[868] SI george#281.F == 2 Y george#281 toca east door area#238 Y in door#111 == 2 Y flashlight hallway#112 > 0:
+      george#281.D += 3
+[869] SI george#281.D > 0:
+      george#281.D -= 1
+[870] SI flashlight hallway#112 <= 0 Y george#281.D > 0 Y solo una vez mientras siga siendo cierto:
+      george#281.D = 0
+[871] SI george#281.D > 500 Y solo una vez mientras siga siendo cierto:
+      george#281.A = 0
+      george#281.F = 0
+      george#281.D = 0
+      george#281.B = azar_entre(3, 4)
+      mover george#281 a (0, 0) relativo a 2nd floor start point#201
+      george#281.C = 0
+      office flicker#243.B = 300
+[872] SI george#281.F == 2 Y george#281 toca west door area#237 Y tal#216.H == 0 Y twt#257.H == 0:
+      george#281.C += 1
+[873] SI george#281.F == 2 Y george#281 toca east door area#238 Y tal#216.H == 0 Y twt#257.H == 0:
+      george#281.C += 1
+[874] SI george#281.C > 1000 - (sys.fn24( * 50) Y solo una vez mientras siga siendo cierto Y in door#111 != 4 Y in door#111 != 2:
+      mover george#281 a (0, 0) relativo a gotcha#217
+[875] SI george#281.C > 1000 - (sys.fn24( * 50) Y solo una vez mientras siga siendo cierto:
+      george#281.K = 1
+[876] SI george#281.F == 2 Y george#281 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y attacc#215 es invisible Y current direction#86 == 1 Y hid#163 == 0 Y in door#111 == 0:
+      attacc#215: animacion = animacion_23
+      camera#91 = 0
+[877] SI al iniciar la pantalla:
+      ?acc[2,62] george#281 ()
+      george#281.B = azar_entre(3, 4)
+[878] SI george#281.A > 0:
+      george#281.A -= 1
+[879] SI george#281.K == 1 Y solo una vez mientras siga siendo cierto Y in door#111 == 4 Y george#281 toca west door area#237 Y attacc#215 es invisible:
+      attacc#215: animacion = animacion_21
+[880] SI george#281.K == 1 Y solo una vez mientras siga siendo cierto Y in door#111 == 2 Y george#281 toca east door area#238 Y attacc#215 es invisible:
+      attacc#215: animacion = animacion_22
+[881] SI george#281.K == 1 Y in door#111 == 2 Y george#281 toca west door area#237 Y solo una vez mientras siga siendo cierto:
+      mover george#281 a (0, 0) relativo a gotcha#217
+[882] SI george#281.K == 1 Y in door#111 == 4 Y george#281 toca east door area#238 Y solo una vez mientras siga siendo cierto:
+      mover george#281 a (0, 0) relativo a gotcha#217
+=== fin de grupo ===
+
+
+=== GRUPO grupo_109 ===
+[885] SI al iniciar la pantalla:
+      Maxie#286.B = azar_entre(3, 4)
+[886] SI siempre:
+      mover maxie vent proxy#288 a (0, 0) relativo a Maxie#286
+      maxie vent proxy#288.B = Maxie#286.B
+      maxie vent proxy#288.D = Maxie#286.G
+      mover maxie floor1 prox#287 a (0, 0) relativo a Maxie#286
+      maxie vent proxy#288.E = Maxie#286.F
+[887] SI cada 5s Y azar_entre(0, 20) < Maxie AI#285:
+      Maxie#286.E = 70
+[888] SI Maxie#286.E > 0:
+      Maxie#286.E -= 1
+    [889] SI camhitbox 1st#239 toca maxie floor1 prox#287 Y solo una vez mientras siga siendo cierto Y tab#124 == 1 Y Maxie#286.F == 0:
+          move animations#263.A = 5
+          move animations#263.C = viewing 1st f#134
+    [890] SI camhitbox vnt#240 toca maxie vent proxy#288 Y solo una vez mientras siga siendo cierto Y tab#124 == 2 Y Maxie#286.F == 1:
+          move animations#263.A = 5
+          move animations#263.C = viewing vents#136
+    [891] SI Maxie#286.F == 2 Y camhitbox#129 toca Maxie#286 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+          move animations#263.A = 5
+          move animations#263.C = viewing 2nd floor#130
+    [892] SI Maxie#286.E < 5 Y solo una vez mientras siga siendo cierto:
+          ?acc[-4,1]  (0.1s, "log.maxie")
+          Maxie#286.A = 5
+    [893] SI Maxie#286.F == 1:
+          maxie vent proxy#288.C = 3
+[896] SI camhitbox 1st#239 toca maxie floor1 prox#287 Y NO (camhitbox 1st#239 toca george floor 1 prox#283) Y tab#124 == 1 Y Maxie#286.F != 0:
+      cam#122: forzar direccion mascara_dir=1
+[897] SI camhitbox 1st#239 toca maxie floor1 prox#287 Y tab#124 == 1 Y Maxie#286.F == 0:
+      cam#122: forzar direccion mascara_dir=65536
+[898] SI camhitbox vnt#240 toca maxie vent proxy#288 Y tab#124 == 2 Y Maxie#286.F == 1:
+      cam#122: forzar direccion mascara_dir=65536
+[899] SI Maxie#286.F == 2 Y camhitbox#129 toca Maxie#286 Y tab#124 == 0:
+      cam#122: forzar direccion mascara_dir=65536
+[900] SI Maxie#286: A > 0 y B == 4 Y Maxie#286 toca 2nd floor start point#201 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.A = 0
+      mover Maxie#286 a (1801, 803)
+      Maxie#286.F = 0
+[901] SI Maxie#286: A > 0 y B == 3 Y Maxie#286 toca 2nd floor start point#201 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.A = 0
+      mover Maxie#286 a (1466, 796)
+      Maxie#286.F = 0
+[902] SI Maxie#286: A > 0 y F == 2 Y cam button#125.A == 9 Y Maxie#286 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca west door area#237):
+      Maxie#286.A = 0
+      mover Maxie#286 a (0, 0) relativo a west door area#237
+[903] SI Maxie#286: A > 0 y F == 2 Y cam button#125.A == 10 Y Maxie#286 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca east door area#238):
+      Maxie#286.A = 0
+      mover Maxie#286 a (0, 0) relativo a east door area#238
+[904] SI Maxie#286: A > 0 y F == 0 Y cam button#125.A == 15 Y maxie floor1 prox#287 toca cam button#125 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.A = 0
+      mover Maxie#286 a (1466, 685)
+[905] SI Maxie#286: A > 0 y F == 0 Y cam button#125.A == 11 Y maxie floor1 prox#287 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 1#305):
+      Maxie#286.A = 0
+      mover Maxie#286 a (1527, 664)
+      Maxie#286.F = 1
+      play vent sounds#293.A = 5
+      mover maxie vent proxy#288 a (0, 0) relativo a Maxie#286
+[906] SI Maxie#286: A > 0 y F == 0 Y cam button#125.A == 18 Y maxie floor1 prox#287 toca cam button#125 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.A = 0
+      mover Maxie#286 a (1802, 685)
+[907] SI Maxie#286: A > 0 y F == 0 Y cam button#125.A == 14 Y maxie floor1 prox#287 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 4#308):
+      Maxie#286.A = 0
+      mover Maxie#286 a (1753, 668)
+      Maxie#286.F = 1
+      play vent sounds#293.A = 5
+      mover maxie vent proxy#288 a (0, 0) relativo a Maxie#286
+[908] SI Maxie#286: A > 0 y F == 1 Y cam button#125.A == 20 Y maxie vent proxy#288 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 2#306):
+      Maxie#286.A = 0
+      mover Maxie#286 a (1522, 760)
+      play vent sounds#293.A = 5
+[909] SI Maxie#286: A > 0 y F == 1 Y cam button#125.A == 21 Y maxie vent proxy#288 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 3#307):
+      Maxie#286.A = 0
+      mover Maxie#286 a (1528, 858)
+      play vent sounds#293.A = 5
+[910] SI Maxie#286: A > 0 y F == 1 Y cam button#125.A == 22 Y maxie vent proxy#288 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca closet room#298):
+      Maxie#286.A = 0
+      mover Maxie#286 a (1559, 944)
+      Maxie#286.F = 2
+      play vent sounds#293.A = 5
+      suffocate rate#299.A = suffocate rate#299.C
+[911] SI Maxie#286: A > 0 y F == 1 Y cam button#125.A == 23 Y maxie vent proxy#288 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 5#309):
+      Maxie#286.A = 0
+      mover Maxie#286 a (1751, 755)
+      play vent sounds#293.A = 5
+[912] SI Maxie#286: A > 0 y F == 1 Y cam button#125.A == 24 Y maxie vent proxy#288 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_31] toca vent area 6#310):
+      Maxie#286.A = 0
+      mover Maxie#286 a (1753, 858)
+      play vent sounds#293.A = 5
+[913] SI Maxie#286: A > 0 y F == 1 Y cam button#125.A == 25 Y maxie vent proxy#288 toca cam button#125 Y solo una vez mientras siga siendo cierto Y NO ([grupo_de_objetos_4] toca server room#297):
+      Maxie#286.A = 0
+      mover Maxie#286 a (1705, 953)
+      Maxie#286.F = 2
+      play vent sounds#293.A = 5
+      suffocate rate#299.B = suffocate rate#299.C
+[914] SI Maxie#286: E > 0 y E < 5 Y camhitbox 1st#239 toca maxie floor1 prox#287 Y solo una vez mientras siga siendo cierto Y tab#124 == 1:
+      no signal#218.A = 200
+[915] SI Maxie#286: E > 0 y E < 5 Y camhitbox vnt#240 toca maxie vent proxy#288 Y solo una vez mientras siga siendo cierto Y tab#124 == 2:
+      no signal#218.A = 200
+[916] SI Maxie#286: E > 0 y E < 5 y F == 2 Y camhitbox#129 toca Maxie#286 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+      no signal#218.A = 200
+[917] SI al iniciar la pantalla:
+      ?acc[2,62] Maxie#286 ()
+[918] SI force unhide#268 == 1 Y solo una vez mientras siga siendo cierto Y in door#111 > 0:
+    [919] SI in door#111 == 2:
+          transition#85: animacion = animacion_17
+          transition#85: direccion = mascara_dir=65536
+    [920] SI in door#111 == 4:
+          transition#85: animacion = animacion_18
+          transition#85: direccion = mascara_dir=65536
+    [921] SI in door#111 == 3:
+          transition#85: animacion = animacion_19
+          transition#85: direccion = mascara_dir=65536
+[923] SI transition#85 termino la animacion animacion_17 Y force unhide#268 == 1:
+      in door#111 = 0
+      walk fade#110: transparencia = 0
+[924] SI transition#85 termino la animacion animacion_18 Y force unhide#268 == 1:
+      in door#111 = 0
+      walk fade#110: transparencia = 0
+[925] SI transition#85 termino la animacion animacion_19 Y force unhide#268 == 1:
+      in door#111 = 0
+      walk fade#110: transparencia = 0
+[926] SI Maxie#286.F == 2 Y Maxie#286 toca west door area#237 Y flashlight hallway#112 > 0 Y in door#111 == 4 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.K = 20
+[927] SI Maxie#286.F == 2 Y Maxie#286 toca east door area#238 Y flashlight hallway#112 > 0 Y in door#111 == 2 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.K = 20
+[928] SI Maxie#286.K > 0:
+      Maxie#286.K -= 1
+[929] SI Maxie#286: K > 0 y L > 0 Y flashlight hallway#112 > 0 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.D += 70
+[930] SI Maxie#286.D > 0:
+      Maxie#286.D -= 1
+[931] SI Maxie#286.D > 500 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.A = 0
+      Maxie#286.F = 0
+      Maxie#286.D = 0
+      mover Maxie#286 a (0, 0) relativo a 2nd floor start point#201
+      Maxie#286.C = 0
+      Maxie#286.L = 0
+      Maxie#286.B = azar_entre(3, 4)
+      office flicker#243.B = 300
+[932] SI flashlight hallway#112 <= 0 Y Maxie#286.K > 0 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.L = 1
+[933] SI flashlight hallway#112 <= 0 Y Maxie#286.K <= 0 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.L = 0
+[934] SI Maxie#286.C > 900 Y solo una vez mientras siga siendo cierto:
+      Maxie#286.M = 1
+[935] SI Maxie#286.M == 1 Y solo una vez mientras siga siendo cierto Y in door#111 == 4 Y attacc#215 es invisible Y Maxie#286 toca west door area#237:
+      attacc#215: animacion = animacion_24
+[936] SI Maxie#286.M == 1 Y solo una vez mientras siga siendo cierto Y in door#111 == 2 Y attacc#215 es invisible Y Maxie#286 toca east door area#238:
+      attacc#215: animacion = animacion_25
+[937] SI Maxie#286.M == 1 Y in door#111 != 2 Y in door#111 != 4 Y solo una vez mientras siga siendo cierto:
+      mover Maxie#286 a (0, 0) relativo a gotcha#217
+[938] SI Maxie#286.M == 1 Y in door#111 == 2 Y Maxie#286 toca west door area#237 Y solo una vez mientras siga siendo cierto:
+      mover Maxie#286 a (0, 0) relativo a gotcha#217
+[939] SI Maxie#286.M == 1 Y in door#111 == 4 Y Maxie#286 toca east door area#238 Y solo una vez mientras siga siendo cierto:
+      mover Maxie#286 a (0, 0) relativo a gotcha#217
+[940] SI Maxie#286.F == 2 Y Maxie#286 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y attacc#215 es invisible Y current direction#86 == 1 Y hid#163 == 0 Y in door#111 == 0:
+      attacc#215: animacion = animacion_26
+      camera#91 = 0
+[941] SI Maxie#286.F == 2 Y Maxie#286 toca west door area#237 Y twt#257.H == 0 Y tal#216.H == 0:
+      Maxie#286.C += 1
+[942] SI Maxie#286.F == 2 Y Maxie#286 toca east door area#238 Y twt#257.H == 0 Y tal#216.H == 0:
+      Maxie#286.C += 1
+[943] SI Maxie#286.A > 0:
+      Maxie#286.A -= 1
+=== fin de grupo ===
+
+
+=== GRUPO grupo_100 ===
+[946] SI siempre:
+      glass effect#280: parametro de efecto "width", glass effect#280.A
+      glass effect#280: parametro de efecto "height", glass effect#280.A
+      sonido: volumen de "breath loop" = danger zone#266.D * 0.7
+[947] SI al iniciar la pantalla:
+      glass effect#280: escala = 2
+      sonido: reproducir "breath loop" (canal, bucle, volumen, paneo, frecuencia = 0, 0, 0, 0, 0)
+[948] SI danger zone#266: D < 110 y E > 0:
+      danger zone#266.D += 1
+[949] SI danger zone#266.E > 0:
+      danger zone#266.E -= 1
+[950] SI danger zone#266.D > 0:
+      danger zone#266.D -= 0.3
+=== fin de grupo ===
+
+
+=== GRUPO grupo_111 ===
+[953] SI siempre:
+      Active 22#294: transparencia = suffocate bar#296.alfa
+      Active 24#295: transparencia = suffocate bar#296.alfa
+      glass effect#280.A = suffocate bar#296 * 0.3
+      suffocate rate#299 = min(suffocate rate#299.A, 2) + min(suffocate rate#299.B, 2) + min(2, warn floor 1#189.A + warn floor 2#190.A + warn floor 3#191.A + warn floor 4#192.A) + (hold breath counter#330.B / 50)
+[954] SI suffocate rate#299 >= 2 Y cada 0.2s:
+      suffocate bar#296 += suffocate rate#299
+[955] SI suffocate rate#299 == 1 Y cada 0.3s:
+      suffocate bar#296 += 1
+[956] SI suffocate rate#299 < 1 Y cada 0.3s:
+      suffocate bar#296 -= 1
+[957] SI suffocate bar#296 > 0:
+      suffocate bar#296: transparencia = suffocate bar#296.alfa - 2
+[958] SI suffocate bar#296 <= 0:
+      suffocate bar#296: transparencia = suffocate bar#296.alfa + 2
+      breath fade#300.A = 0
+[959] SI suffocate bar#296 >= 30:
+      danger zone#266.E = 100
+      breath fade#300.A = 1
+[960] SI suffocate bar#296 >= suffocate bar#296.expr82:
+      suffocate bar#296.A += 1
+[961] SI attacc#215 es invisible Y suffocate bar#296.A >= 200:
+      ir a la pantalla "game over"
+      sonido: parar todo
+[962] SI suffocate bar#296 < suffocate bar#296.expr82 Y solo una vez mientras siga siendo cierto:
+      suffocate bar#296.A = 0
+[963] SI al iniciar la pantalla:
+      breath fade#300: escala = 4
+      mover breath fade#300 a (0, 0)
+      breath fade#300: transparencia = 255
+[964] SI breath fade#300.A == 1 Y solo una vez mientras siga siendo cierto:
+      breath fade#300.B = 0
+[965] SI breath fade#300.A == 0 Y solo una vez mientras siga siendo cierto:
+      breath fade#300.B = 1
+[966] SI breath fade#300: A == 1 y B == 0:
+      breath fade#300: transparencia = breath fade#300.alfa - breath fade#300.C
+[967] SI breath fade#300.B == 1:
+      breath fade#300: transparencia = breath fade#300.alfa + breath fade#300.C
+[968] SI breath fade#300.B == 0 Y breath fade#300.alfa <= 0:
+      breath fade#300.B = 1
+[969] SI breath fade#300.B == 1 Y breath fade#300.alfa >= 255:
+      breath fade#300.B = 0
+[970] SI suffocate bar#296 >= 50 Y solo una vez mientras siga siendo cierto:
+      suffocate bar#296: parpadear cada 0.1s
+      suffocate bar#296: cambiar color
+[971] SI suffocate bar#296 < 50 Y solo una vez mientras siga siendo cierto:
+      mostrar suffocate bar#296
+      suffocate bar#296: cambiar color
+[972] SI attacc#215 es visible Y solo una vez mientras siga siendo cierto:
+      destruir breath fade#300
+      destruir glass effect#280
+[973] SI suffocate rate#299.A > 0:
+      suffocate rate#299.A -= 1
+[974] SI suffocate rate#299.B > 0:
+      suffocate rate#299.B -= 1
+=== fin de grupo ===
+
+
+=== GRUPO grupo_111 ===
+[977] SI camhitbox vnt#240 toca [grupo_de_objetos_31]:
+      mostrar override window#303
+[978] SI NO (camhitbox vnt#240 toca [grupo_de_objetos_31]):
+      ocultar override window#303
+      override window#303.A = 0
+[979] SI override window#303.A == 0 Y override window#303 es visible:
+      mostrar override button#304
+[980] SI override window#303.A > 0:
+      ocultar override button#304
+      mostrar Active 15#311
+      mostrar downward vent shaft#302
+[981] SI override window#303 es invisible:
+      ocultar override button#304
+      ocultar downward vent shaft#302
+      ocultar Active 15#311
+[982] SI clic izquierdo sobre override button#304 Y override window#303 es visible Y override button#304 flag0 OFF Y override window#303.A == 0:
+      override window#303.A = 1
+[983] SI clic izquierdo sobre override button#304 Y override window#303 es visible Y override button#304 flag0 ON:
+      sonido: reproducir "error"
+[984] SI override window#303.A == 0:
+      ocultar downward vent shaft#302
+      ocultar Active 15#311
+[985] SI siempre:
+      override window#303: animacion = 11 + override window#303.A
+[986] SI clic izquierdo sobre downward vent shaft#302 Y override window#303.A == 1 Y [grupo_de_objetos_10] toca camhitbox vnt#240:
+      override window#303.B = 1
+      override window#303.A = 2
+      override window#303.D = downward vent shaft#302.expr46
+      crear vent scan#314 en (340, 441)
+      override window#303.E = [grupo_de_objetos_10].A
+      override window#303.F = 0
+      [987] SI tal vents proxy#236 toca camhitbox vnt#240:
+            override window#303.C = 0
+      [988] SI george vent proxy#284 toca camhitbox vnt#240:
+            override window#303.C = 1
+      [989] SI maxie vent proxy#288 toca camhitbox vnt#240:
+            override window#303.C = 2
+[991] SI override window#303.B > 0:
+      override window#303.B += 1
+[992] SI cada 0.8s:
+      sonido: reproducir "override fx"
+[994] SI override window#303: B > 100 y A == 2:
+      override window#303.A = 0
+      override window#303.B = 0
+    [995] SI override window#303.C == 0:
+          no signal#218.A = 200
+          tal#216.E = 70
+          override button#304 flag0 = ON
+          Tal AI#232 += azar_entre(1, 3)
+    [996] SI override window#303: C == 1 y F == 0:
+          george#281.A = 0
+          george#281.F = 0
+          george#281.D = 0
+          george#281.B = azar_entre(3, 4)
+          mover george#281 a (0, 0) relativo a 2nd floor start point#201
+          george#281.C = 0
+          no signal#218.A = 200
+    [997] SI override window#303: C == 2 y F == 0:
+          Maxie#286.A = 0
+          Maxie#286.F = 0
+          Maxie#286.D = 0
+          Maxie#286.B = azar_entre(3, 4)
+          mover Maxie#286 a (0, 0) relativo a 2nd floor start point#201
+          Maxie#286.C = 0
+          no signal#218.A = 200
+    [998] SI override window#303.F == 1 Y solo una vez mientras siga siendo cierto:
+          override error#312.A = 200
+          sonido: reproducir "error"
+[1000] SI override window#303: B > 100 y A != 2:
+      override window#303.B = 0
+[1001] SI override error#312.A <= 0 Y solo una vez mientras siga siendo cierto:
+      ocultar override error#312
+[1002] SI override error#312.A > 0:
+      mostrar override error#312
+      override error#312.A -= 1
+[1003] SI cantidad de vent scan#314 > 0 Y cada 0.3s:
+      vent scan#314.A += 1
+[1004] SI vent scan#314.A > 1:
+      destruir vent scan#314
+[1005] SI vent scan#314.A == 0 Y override window#303: E == 1 y D == 1:
+      mover vent scan#314 a (-22, 3) relativo a vent area 2#306
+[1006] SI vent scan#314.A == 0 Y override window#303: E == 1 y D == 2:
+      mover vent scan#314 a (-22, 3) relativo a vent area 2#306
+[1007] SI vent scan#314.A == 1 Y override window#303: E == 1 y D == 2:
+      mover vent scan#314 a (-31, -2) relativo a vent area 3#307
+[1008] SI vent scan#314.A == 0 Y override window#303: E == 2 y D == 0:
+      mover vent scan#314 a (-32, -2) relativo a vent area 1#305
+[1009] SI vent scan#314.A == 0 Y override window#303: E == 2 y D == 2:
+      mover vent scan#314 a (-24, -5) relativo a vent area 3#307
+[1010] SI vent scan#314.A == 0 Y override window#303: E == 3 y D == 0:
+      mover vent scan#314 a (-25, -1) relativo a vent area 2#306
+[1011] SI vent scan#314.A == 1 Y override window#303: E == 3 y D == 0:
+      mover vent scan#314 a (-30, 2) relativo a vent area 1#305
+[1012] SI vent scan#314.A == 0 Y override window#303: E == 3 y D == 1:
+      mover vent scan#314 a (-25, -1) relativo a vent area 2#306
+[1013] SI vent scan#314.A == 0 Y override window#303: E == 4 y D == 1:
+      mover vent scan#314 a (9, -5) relativo a vent area 5#309
+[1014] SI vent scan#314.A == 0 Y override window#303: E == 4 y D == 2:
+      mover vent scan#314 a (4, -6) relativo a vent area 5#309
+[1015] SI vent scan#314.A == 1 Y override window#303: E == 4 y D == 2:
+      mover vent scan#314 a (12, -1) relativo a vent area 6#310
+[1016] SI vent scan#314.A == 0 Y override window#303: E == 5 y D == 0:
+      mover vent scan#314 a (0, 0) relativo a vent area 4#308
+[1017] SI vent scan#314.A == 0 Y override window#303: E == 5 y D == 2:
+      mover vent scan#314 a (0, 0) relativo a vent area 6#310
+[1018] SI vent scan#314.A == 0 Y override window#303: E == 6 y D == 0:
+      mover vent scan#314 a (14, 5) relativo a vent area 5#309
+[1019] SI vent scan#314.A == 1 Y override window#303: E == 6 y D == 0:
+      mover vent scan#314 a (10, -5) relativo a vent area 4#308
+[1020] SI vent scan#314.A == 0 Y override window#303: E == 6 y D == 1:
+      mover vent scan#314 a (10, 0) relativo a vent area 5#309
+[1021] SI vent scan#314 toca [grupo_de_objetos_31]:
+      override window#303.F = 1
+[1022] SI override button#304 flag0 ON:
+      override button#304: animacion = animacion_12
+=== fin de grupo ===
+
+
+=== GRUPO grupo_83 ===
+[1025] SI global[0] == 1 Y global.custom night#317 == 0 Y solo una vez mientras siga siendo cierto:
+      JollyG AI#220 = 2
+      Tal AI#232 = 1
+      Tweetie AI#259 = 2
+      George AI#282 = 5
+      Maxie AI#285 = 5
+      Temperature AI#323 = 5
+[1026] SI global.custom night#317 == 1 Y solo una vez mientras siga siendo cierto:
+      JollyG AI#220 = Custom jolly ai#322
+      Tal AI#232 = Custom Tal ai#321
+      Tweetie AI#259 = Custom Tweetie AI#320
+      George AI#282 = Custom George AI#319
+      Maxie AI#285 = Custom Maxie AI#318
+      Temperature AI#323 = Custom temperature AI#324
+      antonette AI#325 = Custom Antonette AI#357
+      old tweetie AI#338 = Custom Decayed Tweetie AI#361
+      old jolly AI#348 = Custom Decayed Jolly AI#358
+      old george AI#353 = Custom Decayed George AI#359
+      old maxie AI#355 = Custom Decayed Maxie AI#360
+=== fin de grupo ===
+
+
+=== GRUPO grupo_65 ===
+[1029] SI al iniciar la pantalla:
+      antonette cameras#334 al fondo
+      antonette cameras#334 detras de tal cameras#226
+      antonette cameras#334: escala = 2
+[1030] SI siempre:
+      antonette cameras#334: forzar cuadro antonette cameras#334.A
+[1031] SI antonette cameras#334.B > 0:
+      antonette cameras#334.B -= 1
+[1032] SI antonette cameras#334: F > 0 y B <= 0 Y azar_entre(0, 30) < antonette AI#325 Y solo una vez mientras siga siendo cierto:
+      antonette cameras#334.A = azar_entre(0, 2)
+      antonette cameras#334.C = 1
+      mostrar antonette cameras#334
+      antonette cameras#334.B = 1000
+    [1033] SI tab#124 == 0:
+          antonette cameras#334.G = viewing 2nd floor#130
+    [1034] SI tab#124 == 1:
+          antonette cameras#334.G = viewing 1st f#134
+    [1035] SI tab#124 == 2:
+          antonette cameras#334.G = viewing vents#136
+[1037] SI antonette cameras#334.C > 0:
+      antonette cameras#334.C += 1
+[1038] SI antonette cameras#334.C <= 0:
+      ocultar antonette cameras#334
+[1039] SI antonette cameras#334.C > 100 Y solo una vez mientras siga siendo cierto:
+      ocultar antonette cameras#334
+      antonette cameras#334.D = 1
+      repetir bucle "blip" 1 veces
+      antonette cameras#334.C = 0
+[1040] SI antonette cameras#334.D > 0:
+      antonette cameras#334.D += 1
+[1041] SI antonette cameras#334.D > 50:
+      antonette cameras#334.D = 0
+      antonette cameras#334.E = 5
+[1042] SI antonette cameras#334.E > 0:
+      antonette cameras#334.E -= 1
+    [1043] SI solo una vez mientras siga siendo cierto:
+          crear antonette attack#333 en (0, 0)
+          antonette attack#333 al fondo
+          antonette attack#333: escala = 4
+          cam error#336.A = azar_entre(500, 800)
+          antonette cameras#334.B = 1500
+          sonido: reproducir "anton attack cam"
+[1045] SI antonette attack#333 termino la animacion parado:
+      glitch#128.A = 30
+      crear blip#127 en (0, 0)
+      blip#127: escala = 1.5
+      destruir antonette attack#333
+[1046] SI antonette cameras#334.F > 0:
+      antonette cameras#334.F -= 1
+[1047] SI antonette cameras#334.C > 0 Y camera#91 == 0:
+      antonette cameras#334.C = 0
+[1048] SI antonette cameras#334.C > 0:
+    [1049] SI tab#124 == 0:
+          antonette cameras#334.H = viewing 2nd floor#130
+    [1050] SI tab#124 == 1:
+          antonette cameras#334.H = viewing 1st f#134
+    [1051] SI tab#124 == 2:
+          antonette cameras#334.H = viewing vents#136
+    [1052] SI tab#124 == 3:
+          antonette cameras#334.H = 50
+[1054] SI antonette cameras#334.G != antonette cameras#334.H Y antonette cameras#334.C > 0 Y solo una vez mientras siga siendo cierto:
+      antonette cameras#334.C = 0
+      antonette cameras#334.B = 1000
+      antonette cameras#334.D = 1
+=== fin de grupo ===
+
+
+=== GRUPO grupo_67 ===
+[1057] SI al iniciar la pantalla:
+      mover cam error#336 a (960, 540)
+      mover cam error cover#335 a (0, 0)
+      cam error cover#335: escala = 8
+      cam error cover#335 delante de cam black bg#116
+[1058] SI cam error#336.A > 0:
+      cam error#336.A -= 1
+    [1059] SI tab#124 < 3:
+          mostrar cam error cover#335
+          mostrar cam error#336
+[1061] SI cam error#336.A <= 0 Y solo una vez mientras siga siendo cierto:
+      ocultar cam error#336
+      ocultar cam error cover#335
+      cam error#336.B = 5
+[1062] SI cada 1s Y camera#91 == 1 Y cam error#336.A > 0 Y tab#124 <= 2:
+      sonido: reproducir "camera reboot"
+[1063] SI cam error#336.B > 0:
+      cam error#336.B -= 1
+[1064] SI solo una vez mientras siga siendo cierto Y camera#91 == 1:
+      sonido: reproducir "camera reboot done"
+[1066] SI tab#124 >= 3:
+      ocultar cam error#336
+      ocultar cam error cover#335
+=== fin de grupo ===
+
+
+=== GRUPO grupo_79 ===
+[1069] SI al iniciar la pantalla:
+      mover old tweet right door#339 a (0, 0)
+      mover old tweet left door#340 a (0, 0)
+      ?acc[2,62] old tweetie#344 ()
+      old tweetie#344.B = azar_entre(1, 2)
+      old tweet left door#340 al frente
+      old tweet right door#339 al frente
+      fl overlay 2#106 al frente
+      old tweet left door#340: escala = 2
+      old tweet right door#339: escala = 2
+[1070] SI siempre:
+      old tweet right door#339: transparencia = old tweet right door#339.A
+      old tweet left door#340: transparencia = old tweet left door#340.A
+[1071] SI camhitbox#129 toca old tweetie#344 Y tab#124 == 0:
+      cam#122: forzar direccion mascara_dir=67108864
+[1072] SI cada 5s Y azar_entre(0, 20) < old tweetie AI#338:
+      old tweetie#344.E = 70
+[1073] SI old tweetie#344.E > 0:
+      old tweetie#344.E -= 1
+    [1074] SI camhitbox#129 toca old tweetie#344 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+          move animations#263.A = 6
+          move animations#263.C = viewing 2nd floor#130
+    [1075] SI old tweetie#344: E < 5 y B == 1 Y solo una vez mientras siga siendo cierto Y NO (jolly#200 toca 2nd floor north west wing#345) Y NO (old jolly#347 toca 2nd floor north west wing#345) Y NO (tal#216 toca 2nd floor north west wing#345):
+          old tweetie#344.A += 1
+    [1076] SI old tweetie#344: E < 5 y B == 1 Y solo una vez mientras siga siendo cierto Y NO (jolly#200 toca 2nd floor north west wing#345) Y NO (old jolly#347 toca 2nd floor north west wing#345) Y tal#216.F < 2 Y tal#216 toca 2nd floor north west wing#345:
+          old tweetie#344.A += 1
+    [1077] SI old tweetie#344: E < 5 y B == 2 Y solo una vez mientras siga siendo cierto Y NO (jolly#200 toca 2nd floor north east wing#346) Y NO (old jolly#347 toca 2nd floor north east wing#346) Y NO (tal#216 toca 2nd floor north east wing#346):
+          old tweetie#344.A += 1
+    [1078] SI old tweetie#344: E < 5 y B == 1 Y solo una vez mientras siga siendo cierto Y NO (jolly#200 toca 2nd floor north east wing#346) Y NO (old jolly#347 toca 2nd floor north east wing#346) Y tal#216.F < 2 Y tal#216 toca 2nd floor north east wing#346:
+          old tweetie#344.A += 1
+[1080] SI old tweetie#344: B == 1 y J < 5 Y [grupo_de_objetos_29].A == decayed path 1#342.expr30old tweetie#344.A + 1):
+      mover old tweetie#344 a (0, 0) relativo a [grupo_de_objetos_29]
+[1081] SI old tweetie#344: B == 2 y J < 5 Y [grupo_de_objetos_29].A == decayed path 2#343.expr30old tweetie#344.A + 1):
+      mover old tweetie#344 a (0, 0) relativo a [grupo_de_objetos_29]
+[1082] SI old tweetie#344: E > 0 y E < 5 Y camhitbox#129 toca old tweetie#344 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+      no signal#218.A = 200
+[1083] SI old tweetie#344 toca left door area#203:
+      ocultar left door eyes#213
+      mostrar old tweet left door#340
+      old tweet left door#340: animacion = 11 + left door#98.A
+      old tweetie#344.H = 1
+      old tweetie#344.C += 1
+[1084] SI old tweetie#344 toca right door area#204:
+      mostrar old tweet right door#339
+      old tweet right door#339: animacion = 11 + right door#99.A
+      ocultar right door eyes#214
+      old tweetie#344.H = 1
+      old tweetie#344.C += 1
+[1085] SI NO (old tweetie#344 toca left door area#203):
+      ocultar old tweet left door#340
+[1086] SI NO (old tweetie#344 toca right door area#204):
+      ocultar old tweet right door#339
+[1087] SI NO (old tweetie#344 toca left door area#203) Y NO (old tweetie#344 toca right door area#204):
+      old tweetie#344.H = 0
+[1088] SI old tweetie#344.H == 1 Y camera#91 == 1:
+      old tweetie#344.I += 2
+[1089] SI old tweetie#344.H == 1 Y transition#85 es visible Y NO (transition#85 reproduce la animacion animacion_16):
+      old tweetie#344.I += 4
+[1090] SI old tweetie#344.H == 1 Y walk fade#110.alfa < 255:
+      old tweetie#344.I += 4
+[1091] SI old tweetie#344.H == 1 Y in door#111 > 0:
+      old tweetie#344.I += 4
+[1092] SI old tweetie#344.I > 0:
+      old tweetie#344.I -= 1
+[1093] SI old tweetie#344: K <= 0 y J > 0:
+      old tweetie#344.J += 1
+[1094] SI old tweetie#344.J > 200:
+      mover old tweetie#344 a (0, 0) relativo a gotcha#217
+[1095] SI old tweetie#344 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y attacc#215 es invisible Y current direction#86 == 1 Y hid#163 == 0 Y in door#111 == 0:
+      attacc#215: animacion = animacion_27
+      camera#91 = 0
+[1096] SI old tweetie#344: C > 500 y I > 100 Y solo una vez mientras siga siendo cierto:
+      old tweetie#344.J = 1
+[1097] SI old tweetie#344: C > 500 y I <= 100:
+      old tweetie#344.C = 0
+      old tweetie#344.A = 0
+      old tweetie#344.B = azar_entre(1, 2)
+[1098] SI left door#98.A == 1 Y old tweetie#344 toca left door area#203:
+      old tweetie#344.I += 4
+      old tweetie#344.K = 5
+[1099] SI right door#99.A == 1 Y old tweetie#344 toca right door area#204:
+      old tweetie#344.K = 5
+      old tweetie#344.I += 4
+[1100] SI old tweetie#344.K > 0:
+      old tweetie#344.K -= 1
+[1101] SI old tweetie#344.J > 5:
+      destruir old tweet left door#340
+      destruir old tweet right door#339
+=== fin de grupo ===
+
+
+=== GRUPO grupo_79 ===
+[1104] SI al iniciar la pantalla:
+      ?acc[2,62] old jolly#347 ()
+      old jolly#347.B = azar_entre(1, 2)
+[1105] SI cada 5s Y azar_entre(0, 20) < old jolly AI#348:
+      old jolly#347.E = 70
+[1106] SI old jolly#347.E > 0:
+      old jolly#347.E -= 1
+    [1107] SI old jolly#347: E < 5 y B == 1 Y solo una vez mientras siga siendo cierto Y NO (jolly#200 toca 2nd floor north west wing#345) Y NO (old tweetie#344 toca 2nd floor north west wing#345) Y NO (tal#216 toca 2nd floor north west wing#345):
+          old jolly#347.A += 1
+    [1108] SI old jolly#347: E < 5 y B == 1 Y solo una vez mientras siga siendo cierto Y NO (jolly#200 toca 2nd floor north west wing#345) Y NO (old tweetie#344 toca 2nd floor north west wing#345) Y tal#216.F < 2 Y tal#216 toca 2nd floor north west wing#345:
+          old jolly#347.A += 1
+    [1109] SI old jolly#347: E < 5 y B == 2 Y solo una vez mientras siga siendo cierto Y NO (jolly#200 toca 2nd floor north east wing#346) Y NO (old tweetie#344 toca 2nd floor north east wing#346) Y NO (tal#216 toca 2nd floor north east wing#346):
+          old jolly#347.A += 1
+    [1110] SI old jolly#347: E < 5 y B == 1 Y solo una vez mientras siga siendo cierto Y NO (jolly#200 toca 2nd floor north east wing#346) Y NO (old tweetie#344 toca 2nd floor north east wing#346) Y tal#216.F < 2 Y tal#216 toca 2nd floor north east wing#346:
+          old jolly#347.A += 1
+[1112] SI old jolly#347.B == 1 Y [grupo_de_objetos_29].A == decayed path 1#342.expr30old jolly#347.A + 1):
+      mover old jolly#347 a (0, 0) relativo a [grupo_de_objetos_29]
+[1113] SI old jolly#347.B == 2 Y [grupo_de_objetos_29].A == decayed path 2#343.expr30old jolly#347.A + 1):
+      mover old jolly#347 a (0, 0) relativo a [grupo_de_objetos_29]
+[1114] SI old jolly#347: E > 0 y E < 5 Y camhitbox#129 toca old jolly#347 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+      no signal#218.A = 200
+[1115] SI camhitbox#129 toca old jolly#347 Y tab#124 == 0:
+      cam#122: forzar direccion mascara_dir=1073741824
+[1116] SI siempre:
+      old jolly clog left#349: transparencia = azar_entre(100, 200)
+      old jolly clog right#350: transparencia = azar_entre(100, 200)
+[1117] SI old jolly#347.H == 0 Y old jolly#347 toca left door area#203:
+      mostrar left door eyes#213
+[1118] SI old jolly#347.H != 0 Y old jolly#347 toca left door area#203:
+      ocultar left door eyes#213
+[1119] SI old jolly#347: H == 0 y D == 0 Y twt#257.H == 0 Y tal#216.H == 0 Y old jolly#347 toca left door area#203:
+      old jolly#347.C += 1
+[1120] SI old jolly#347: H == 0 y D == 0 Y twt#257.H == 0 Y tal#216.H == 0 Y old jolly#347 toca right door area#204:
+      old jolly#347.C += 1
+[1121] SI old jolly#347.C > 400 Y old jolly#347 toca left door area#203:
+      old jolly#347.H = 1
+[1122] SI old jolly#347.C > 400 Y old jolly#347 toca right door area#204:
+      old jolly#347.H = 2
+[1123] SI old jolly#347.H == 1 Y solo una vez mientras siga siendo cierto:
+      mostrar old jolly clog left#349
+      old jolly#347.A = 100
+      mover old jolly#347 a (0, 0) relativo a block door left#351
+[1124] SI old jolly#347.H == 2 Y solo una vez mientras siga siendo cierto:
+      mostrar old jolly clog right#350
+      old jolly#347.A = 100
+      mover old jolly#347 a (0, 0) relativo a block door right#352
+[1125] SI old jolly#347.H == 0:
+      ocultar old jolly clog left#349
+      ocultar old jolly clog right#350
+[1126] SI left door#98.A == 1 Y old jolly#347 toca left door area#203:
+      old jolly#347.D += 1
+[1127] SI right door#99.A == 1 Y old jolly#347 toca right door area#204:
+      old jolly#347.D += 1
+[1128] SI old jolly#347.D > 100:
+      old jolly#347.D = 0
+      old jolly#347.C = 0
+      old jolly#347.B = azar_entre(1, 2)
+      old jolly#347.A = 0
+[1129] SI hour#248 >= 5 Y minute#249 >= 30 Y old jolly#347.H != 0 Y attacc#215 es invisible:
+      mover old jolly#347 a (0, 0) relativo a gotcha#217
+[1130] SI old jolly#347 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y attacc#215 es invisible Y current direction#86 == 1 Y hid#163 == 0 Y in door#111 == 0:
+      attacc#215: animacion = animacion_29
+      camera#91 = 0
+=== fin de grupo ===
+
+
+=== GRUPO grupo_79 ===
+[1133] SI al iniciar la pantalla:
+      ?acc[2,62] old george#354 ()
+[1134] SI cada 5s Y old george#354.L <= 0 Y azar_entre(0, 20) < old george AI#353:
+      old george#354.E = 70
+[1135] SI old george#354.E > 0:
+      old george#354.E -= 1
+    [1136] SI camhitbox#129 toca old george#354 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+          move animations#263.A = 7
+          move animations#263.C = viewing 2nd floor#130
+    [1137] SI old george#354.E < 5 Y solo una vez mientras siga siendo cierto:
+          old george#354.A = 5
+[1139] SI old george#354.A > 0:
+      old george#354.A -= 1
+[1140] SI old george#354: A > 0 y B == 3 Y old george#354 toca decayed starting point#341 Y NO ([grupo_de_objetos_4] toca closet room#298) Y solo una vez mientras siga siendo cierto:
+      old george#354.A = 0
+      mover old george#354 a (1552, 952)
+[1141] SI old george#354: A > 0 y B == 3 Y old george#354 toca closet room#298 Y NO ([grupo_de_objetos_4] toca west door area#237) Y solo una vez mientras siga siendo cierto:
+      old george#354.A = 0
+      mover old george#354 a (0, 0) relativo a west door area#237
+[1142] SI old george#354: A > 0 y B == 4 Y old george#354 toca decayed starting point#341 Y NO ([grupo_de_objetos_4] toca server room#297) Y solo una vez mientras siga siendo cierto:
+      old george#354.A = 0
+      mover old george#354 a (1721, 954)
+[1143] SI old george#354: A > 0 y B == 4 Y old george#354 toca server room#297 Y NO ([grupo_de_objetos_4] toca east door area#238) Y solo una vez mientras siga siendo cierto:
+      old george#354.A = 0
+      mover old george#354 a (0, 0) relativo a east door area#238
+[1144] SI camhitbox#129 toca old george#354 Y tab#124 == 0:
+      cam#122: forzar direccion mascara_dir=4194304
+[1145] SI old george#354: E > 0 y E < 5 Y camhitbox#129 toca old george#354 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+      no signal#218.A = 200
+[1146] SI old george#354 toca west door area#237:
+      old george#354.C += 1
+[1147] SI old george#354 toca east door area#238:
+      old george#354.C += 1
+[1148] SI old george#354.C > 700:
+      mover old george#354 a (0, 0) relativo a gotcha#217
+[1149] SI old george#354 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y attacc#215 es invisible Y current direction#86 == 1 Y hid#163 == 0 Y in door#111 == 0:
+      attacc#215: animacion = animacion_28
+      camera#91 = 0
+[1150] SI hid#163 == 1 Y old george#354.C > 0:
+      old george#354.D += 1
+[1151] SI old george#354.D > 200:
+      old george#354.C = 0
+      old george#354.B = azar_entre(3, 4)
+      old george#354.D = 0
+      mover old george#354 a (0, 0) relativo a decayed starting point#341
+      old george#354.L = 1500
+[1152] SI old george#354.L > 0:
+      old george#354.L -= 1
+[1153] SI old george#354 toca server room#297 Y solo una vez mientras siga siendo cierto:
+[1154] SI current direction#86 == 1:
+      sonido: reproducir "metal steps far" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 40, 100, 0)
+[1155] SI current direction#86 == 3:
+      sonido: reproducir "metal steps far" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 40, -100, 0)
+[1157] SI old george#354 toca closet room#298 Y solo una vez mientras siga siendo cierto:
+[1158] SI current direction#86 == 1:
+      sonido: reproducir "metal steps far" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 40, -100, 0)
+[1159] SI current direction#86 == 3:
+      sonido: reproducir "metal steps far" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 40, 100, 0)
+[1161] SI attacc#215 termino la animacion animacion_31:
+      attacc#215: animacion = animacion_33
+[1162] SI attacc#215 termino la animacion animacion_32:
+      attacc#215: animacion = animacion_33
+[1163] SI attacc#215 termino la animacion animacion_33:
+      ir a la pantalla "game over"
+[1164] SI in door#111 == 2 Y old george#354 toca east door area#238 Y transition#85 es invisible Y solo una vez mientras siga siendo cierto:
+      attacc#215: animacion = animacion_32
+[1165] SI in door#111 == 4 Y old george#354 toca west door area#237 Y transition#85 es invisible Y solo una vez mientras siga siendo cierto:
+      attacc#215: animacion = animacion_31
+=== fin de grupo ===
+
+
+=== GRUPO grupo_79 ===
+[1168] SI al iniciar la pantalla:
+      ?acc[2,62] old maxie#356 ()
+[1169] SI cada 5s Y old maxie#356.L <= 0 Y azar_entre(0, 20) < old maxie AI#355:
+      old maxie#356.E = 70
+[1170] SI old maxie#356.E > 0:
+      old maxie#356.E -= 1
+    [1171] SI camhitbox#129 toca old maxie#356 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+          move animations#263.A = 8
+          move animations#263.C = viewing 2nd floor#130
+    [1172] SI old maxie#356.E < 5 Y solo una vez mientras siga siendo cierto:
+          old maxie#356.A = 5
+[1174] SI old maxie#356.A > 0:
+      old maxie#356.A -= 1
+[1175] SI old maxie#356: A > 0 y B == 3 Y old maxie#356 toca decayed starting point#341 Y NO ([grupo_de_objetos_4] toca closet room#298) Y solo una vez mientras siga siendo cierto:
+      old maxie#356.A = 0
+      mover old maxie#356 a (1552, 952)
+[1176] SI old maxie#356: A > 0 y B == 3 Y old maxie#356 toca closet room#298 Y NO ([grupo_de_objetos_4] toca west door area#237) Y solo una vez mientras siga siendo cierto:
+      old maxie#356.A = 0
+      mover old maxie#356 a (0, 0) relativo a west door area#237
+[1177] SI old maxie#356: A > 0 y B == 4 Y old maxie#356 toca decayed starting point#341 Y NO ([grupo_de_objetos_4] toca server room#297) Y solo una vez mientras siga siendo cierto:
+      old maxie#356.A = 0
+      mover old maxie#356 a (1721, 954)
+[1178] SI old maxie#356: A > 0 y B == 4 Y old maxie#356 toca server room#297 Y NO ([grupo_de_objetos_4] toca east door area#238) Y solo una vez mientras siga siendo cierto:
+      old maxie#356.A = 0
+      mover old maxie#356 a (0, 0) relativo a east door area#238
+[1179] SI camhitbox#129 toca old maxie#356 Y tab#124 == 0:
+      cam#122: forzar direccion mascara_dir=262144
+[1180] SI old maxie#356: E > 0 y E < 5 Y camhitbox#129 toca old maxie#356 Y solo una vez mientras siga siendo cierto Y tab#124 == 0:
+      no signal#218.A = 200
+[1181] SI old maxie#356 toca west door area#237:
+      old maxie#356.C += 1
+[1182] SI old maxie#356 toca east door area#238:
+      old maxie#356.C += 1
+[1183] SI old maxie#356.C > 700:
+      mover old maxie#356 a (0, 0) relativo a gotcha#217
+[1184] SI old maxie#356 toca gotcha#217 Y solo una vez mientras siga siendo cierto Y attacc#215 es invisible Y current direction#86 == 1 Y hid#163 == 0 Y in door#111 == 0:
+      attacc#215: animacion = animacion_30
+      camera#91 = 0
+[1185] SI hid#163 == 1 Y old maxie#356.C > 0:
+      old maxie#356.D += 1
+[1186] SI old maxie#356.D > 200:
+      old maxie#356.C = 0
+      old maxie#356.D = 0
+      old maxie#356.B = azar_entre(3, 4)
+      mover old maxie#356 a (0, 0) relativo a decayed starting point#341
+      old maxie#356.L = 1500
+[1187] SI old maxie#356.L > 0:
+      old maxie#356.L -= 1
+[1188] SI old maxie#356 toca server room#297 Y solo una vez mientras siga siendo cierto:
+[1189] SI current direction#86 == 1:
+      sonido: reproducir "metal steps far" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 40, 100, 0)
+[1190] SI current direction#86 == 3:
+      sonido: reproducir "metal steps far" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 40, -100, 0)
+[1192] SI old maxie#356 toca closet room#298 Y solo una vez mientras siga siendo cierto:
+[1193] SI current direction#86 == 1:
+      sonido: reproducir "metal steps far" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 40, -100, 0)
+[1194] SI current direction#86 == 3:
+      sonido: reproducir "metal steps far" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 40, 100, 0)
+[1196] SI attacc#215 termino la animacion animacion_34:
+      attacc#215: animacion = animacion_36
+[1197] SI attacc#215 termino la animacion animacion_35:
+      attacc#215: animacion = animacion_36
+[1198] SI attacc#215 termino la animacion animacion_36:
+      ir a la pantalla "game over"
+[1199] SI in door#111 == 2 Y old maxie#356 toca east door area#238 Y transition#85 es invisible Y solo una vez mientras siga siendo cierto:
+      attacc#215: animacion = animacion_34
+[1200] SI in door#111 == 4 Y old maxie#356 toca west door area#237 Y transition#85 es invisible Y solo una vez mientras siga siendo cierto:
+      attacc#215: animacion = animacion_35
+=== fin de grupo ===
+
+
+=== GRUPO grupo_117 ===
+[1203] SI NO ([grupo_de_objetos_4] toca gotcha#217):
+      force unhide#268 = 0
+=== fin de grupo ===
+
+
+=== GRUPO grupo_99 ===
+[1206] SI camera#91 == 0:
+      mostrar Active 25#363
+      mostrar compass arrow#364
+[1207] SI camera#91 != 0:
+      ocultar Active 25#363
+      ocultar compass arrow#364
+[1208] SI compass arrow#364.expr83 > (5 - current direction#86) * 90 Y current direction#86 != 1:
+      compass arrow#364: angulo = compass arrow#364.expr83 - (abs(((5 - current direction#86) * 90) - compass arrow#364.expr83) * 0.25)
+[1209] SI compass arrow#364.expr83 < (5 - current direction#86) * 90 Y current direction#86 != 1:
+      compass arrow#364: angulo = compass arrow#364.expr83 + (abs(((5 - current direction#86) * 90) - compass arrow#364.expr83) * 0.25)
+[1210] SI al iniciar la pantalla:
+      ?acc[2,62] compass arrow#364 ()
+[1211] SI siempre:
+      compass arrow#364.A = (5 - current direction#86) * 90
+[1212] SI compass arrow#364.expr83 >= 260 Y compass arrow#364.expr83 < 360 Y current direction#86 == 1:
+      compass arrow#364: angulo = compass arrow#364.expr83 + (abs((360) - compass arrow#364.expr83) * 0.25)
+[1213] SI compass arrow#364.expr83 > 0 Y compass arrow#364.expr83 <= 100 Y current direction#86 == 1:
+      compass arrow#364: angulo = compass arrow#364.expr83 - (abs((0) - compass arrow#364.expr83) * 0.25)
+=== fin de grupo ===
+

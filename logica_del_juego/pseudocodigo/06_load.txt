@@ -1,0 +1,9 @@
+PANTALLA 6: load
+
+tamano: 1920 x 1080
+objetos colocados: String 2#370, beta notes#371, global.custom night#317
+
+[0] SI al iniciar la pantalla:
+      ir a la pantalla "office"
+[1] SI global.custom night#317 == 1 Y solo una vez mientras siga siendo cierto:
+      beta notes#371: texto = "Custom Night"

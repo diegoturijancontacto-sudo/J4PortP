@@ -1,0 +1,209 @@
+PANTALLA 3: roam 1st floor
+
+tamano: 1280 x 720
+objetos colocados: Active#38, go front#45, exit on esc#1, camera follow#40, cur hit#54, Active Direct Show#57, projection 2#76, projection#59, walk vol#64, debug#41, shake x#42, shake y#43, Easing Object#29, shake rot#44, fade#53, walk animation#61, Active 7#62, loc#46 x14, north#48, south#49, east#50, west#51, player loc#47, String#52, Counter#55, stress test#58, path#60 x18, flipdoor#63 x2, frame width#77, frame height#78, tp to elevator#79, minimap arrow rest position#74, Active 3#72, minimap icon#66, minimap arrow#67, minimap east#68, minimap west#69, minimap north#70, minimap south#71, minimap loc#73 x14, minimap objective#75, objective string#56, cursor#39, fade in#65
+
+[0] SI al iniciar la pantalla:
+      Active#38: escala = 1.25
+      debug#41: texto = str(expr[-3,6])
+      fade#53.x = 0, 0
+      fade#53: escala = 4
+      projection#59: escala = 5.33333
+      projection#59.x = 0, 0
+      projection 2#76: escala = 5.33333
+      projection 2#76.x = 0, 0
+[1] SI camera follow#40.y < cursor#39.x - camera follow#40.B Y cursor#39.y < frame width#77 - camera follow#40.C + camera follow#40.B:
+      camera follow#40.x = camera follow#40.x + (camera follow#40.expr32cursor#39.x - camera follow#40.B, camera follow#40.y) * camera follow#40.A * 0.0001)
+[2] SI cursor#39.y >= frame width#77 - camera follow#40.C + camera follow#40.B:
+      camera follow#40.x = camera follow#40.x + (camera follow#40.expr32frame width#77 - camera follow#40.C, camera follow#40.y) * camera follow#40.A * 0.0001)
+[3] SI camera follow#40.y > cursor#39.x + camera follow#40.B Y cursor#39.y > camera follow#40.C - camera follow#40.B:
+      camera follow#40.x = camera follow#40.x - (camera follow#40.expr32cursor#39.x + camera follow#40.B, camera follow#40.y) * camera follow#40.A * 0.0001)
+[4] SI cursor#39.y <= camera follow#40.C - camera follow#40.B:
+      camera follow#40.x = camera follow#40.x - (camera follow#40.expr32camera follow#40.C, camera follow#40.y) * camera follow#40.A * 0.0001)
+[5] SI camera follow#40.x < cursor#39.y - camera follow#40.E Y cursor#39.x < frame height#78 - camera follow#40.D + camera follow#40.E:
+      camera follow#40.y = camera follow#40.y + (camera follow#40.expr32camera follow#40.x, cursor#39.y - camera follow#40.E) * camera follow#40.A * 0.0001)
+[6] SI cursor#39.x >= frame height#78 - camera follow#40.D + camera follow#40.E:
+      camera follow#40.y = camera follow#40.y + (camera follow#40.expr32camera follow#40.x, frame height#78 - camera follow#40.D) * camera follow#40.A * 0.0001)
+[7] SI camera follow#40.x > cursor#39.y + camera follow#40.E Y cursor#39.x > camera follow#40.D - camera follow#40.E:
+      camera follow#40.y = camera follow#40.y - (camera follow#40.expr32camera follow#40.x, cursor#39.y + camera follow#40.E) * camera follow#40.A * 0.0001)
+[8] SI cursor#39.x <= camera follow#40.D - camera follow#40.E:
+      camera follow#40.y = camera follow#40.y - (camera follow#40.expr32camera follow#40.x, camera follow#40.D) * camera follow#40.A * 0.0001)
+[9] SI siempre:
+      centrar camara en (0, 0) relativo a camera follow#40
+      mover north#48 a (0, -32) relativo a player loc#47
+      mover south#49 a (0, 32) relativo a player loc#47
+      mover east#50 a (32, 0) relativo a player loc#47
+      mover west#51 a (-32, 0) relativo a player loc#47
+      mover cur hit#54 a (0, 0) relativo a cursor#39
+[10] SI shake rot#44.A > 1:
+      shake rot#44.A = 0
+[11] SI cursor#39.y < cursor#39.A:
+      cursor#39: animacion = animacion_13
+      cursor#39: direccion = mascara_dir=65536
+[12] SI cursor#39.y > frame width#77 - cursor#39.A:
+      cursor#39: animacion = animacion_13
+      cursor#39: direccion = mascara_dir=1
+[13] SI cursor#39.y > cursor#39.A Y cursor#39.y < frame height#78 - cursor#39.A:
+      cursor#39: animacion = parado
+[14] SI fade#53.A == 0:
+      fade#53: transparencia = fade#53.alfa + fade#53.B
+[15] SI fade#53.A == 1:
+      fade#53: transparencia = fade#53.alfa - fade#53.B
+[16] SI player loc#47.A == 0 Y cur hit#54 toca go front#45:
+      cursor#39: animacion = animacion_12
+[17] SI player loc#47.A == 1 Y cur hit#54 toca go front#45:
+      cursor#39: animacion = animacion_12
+[18] SI player loc#47.A == 2 Y cur hit#54 toca go front#45:
+      cursor#39: animacion = animacion_12
+[19] SI player loc#47.A == 3 Y cur hit#54 toca go front#45:
+      cursor#39: animacion = animacion_12
+
+=== GRUPO grupo_112 ===
+=== fin de grupo ===
+
+[22] SI siempre:
+      Active#38: forzar cuadro player loc#47.A + (player loc#47.B * 4)
+[23] SI clic izquierdo Y cursor#39.y > frame width#77 - cursor#39.A Y player loc#47.A < 4:
+      player loc#47.A += 1
+      camera follow#40.x = 640
+[24] SI clic izquierdo Y cursor#39.y > frame width#77 - cursor#39.A Y player loc#47.A >= 4:
+      player loc#47.A = 0
+      camera follow#40.x = 640
+[25] SI clic izquierdo Y cursor#39.y < cursor#39.A Y player loc#47.A >= 0:
+      player loc#47.A -= 1
+      camera follow#40.x = frame width#77 - 640
+[26] SI clic izquierdo Y cursor#39.y < cursor#39.A Y player loc#47.A < 0:
+      player loc#47.A = 3
+      camera follow#40.x = frame width#77 - 640
+[27] SI clic izquierdo sobre go front#45 Y player loc#47.A == 0 Y north#48 toca path#60 Y walk animation#61 reproduce la animacion parado:
+      fade#53.A = 1
+      fade#53.C = player loc#47.A
+      fade#53.D = path#60.expr46
+[28] SI clic izquierdo sobre go front#45 Y player loc#47.A == 1 Y east#50 toca path#60 Y walk animation#61 reproduce la animacion parado:
+      fade#53.A = 1
+      fade#53.D = path#60.expr46
+      fade#53.C = player loc#47.A
+      [29] SI east#50 toca flipdoor#63:
+            walk animation#61.A = 1
+[31] SI clic izquierdo sobre go front#45 Y player loc#47.A == 2 Y south#49 toca path#60 Y walk animation#61 reproduce la animacion parado:
+      fade#53.A = 1
+      fade#53.D = path#60.expr46
+      fade#53.C = player loc#47.A
+[32] SI clic izquierdo sobre go front#45 Y player loc#47.A == 3 Y west#51 toca path#60 Y walk animation#61 reproduce la animacion parado:
+      fade#53.A = 1
+      fade#53.D = path#60.expr46
+      fade#53.C = player loc#47.A
+[33] SI player loc#47 toca loc#46:
+      player loc#47.B = loc#46.expr46
+[34] SI cada 0.3s Y stress test#58 == 1:
+      Counter#55 += 1
+[35] SI Counter#55 > 2:
+      Counter#55 = 1
+[36] SI se pulsa la tecla ESPACIO:
+      stress test#58 += 1
+[37] SI stress test#58 > 1:
+      stress test#58 = 0
+[38] SI al iniciar la pantalla:
+      walk animation#61: escala = 2.66667
+[39] SI fade#53.D == 0 Y fade#53.alfa <= 0 Y solo una vez mientras siga siendo cierto:
+      walk animation#61: animacion = animacion_12
+[40] SI fade#53.D > 0 Y fade#53.alfa <= 0 Y solo una vez mientras siga siendo cierto:
+      walk animation#61: animacion = 12 + fade#53.D
+[41] SI walk animation#61.A == 1:
+      walk animation#61: forzar direccion mascara_dir=65536
+[43] SI walk animation#61 termino la animacion animacion_12:
+      fade#53.A = 2
+[44] SI walk animation#61 termino la animacion animacion_13:
+      fade#53.A = 2
+      walk animation#61.A = 0
+[45] SI walk animation#61 termino la animacion animacion_14:
+      fade#53.A = 2
+[46] SI walk animation#61 termino la animacion animacion_15:
+      fade#53.A = 2
+[47] SI fade#53.A == 2 Y solo una vez mientras siga siendo cierto:
+    [48] SI fade#53.C == 0:
+          mover player loc#47 a (0, -64) relativo a player loc#47
+    [49] SI fade#53.C == 1:
+          mover player loc#47 a (64, 0) relativo a player loc#47
+    [50] SI fade#53.C == 2:
+          mover player loc#47 a (0, 64) relativo a player loc#47
+    [51] SI fade#53.C == 3:
+          mover player loc#47 a (-64, 0) relativo a player loc#47
+[53] SI cada 0.1s Y fade#53.A == 2:
+      fade#53.A = 0
+
+=== GRUPO grupo_97 ===
+[55] SI al iniciar la pantalla:
+      sonido: repetir "walk loop" (sin fin)
+      sonido: repetir "stenox silently" (sin fin)
+      sonido: volumen de "stenox silently" = 50
+[56] SI walk animation#61 reproduce la animacion animacion_12 Y solo una vez mientras siga siendo cierto:
+      walk vol#64 = 200
+[57] SI walk animation#61 reproduce la animacion animacion_15 Y solo una vez mientras siga siendo cierto:
+      sonido: reproducir "roll up 3"
+[58] SI walk animation#61 reproduce la animacion animacion_13 Y solo una vez mientras siga siendo cierto:
+      sonido: reproducir "roam door 2"
+[59] SI walk animation#61 reproduce la animacion animacion_14 Y solo una vez mientras siga siendo cierto:
+      sonido: reproducir "roam door 2"
+[60] SI walk vol#64 > 0:
+      walk vol#64 -= 1.5
+[61] SI siempre:
+      sonido: volumen de "walk loop" = min(walk vol#64, 100) * 0.3
+=== fin de grupo ===
+
+
+=== GRUPO grupo_109 ===
+[64] SI al iniciar la pantalla:
+      minimap arrow#67.A = minimap arrow#67.x
+      minimap arrow#67.B = minimap arrow#67.y
+[65] SI player loc#47.A == 0:
+      minimap arrow#67: angulo = 0
+[66] SI player loc#47.A == 1:
+      minimap arrow#67: angulo = 270
+[67] SI player loc#47.A == 2:
+      minimap arrow#67: angulo = 180
+[68] SI player loc#47.A == 3:
+      minimap arrow#67: angulo = 90
+[69] SI north#48 toca path#60:
+      mostrar minimap north#70
+[70] SI NO (north#48 toca path#60):
+      ocultar minimap north#70
+[71] SI south#49 toca path#60:
+      mostrar minimap south#71
+[72] SI NO (south#49 toca path#60):
+      ocultar minimap south#71
+[73] SI east#50 toca path#60:
+      mostrar minimap east#68
+[74] SI NO (east#50 toca path#60):
+      ocultar minimap east#68
+[75] SI west#51 toca path#60:
+      mostrar minimap west#69
+[76] SI NO (west#51 toca path#60):
+      ocultar minimap west#69
+[77] SI se pulsa la tecla M:
+      minimap icon#66 invertir flag0
+[78] SI minimap icon#66 flag0 ON Y minimap loc#73 propiedad_no_identificada == player loc#47.B:
+      mover minimap arrow#67 a (0, 0) relativo a minimap loc#73
+[79] SI minimap icon#66 flag0 OFF:
+      minimap east#68: transparencia = 0
+      minimap west#69: transparencia = 0
+      minimap north#70: transparencia = 0
+      minimap south#71: transparencia = 0
+      mover minimap arrow#67 a (0, 0) relativo a minimap arrow rest position#74
+      ocultar Active 3#72
+      ocultar minimap objective#75
+[80] SI minimap icon#66 flag0 ON:
+      minimap east#68: transparencia = 255
+      minimap west#69: transparencia = 255
+      minimap north#70: transparencia = 255
+      minimap south#71: transparencia = 255
+      mostrar Active 3#72
+      mostrar minimap objective#75
+=== fin de grupo ===
+
+
+=== GRUPO grupo_116 ===
+[83] SI player loc#47 toca tp to elevator#79:
+      ir a la pantalla "elevator"
+=== fin de grupo ===
+

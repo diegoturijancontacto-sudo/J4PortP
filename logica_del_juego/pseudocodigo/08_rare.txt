@@ -1,0 +1,5 @@
+PANTALLA 8: rare
+
+tamano: 1920 x 1080
+objetos colocados: String#380
+

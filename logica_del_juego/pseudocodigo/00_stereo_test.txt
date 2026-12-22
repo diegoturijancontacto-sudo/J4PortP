@@ -1,0 +1,41 @@
+PANTALLA 0: stereo test
+
+tamano: 1920 x 1080
+objetos colocados: String 2#0, exit on esc#1, Active#2, Active 2#3, bounce stereo#5, visual cue#6 x2, fade out#7, Ini++ v1.5 Object#8, stereotest#9, fade in#4
+
+[0] SI cada 1.5s:
+      mostrar bounce stereo#5
+      bounce stereo#5.A += 1
+[1] SI bounce stereo#5.A > 1:
+      bounce stereo#5.A = 0
+[2] SI bounce stereo#5.A == 0 Y solo una vez mientras siga siendo cierto:
+      bounce stereo#5.x = 100
+      bounce stereo#5.B = 40
+      sonido: reproducir "stereotest" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 100, -100, 0)
+[3] SI bounce stereo#5.A == 1 Y solo una vez mientras siga siendo cierto:
+      bounce stereo#5.x = 1920 - 100
+      bounce stereo#5.B = 40
+      sonido: reproducir "stereotest" (canal, bucle, volumen, paneo, frecuencia = 0, 1, 100, 100, 0)
+[4] SI siempre:
+      bounce stereo#5: forzar cuadro bounce stereo#5.A
+      visual cue#6: escala = visual cue#6.A * 0.01
+      visual cue#6.A += 1
+      mostrar visual cue#6
+      visual cue#6: transparencia = visual cue#6.A * 2.55
+[5] SI bounce stereo#5.B > 0:
+      bounce stereo#5.B -= 1
+    [6] SI cada 0.2s:
+          crear visual cue#6 en (0, 0) relativo a bounce stereo#5
+[8] SI visual cue#6.A > 100:
+      destruir visual cue#6
+[9] SI clic izquierdo sobre Active#2:
+      destruir Active#2
+      fade out#7.B = 1
+      destruir bounce stereo#5
+      ?acc[37,94] Ini++ v1.5 Object#8 ("", "stereo", 0, 1)
+[10] SI fade out#7.B == 1 Y fade out#7.alfa <= 0 Y stereotest#9 == 0:
+      ir a la siguiente pantalla
+[11] SI fade out#7.B == 1 Y fade out#7.alfa <= 0 Y stereotest#9 == 1:
+      ir a la pantalla "menu"
+[12] SI al iniciar la pantalla Y Ini++ v1.5 Object#8.expr88"", "stereo", 0) == 1:
+      ir a la siguiente pantalla

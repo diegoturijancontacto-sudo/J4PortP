@@ -1,0 +1,23 @@
+PANTALLA 5: start night
+
+tamano: 1920 x 1080
+objetos colocados: exit on esc#1, Active#367, Active 2#368, Active 3#369, fade in#24, Easing Object#29, fade out#7
+
+[0] SI al iniciar la pantalla:
+      sonido: parar todo
+      sonido: reproducir "Start 48000 1_01"
+      Active#367: transparencia = 255
+      Active 2#368: transparencia = 255
+      ?acc[33,80] Easing Object#29 (Active#367, Active#367.x, Active#367.y - 50, 4000)
+      ?acc[33,80] Easing Object#29 (Active 2#368, Active 2#368.x, Active 2#368.y + 50, 4000)
+      Active 3#369: escala X = 0
+[1] SI siempre:
+      Active#367: forzar cuadro sys.fn24( - 1
+      Active 2#368: forzar cuadro sys.fn24( - 1
+      parametro de efecto "fWidth", expr[-3,18]"fWidth") + 0.0002
+      parametro de efecto "fHeight", expr[-3,18]"fWidth")
+      Active#367: transparencia = Active#367.alfa - 0.5
+      Active 2#368: transparencia = Active#367.alfa
+      Active 3#369: escala X = Active 3#369.expr81 + ((1 - Active 3#369.expr81) * 0.01)
+[2] SI el reloj llega a 7s:
+      fade out#7.B = 1

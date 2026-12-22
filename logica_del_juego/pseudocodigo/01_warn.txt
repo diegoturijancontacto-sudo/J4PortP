@@ -1,0 +1,37 @@
+PANTALLA 1: warn
+
+tamano: 1920 x 1080
+objetos colocados: String 2#10, String 3#11, exit on esc#1, Active#12, fade out#7, fade in#4, Get Object#13, version check#14, get lockdown#15
+
+[0] SI global[2] == 1 Y global[3] == 0 Y solo una vez mientras siga siendo cierto:
+      ir a la siguiente pantalla
+[1] SI ?cond[-6,-9]  () Y global[3] == 0:
+      fade out#7.B = 1
+[2] SI clic izquierdo Y global[3] == 0:
+      fade out#7.B = 1
+[3] SI ?cond[-6,-9]  () Y global[3] > 0 Y get lockdown#15 <= sys.fn24(:
+      fade out#7.B = 1
+[4] SI clic izquierdo Y global[3] > 0 Y get lockdown#15 <= sys.fn24(:
+      fade out#7.B = 1
+[5] SI global[3] > 0 Y el reloj llega a 3s Y fade out#7.B == 0 Y get lockdown#15 <= sys.fn24(:
+      mostrar String 3#11
+[6] SI global[3] == 0 Y el reloj llega a 3s Y fade out#7.B == 0:
+      mostrar String 3#11
+[7] SI al iniciar la pantalla:
+      Active#12: escala = 0.5
+      ?acc[38,80] Get Object#13 ("https://pastebin.com/raw/T0FPN8v2")
+      ?acc[7,62] get lockdown#15 ()
+[8] SI fade out#7.B == 1 Y fade out#7.alfa <= 0:
+      ir a la siguiente pantalla
+[9] SI el reloj llega a 0.2s:
+      mostrar Active#12
+      mostrar String 2#10
+[10] SI ?cond[38,-81] Get Object#13 ():
+      ?acc[37,128] version check#14 (Get Object#13.expr80, 0)
+      get lockdown#15 = version check#14.expr88"", "lockdown", 999)
+[11] SI global[3] > 0 Y get lockdown#15 > sys.fn24(:
+      destruir Active#12
+      String 2#10: texto = "Build verification failed. This private build is outdated. KEY: " + str(sys.fn24() + sys.fn47( + sys.fn47( + "Press ESC to exit."
+[13] SI ?cond[38,-83] Get Object#13 ():
+      String 2#10: texto = "Build verification failed. You are not connected to the internet." + sys.fn47( + sys.fn47( + "Press ESC to exit."
+      destruir Active#12

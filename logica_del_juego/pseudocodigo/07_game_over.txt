@@ -1,0 +1,57 @@
+PANTALLA 7: game over
+
+tamano: 1280 x 720
+objetos colocados: Active 3#374, exit on esc#1, Active#372 x2, Active 2#373, Continue#375, Menu#376, help#378, select#377, fade out#379
+
+[0] SI al iniciar la pantalla:
+      Active 2#373: transparencia = 255
+      Active 3#374: transparencia = 255
+      ocultar [grupo_de_objetos_57]
+[1] SI cada 1.8s:
+      crear Active#372 en (0, 0)
+      Active#372: escala = 2
+[2] SI una sola vez:
+      sonido: reproducir "gameover"
+[4] SI Active#372 termino la animacion parado:
+      destruir Active#372
+[5] SI Active 2#373.A < 500:
+      Active 2#373.A += 1
+[6] SI Active 2#373.A > 200:
+      Active 2#373: transparencia = Active 2#373.alfa - 2
+[7] SI Active 2#373.A > 100:
+      Active 3#374: transparencia = Active 3#374.alfa - 2
+[8] SI el raton esta sobre [grupo_de_objetos_57]:
+      select#377 = [grupo_de_objetos_57].expr12
+[9] SI ?cond[3,-26] [grupo_de_objetos_57] (== select#377):
+      [grupo_de_objetos_57]: cambiar color
+[10] SI ?cond[3,-26] [grupo_de_objetos_57] (!= select#377):
+      [grupo_de_objetos_57]: cambiar color
+[11] SI Active 2#373.A > 250 Y fade out#379.B == 0:
+      mostrar [grupo_de_objetos_57]
+[12] SI se pulsa la tecla ESPACIO Y fade out#379.B == 0:
+      Active 2#373: transparencia = 0
+      mostrar [grupo_de_objetos_57]
+[13] SI clic izquierdo Y fade out#379.B == 0:
+      Active 2#373: transparencia = 0
+      mostrar [grupo_de_objetos_57]
+[14] SI clic izquierdo sobre Continue#375 Y Continue#375 es visible:
+      fade out#379.B = 1
+[15] SI clic izquierdo sobre Menu#376 Y Menu#376 es visible:
+      fade out#379.B = 1
+      fade out#379.C = 1
+[16] SI clic izquierdo sobre help#378 Y Menu#376 es visible:
+      fade out#379.B = 1
+      fade out#379.C = 2
+[17] SI fade out#379.C == 0 Y fade out#379.alfa <= 0:
+      ir a la pantalla "load"
+      sonido: parar todo
+[18] SI fade out#379.C == 1 Y fade out#379.alfa <= 0:
+      ir a la pantalla "menu"
+      sonido: parar todo
+[19] SI fade out#379.C == 2 Y fade out#379.alfa <= 0:
+      ir a la pantalla "guide"
+      sonido: parar todo
+[20] SI fade out#379.B == 1 Y solo una vez mientras siga siendo cierto:
+      ocultar [grupo_de_objetos_57]
+[21] SI siempre:
+      sonido: volumen de "gameover" = fade out#379.alfa * 0.392157
