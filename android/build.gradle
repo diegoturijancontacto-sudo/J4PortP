@@ -43,7 +43,7 @@ tasks.register('copyGdxNatives') {
     doLast {
         androidAbis.each { abi ->
             def archive = configurations.gdxNatives.files.find {
-                it.name.endsWith("natives-$abi.jar")
+                it.name.endsWith("natives-${abi}.jar")
             }
             if (archive == null) {
                 throw new GradleException("Falta el paquete nativo LibGDX para $abi")
