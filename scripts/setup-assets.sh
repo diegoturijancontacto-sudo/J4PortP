@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT="$(cd -- "$(dirname -- "$0")/.." && pwd)"
 ASSETS="$ROOT/android/assets"
 LOCAL_REFERENCES="$ROOT/Referencias"
-LOCAL_SPRITES="$ROOT/sprites_final/secuencias/personajes/sin_identificar/atacando"
+LOCAL_SPRITES="$ROOT/sprites"
 LOCAL_AUDIO="$ROOT/audios_juego"
 
 required_assets=(
@@ -14,7 +14,7 @@ required_assets=(
     "$ASSETS/art/sideLeft.png"
     "$ASSETS/art/camExample.png"
     "$ASSETS/art/creature.png"
-    "$ASSETS/art/jumpscare"
+    "$ASSETS/art/jumpscare-sprites"
 )
 
 assets_ready() {
@@ -24,26 +24,25 @@ assets_ready() {
     done
 }
 
-if assets_ready && [[ "${1:-}" != "--refresh" ]]; then
-    echo "Recursos ya preparados en android/assets."
-    exit 0
-fi
-
-if [[ -f "$LOCAL_REFERENCES/front.png" \
-    && -f "$LOCAL_REFERENCES/sideRight.png" \
-    && -f "$LOCAL_REFERENCES/back.png" \
-    && -f "$LOCAL_REFERENCES/sideLeft.png" \
-    && -f "$LOCAL_REFERENCES/camExample.png" \
-    && -f "$LOCAL_SPRITES/sec_0037/sin_identificar_atacando_00438.png" \
-    && -f "$LOCAL_SPRITES/sec_0060/sin_identificar_atacando_00728.png" ]]; then
-    mkdir -p "$ASSETS/art/jumpscare" "$ASSETS/audio"
-    cp "$LOCAL_REFERENCES/front.png" "$ASSETS/art/front.png"
-    cp "$LOCAL_REFERENCES/sideRight.png" "$ASSETS/art/sideRight.png"
-    cp "$LOCAL_REFERENCES/back.png" "$ASSETS/art/back.png"
-    cp "$LOCAL_REFERENCES/sideLeft.png" "$ASSETS/art/sideLeft.png"
+if [[ -f "$LOCAL_SPRITES/sprite_00036.png" \
+    && -f "$LOCAL_SPRITES/sprite_00041.png" \
+    && -f "$LOCAL_SPRITES/sprite_00048.png" \
+    && -f "$LOCAL_SPRITES/sprite_00049.png" \
+    && -f "$LOCAL_SPRITES/sprite_00438.png" \
+    && -f "$LOCAL_SPRITES/sprite_00728.png" \
+    && -f "$LOCAL_SPRITES/sprite_00750.png" \
+    && -f "$LOCAL_REFERENCES/camExample.png" ]]; then
+    mkdir -p "$ASSETS/art/jumpscare-sprites" "$ASSETS/audio"
+    cp "$LOCAL_SPRITES/sprite_00036.png" "$ASSETS/art/front.png"
+    cp "$LOCAL_SPRITES/sprite_00048.png" "$ASSETS/art/sideRight.png"
+    cp "$LOCAL_SPRITES/sprite_00041.png" "$ASSETS/art/back.png"
+    cp "$LOCAL_SPRITES/sprite_00049.png" "$ASSETS/art/sideLeft.png"
     cp "$LOCAL_REFERENCES/camExample.png" "$ASSETS/art/camExample.png"
-    cp "$LOCAL_SPRITES/sec_0037/sin_identificar_atacando_00438.png" "$ASSETS/art/creature.png"
-    cp "$LOCAL_SPRITES/sec_0060"/sin_identificar_atacando_*.png "$ASSETS/art/jumpscare/"
+    cp "$LOCAL_SPRITES/sprite_00438.png" "$ASSETS/art/creature.png"
+    for ((frame = 728; frame <= 750; frame++)); do
+        printf -v sprite_name 'sprite_%05d.png' "$frame"
+        cp "$LOCAL_SPRITES/$sprite_name" "$ASSETS/art/jumpscare-sprites/"
+    done
 
     [[ ! -f "$LOCAL_AUDIO/ambience_mixdown_0001.ogg" ]] \
         || cp "$LOCAL_AUDIO/ambience_mixdown_0001.ogg" "$ASSETS/audio/ambience.ogg"
@@ -57,6 +56,11 @@ if [[ -f "$LOCAL_REFERENCES/front.png" \
         || cp "$LOCAL_AUDIO/gameover_0042.ogg" "$ASSETS/audio/gameover.ogg"
 
     echo "Recursos locales preparados en android/assets."
+    exit 0
+fi
+
+if assets_ready && [[ "${1:-}" != "--refresh" ]]; then
+    echo "Recursos ya preparados en android/assets."
     exit 0
 fi
 
@@ -107,7 +111,7 @@ curl --fail --silent --show-error --location \
 mkdir -p "$ASSETS"
 unzip -oq "$TEMP_DIR/game-assets.zip" -d "$ASSETS"
 if ! assets_ready; then
-    echo "game-assets.zip no incluye la estructura requerida art/ y art/jumpscare/." >&2
+    echo "game-assets.zip no incluye los fondos art/ y la secuencia art/jumpscare-sprites/." >&2
     exit 1
 fi
 echo "Recursos descargados desde $ASSET_REPO ($ASSET_TAG)."

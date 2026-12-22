@@ -22,7 +22,7 @@ Con las carpetas originales al lado del proyecto, ejecuta:
 bash scripts/setup-assets.sh
 ```
 
-El script toma las vistas de `Referencias/`, el sprite de camara y la secuencia de susto de `sprites_final/`, y los sonidos usados de `audios_juego/`. No copia el conjunto completo de miles de sprites.
+El script reconstruye las vistas de oficina con renders de `sprites/` (frente, laterales y puerta del fondo), y toma de ahi el personaje y los fotogramas del susto. `Referencias/camExample.png` solo se usa como referencia visual del monitor. Tambien prepara los sonidos de `audios_juego/`; no copia el conjunto completo de sprites.
 
 Para obtener el paquete distribuido en GitHub Releases:
 
@@ -39,5 +39,7 @@ Requiere JDK 17 y Gradle 8.11.1:
 ```sh
 gradle :android:assembleDebug
 ```
+
+Antes de compilar, Gradle extrae `libgdx.so` de los paquetes nativos de LibGDX para cada ABI Android y los incluye en el APK.
 
 El APK se genera en `android/build/outputs/apk/debug/android-debug.apk`. El workflow `.github/workflows/android.yml` prepara los recursos desde Releases y publica el APK como artefacto de GitHub Actions.

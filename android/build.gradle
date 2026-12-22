@@ -2,9 +2,22 @@ plugins {
     id 'com.android.application'
 }
 
+def libGdxVersion = '1.13.1'
+def androidAbis = ['arm64-v8a', 'armeabi-v7a', 'x86', 'x86_64']
+
+configurations {
+    gdxNatives
+}
+
 android {
     namespace 'com.turnodenoche.android'
     compileSdk 35
+
+    sourceSets {
+        main {
+            jniLibs.srcDir("$buildDir/generated/jniLibs")
+        }
+    }
 
     defaultConfig {
         applicationId 'com.turnodenoche'
@@ -17,9 +30,33 @@ android {
 
 dependencies {
     implementation project(':core')
-    implementation 'com.badlogicgames.gdx:gdx-backend-android:1.13.1'
-    runtimeOnly 'com.badlogicgames.gdx:gdx-platform:1.13.1:natives-arm64-v8a'
-    runtimeOnly 'com.badlogicgames.gdx:gdx-platform:1.13.1:natives-armeabi-v7a'
-    runtimeOnly 'com.badlogicgames.gdx:gdx-platform:1.13.1:natives-x86'
-    runtimeOnly 'com.badlogicgames.gdx:gdx-platform:1.13.1:natives-x86_64'
+    implementation "com.badlogicgames.gdx:gdx-backend-android:$libGdxVersion"
+    androidAbis.each { abi ->
+        gdxNatives "com.badlogicgames.gdx:gdx-platform:$libGdxVersion:natives-$abi"
+    }
+}
+
+tasks.register('copyGdxNatives') {
+    inputs.files(configurations.gdxNatives)
+    outputs.dir("$buildDir/generated/jniLibs")
+
+    doLast {
+        androidAbis.each { abi ->
+            def archive = configurations.gdxNatives.files.find {
+                it.name.endsWith("natives-$abi.jar")
+            }
+            if (archive == null) {
+                throw new GradleException("Falta el paquete nativo LibGDX para $abi")
+            }
+            project.copy {
+                from project.zipTree(archive)
+                include 'libgdx.so'
+                into "$buildDir/generated/jniLibs/$abi"
+            }
+        }
+    }
+}
+
+tasks.named('preBuild').configure {
+    dependsOn tasks.named('copyGdxNatives')
 }

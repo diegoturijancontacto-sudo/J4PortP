@@ -77,7 +77,7 @@ final class NightScreen extends ScreenAdapter {
 
         cameraFeed = loadTexture("art/camExample.png");
         creature = loadTexture("art/creature.png");
-        jumpscareFrames = loadFrameSequence("art/jumpscare");
+        jumpscareFrames = loadFrameSequence("art/jumpscare-sprites");
 
         ambience = loadMusic("audio/ambience.ogg");
         monitorUp = loadSound("audio/monitor_up.ogg");
@@ -204,7 +204,7 @@ final class NightScreen extends ScreenAdapter {
             drawEndCard(false);
             return;
         } else {
-            drawDarkOverlay(flashlightOn ? 0.28f : (0.25f + MathUtils.sin(flickerTime * 2.2f) * 0.035f));
+            drawDarkOverlay(flashlightOn ? 0.035f : (0.08f + MathUtils.sin(flickerTime * 2.2f) * 0.02f));
             if (flashlightOn) drawFlashlightGlow();
             if (hidden) drawHiddenOverlay();
             if (direction == 0) drawDoors();
