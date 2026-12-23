@@ -15,6 +15,7 @@ android {
 
     sourceSets {
         main {
+            assets.srcDir("$projectDir/assets")
             jniLibs.srcDir("$buildDir/generated/jniLibs")
         }
     }

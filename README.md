@@ -40,6 +40,6 @@ Requiere JDK 17 y Gradle 8.11.1:
 gradle :android:assembleDebug
 ```
 
-Antes de compilar, Gradle extrae `libgdx.so` de los paquetes nativos de LibGDX para cada ABI Android y los incluye en el APK.
+Antes de compilar, Gradle incluye `android/assets/` en el APK y extrae `libgdx.so` de los paquetes nativos de LibGDX para cada ABI Android.
 
 El APK se genera en `android/build/outputs/apk/debug/android-debug.apk`. El workflow `.github/workflows/android.yml` prepara los recursos desde Releases y publica el APK como artefacto de GitHub Actions.
