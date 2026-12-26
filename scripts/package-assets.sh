@@ -6,8 +6,6 @@ bash "$ROOT/scripts/setup-assets.sh"
 rm -f "$ROOT/game-assets.zip"
 (
     cd "$ROOT/android/assets"
-    zip -qr "$ROOT/game-assets.zip" \
-        art/front.png art/sideRight.png art/back.png art/sideLeft.png \
-        art/camExample.png art/creature.png art/jumpscare-sprites audio
+    zip -qr "$ROOT/game-assets.zip" art/sprites data/hotspots.json audio -x '*/.DS_Store'
 )
 echo "Paquete listo: $ROOT/game-assets.zip"

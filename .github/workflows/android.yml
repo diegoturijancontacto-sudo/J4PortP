@@ -25,6 +25,8 @@ jobs:
         env:
           ASSET_REPO: ${{ github.repository }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Test game simulation
+        run: gradle --no-daemon :core:test
       - name: Build debug APK
         run: gradle --no-daemon :android:assembleDebug
       - uses: actions/upload-artifact@v4

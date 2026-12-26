@@ -1,45 +1,54 @@
 # Turno de Noche
 
-Prototipo de supervivencia en primera persona para Android, creado con LibGDX. La partida dura seis minutos: observa las camaras, administra la bateria, cierra las puertas cuando haga falta y escondete para sobrevivir hasta las 6 AM.
+Juego de terror para Android hecho con LibGDX y basado en la plantilla y los pseudocodigos suministrados. Incluye ocho noches con progreso guardado, recorrido, ascensor con ocho pisos, oficina, monitor con 25 ubicaciones, noche personalizada, guia, prueba de audio, secuencia de susto, derrota y supervivencia hasta las 6 AM.
+
+La simulacion de oficina integra once perfiles de IA, bloqueo de puertas, bateria, linterna, escondite y respiracion, temperatura de cuatro pisos, ventilacion y override. Incluye la prueba de audio estereo del menu y la interrupcion de camara de Antonette. Las texturas se cargan de forma selectiva durante el juego; no se suben simultaneamente las 3044 imagenes a la GPU.
+
+Este port sigue en desarrollo: varias rutas y condiciones de enemigos son aproximaciones y aun no representa todos los eventos del pseudocodigo original.
 
 ## Controles
 
-- **A / D:** girar en la oficina o cambiar camara en el monitor.
-- **Espacio:** subir o bajar el monitor.
-- **W:** acercarte o volver a la posicion normal.
-- **S:** esconderse o salir del escondite; tambien baja el monitor.
-- **Q:** mantener la linterna encendida.
-- **Shift:** mantener la respiracion mientras estas escondido.
-- **Puerta izq. / Puerta der.:** bloquear los accesos laterales desde la vista frontal.
+- **A / D:** girar en la oficina, cambiar de camara o recorrer el pasillo.
+- **Espacio:** subir o bajar el monitor; avanzar desde el recorrido o ascensor.
+- **W:** acercarte en la oficina o entrar desde el pasillo/ascensor.
+- **S:** esconderte o salir del escondite.
+- **Q:** mantener la linterna; consume bateria y puede detener una amenaza cercana.
+- **Shift:** aguantar la respiracion mientras estas escondido.
+- **Puerta izq. / Puerta der.:** bloquear las entradas laterales desde la vista frontal.
+- **Controles tactiles:** todas las acciones principales tienen botones en pantalla.
 
-Todos los controles tienen botones tactiles en pantalla. El juego se muestra en horizontal.
+La partida dura seis minutos. La configuracion de noche personalizada permite ajustar de 0 a 20 la IA de los once perfiles.
 
-## Preparar recursos
+## Preparar y distribuir todos los recursos
 
-Con las carpetas originales al lado del proyecto, ejecuta:
+Con `sprites/`, `audios_juego/` y `hotspots.json` junto al proyecto:
 
 ```sh
 bash scripts/setup-assets.sh
 ```
 
-El script reconstruye las vistas de oficina con renders de `sprites/` (frente, laterales y puerta del fondo), y toma de ahi el personaje y los fotogramas del susto. `Referencias/camExample.png` solo se usa como referencia visual del monitor. Tambien prepara los sonidos de `audios_juego/`; no copia el conjunto completo de sprites.
+El script valida y copia los 3044 PNG, los 80 audios originales y las 3044 coordenadas de hotspots a `android/assets/`. El APK incorpora el paquete completo de recursos, aunque la partida solo carga las texturas que necesita para la escena actual.
 
-Para obtener el paquete distribuido en GitHub Releases:
+Para generar el paquete que se adjunta a un GitHub Release:
+
+```sh
+bash scripts/package-assets.sh
+```
+
+Adjunta `game-assets.zip` al Release que usara Actions. El archivo contiene todos los sprites, audios y hotspots; por el tamano de la biblioteca, el ZIP y el APK resultante son grandes. Para descargar el paquete desde Releases:
 
 ```sh
 ASSET_REPO=propietario/repositorio bash scripts/setup-assets.sh
 ```
 
-El release `latest` debe adjuntar `game-assets.zip`, con `art/` y `audio/` en la raiz del ZIP. Usa `ASSET_TAG=nombre-del-tag` para elegir otro release. Para crear el archivo desde los recursos locales, ejecuta `bash scripts/package-assets.sh` y adjunta el ZIP generado a un release.
+Se usa el Release mas reciente; `ASSET_TAG=nombre-del-tag` permite elegir uno concreto. Actions necesita que `game-assets.zip` este publicado en Releases antes de iniciar la compilacion.
 
 ## Compilar
 
 Requiere JDK 17 y Gradle 8.11.1:
 
 ```sh
-gradle :android:assembleDebug
+gradle --no-daemon :core:test :android:assembleDebug
 ```
 
-Antes de compilar, Gradle incluye `android/assets/` en el APK y extrae `libgdx.so` de los paquetes nativos de LibGDX para cada ABI Android.
-
-El APK se genera en `android/build/outputs/apk/debug/android-debug.apk`. El workflow `.github/workflows/android.yml` prepara los recursos desde Releases y publica el APK como artefacto de GitHub Actions.
+El workflow de GitHub Actions prepara los recursos, ejecuta las pruebas de simulacion y compila el APK debug. LibGDX incluye los nativos Android por ABI durante el ensamblado.
